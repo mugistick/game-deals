@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 10:42",
+  "updated_at": "2026-11-29 09:07",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 918437,
+      "total_reviews": 918942,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 3,300",
       "review_desc": "非常に好評",
       "positive_rate": 96,
-      "total_reviews": 7643,
+      "total_reviews": 7653,
       "deal_score": 74,
       "genres": [
         "アドベンチャー"
@@ -127,7 +127,7 @@
       "final_formatted": "¥ 2,154",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 879422,
+      "total_reviews": 881525,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -177,7 +177,7 @@
       "final_formatted": "¥ 2,402",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 19820,
+      "total_reviews": 19882,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -206,6 +206,105 @@
       "steam_url": "https://store.steampowered.com/app/2947440/"
     },
     {
+      "appid": 4656000,
+      "name": "BOMBANANA!",
+      "name_en": "BOMBANANA!",
+      "publishers": [
+        "TARK"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/99c086faba625a8d3bc459bab444087d257ccbe1/header.jpg?t=1795779405",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/429d033410531fc2ec6ba0cd24956868beaff095/ss_429d033410531fc2ec6ba0cd24956868beaff095.600x338.jpg?t=1795779405",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/e476a3ed312794922d58c9553130922acc7f393d/ss_e476a3ed312794922d58c9553130922acc7f393d.600x338.jpg?t=1795779405",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/88b677bb5d6ec91c12ad8bfbdcc5faf3ff15a044/ss_88b677bb5d6ec91c12ad8bfbdcc5faf3ff15a044.600x338.jpg?t=1795779405"
+      ],
+      "discount_percent": 40,
+      "initial_price": 1050,
+      "final_price": 630,
+      "initial_formatted": "¥ 1,050",
+      "final_formatted": "¥ 630",
+      "review_desc": "圧倒的に好評",
+      "positive_rate": 97,
+      "total_reviews": 9187,
+      "deal_score": 70,
+      "genres": [
+        "カジュアル",
+        "インディー"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "Steam実績",
+        "フルコントローラサポート"
+      ],
+      "release_date": "2026年9月2日",
+      "supported_japanese": true,
+      "ai_overview": "友達とサルと爆弾解除！「見猿」、「聞か猿」、「言わ猿」の三猿になって協力しよう。必要な情報は各自に一部だけ。意思疎通し、謎を解き、時間と勝負！爆発前に解除できる？",
+      "ai_pros": [
+        "フルコントローラー対応・オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 1050」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1050",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/4656000/"
+    },
+    {
+      "appid": 3489700,
+      "name": "Stellar Blade™",
+      "name_en": "Stellar Blade",
+      "publishers": [
+        "PlayStation Publishing LLC (excluding China)"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/header.jpg?t=1776466244",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/ss_4291827e357008499d4d5a17bc50d3e93869dd43.600x338.jpg?t=1776466244",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/ss_9d4d62e118a167333d53db94354671e10416b25d.600x338.jpg?t=1776466244",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3489700/ss_bcb3946482dc5a1221c024098d2ac09e80255f3e.600x338.jpg?t=1776466244"
+      ],
+      "discount_percent": 33,
+      "initial_price": 7980,
+      "final_price": 5346,
+      "initial_formatted": "¥ 7,980",
+      "final_formatted": "¥ 5,346",
+      "review_desc": "非常に好評",
+      "positive_rate": 85,
+      "total_reviews": 63111,
+      "deal_score": 70,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "テキストサイズの調整"
+      ],
+      "release_date": "2025年6月11日",
+      "supported_japanese": true,
+      "ai_overview": "荒廃した世界が舞台のアクションアドベンチャー『Stellar Blade™』で、人類の存亡をかけた戦いが、いま幕を開ける。地球が荒廃した真相を解き明かしながら、激しい戦闘と複雑に絡み合った物語を体験しよう。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3489700/"
+    },
+    {
       "appid": 3280350,
       "name": "DEATH STRANDING 2: ON THE BEACH",
       "name_en": "DEATH STRANDING 2: ON THE BEACH",
@@ -227,7 +326,7 @@
       "final_formatted": "¥ 6,016",
       "review_desc": "非常に好評",
       "positive_rate": 89,
-      "total_reviews": 18185,
+      "total_reviews": 18366,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -276,7 +375,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 65,
-      "total_reviews": 46495,
+      "total_reviews": 46583,
       "deal_score": 69,
       "genres": [
         "アクション",
@@ -307,6 +406,55 @@
       "steam_url": "https://store.steampowered.com/app/1462040/"
     },
     {
+      "appid": 294100,
+      "name": "RimWorld",
+      "name_en": "RimWorld",
+      "publishers": [
+        "Ludeon Studios"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/80e383ef19353058791efe17a6485849246c9c17/ss_80e383ef19353058791efe17a6485849246c9c17.600x338.jpg?t=1782756789",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/a6158c5cef23ac8157b37dd3eb17f3c2d2649e93/ss_a6158c5cef23ac8157b37dd3eb17f3c2d2649e93.600x338.jpg?t=1782756789",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/cccfece4c643fd32d438642fbea1b980bc519a48/ss_cccfece4c643fd32d438642fbea1b980bc519a48.600x338.jpg?t=1782756789"
+      ],
+      "discount_percent": 20,
+      "initial_price": 3900,
+      "final_price": 3120,
+      "initial_formatted": "¥ 3,900",
+      "final_formatted": "¥ 3,120",
+      "review_desc": "非常に好評",
+      "positive_rate": 94,
+      "total_reviews": 212605,
+      "deal_score": 69,
+      "genres": [
+        "インディー",
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steamワークショップ",
+        "テキストサイズの調整",
+        "カメラの快適性",
+        "カスタム音量調整"
+      ],
+      "release_date": "2018年10月17日",
+      "supported_japanese": true,
+      "ai_overview": "知性のあるAIストーリーテラーによって織りなされるSFコロニーシミュレーションゲームです。人の性格、自然環境、銃撃戦、近接戦、気候、バイオーム、外交、対人関係、芸術、医学、貿易などをシミュレートし、ストーリーを生成します。",
+      "ai_pros": [
+        "MOD（Steamワークショップ）対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/294100/"
+    },
+    {
       "appid": 2909400,
       "name": "FINAL FANTASY VII REBIRTH",
       "name_en": "FINAL FANTASY VII REBIRTH",
@@ -327,7 +475,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 50,
-      "total_reviews": 27444,
+      "total_reviews": 27487,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -379,7 +527,7 @@
       "final_formatted": "¥ 2,800",
       "review_desc": "圧倒的に好評",
       "positive_rate": 96,
-      "total_reviews": 31166,
+      "total_reviews": 31192,
       "deal_score": 63,
       "genres": [
         "アドベンチャー",
@@ -429,7 +577,7 @@
       "final_formatted": "¥ 2,851",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 238272,
+      "total_reviews": 239684,
       "deal_score": 62,
       "genres": [
         "アクション",
@@ -460,55 +608,6 @@
       "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "appid": 4253570,
-      "name": "Reshine",
-      "name_en": "Reshine",
-      "publishers": [
-        "Quite OK Games"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/646bb149524f3e9fbe8e294fccf88c6d91247ac2/header_alt_assets_1.jpg?t=1795802478",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/f0215872516b966d44bba9c3392e9e55c32a4868/ss_f0215872516b966d44bba9c3392e9e55c32a4868.600x338.jpg?t=1795802478",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/cbaf797f385db8be5fbec496f334e13a014c7140/ss_cbaf797f385db8be5fbec496f334e13a014c7140.600x338.jpg?t=1795802478",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4253570/a25f36adff4aa06c5a60761022760dfcb9b4b831/ss_a25f36adff4aa06c5a60761022760dfcb9b4b831.600x338.jpg?t=1795802478"
-      ],
-      "discount_percent": 20,
-      "initial_price": 1280,
-      "final_price": 1024,
-      "initial_formatted": "¥ 1,280",
-      "final_formatted": "¥ 1,024",
-      "review_desc": "非常に好評",
-      "positive_rate": 96,
-      "total_reviews": 453,
-      "deal_score": 57,
-      "genres": [
-        "カジュアル",
-        "インディー",
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "テキストサイズの調整",
-        "カメラの快適性"
-      ],
-      "release_date": "2026年11月26日",
-      "supported_japanese": true,
-      "ai_overview": "長年蓄積した埃や錆、そして経年変化を丁寧に取り除き、時代を経たものの本来の姿を取り戻しましょう。Reshineは、ミニマルで心安らぐ体験です。様々な道具を使って、長い年月分の汚れが目の前で落ちていく様子をご覧ください。管理するものもプレッシャーも一切ありません。長い時を経たものに自分の手で新しい命を与える達成感をお楽しみください。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/4253570/"
-    },
-    {
       "appid": 5527800,
       "name": "No Asteroids",
       "name_en": "No Asteroids",
@@ -529,7 +628,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 95,
-      "total_reviews": 1241,
+      "total_reviews": 1680,
       "deal_score": 56,
       "genres": [
         "カジュアル",
@@ -579,7 +678,7 @@
       "final_formatted": "¥ 9,592",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 23931,
+      "total_reviews": 24275,
       "deal_score": 56,
       "genres": [
         "アクション"
@@ -607,102 +706,6 @@
       "steam_url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "appid": 4013270,
-      "name": "偽りのアリス -Retold Tale-",
-      "name_en": "The False Alice -Retold Tale-",
-      "publishers": [
-        "VISUAL ARTS"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4013270/b7994f0192a1637ee54a3adcc4dc692bc4fcdc7e/header_japanese.jpg?t=1795742617",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4013270/8ea36412db107e44baba0995af3ce79e55d278a9/ss_8ea36412db107e44baba0995af3ce79e55d278a9.600x338.jpg?t=1795742617",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4013270/b5a657ba1c6ca3236615a5dd51d8675c5517c557/ss_b5a657ba1c6ca3236615a5dd51d8675c5517c557.600x338.jpg?t=1795742617",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4013270/40bab79a4920ac232d3b3b14fcc8be45697d12cb/ss_40bab79a4920ac232d3b3b14fcc8be45697d12cb.600x338.jpg?t=1795742617"
-      ],
-      "discount_percent": 20,
-      "initial_price": 3500,
-      "final_price": 2800,
-      "initial_formatted": "¥ 3,500",
-      "final_formatted": "¥ 2,800",
-      "review_desc": "好評",
-      "positive_rate": 91,
-      "total_reviews": 500,
-      "deal_score": 54,
-      "genres": [
-        "アドベンチャー"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "カスタム音量調整",
-        "キーボードのみのオプション",
-        "マウスのみのオプション"
-      ],
-      "release_date": "2026年11月26日",
-      "supported_japanese": true,
-      "ai_overview": "そこは失敗作が集められた塵箱。目を覚ました『あなた』が出会うのは、三人の偽物の『アリス』。たった一人の本物になるために、偽物は殺し合う。――どの『アリス』が本物になるのか？　『あなた』の選択が、物語の結末を変えるダークファンタジーADV。",
-      "ai_pros": [
-        "アドベンチャー好きなら抑えておきたい注目作",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/4013270/"
-    },
-    {
-      "appid": 4356430,
-      "name": "『NBA 2K27』",
-      "name_en": "NBA 2K27",
-      "publishers": [
-        "2K"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/9152438fde7de9f4c20b4fd9072ba69f844dacab/header.jpg?t=1795798696",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/0202201bff9e57adf4913e9c8a21062c730e0b27/ss_0202201bff9e57adf4913e9c8a21062c730e0b27.600x338.jpg?t=1795798696",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/2a04508bf934834c93cfe5c91f27f45d3043a83d/ss_2a04508bf934834c93cfe5c91f27f45d3043a83d.600x338.jpg?t=1795798696",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/57773a1574208a10b2a5a12fdf3e0be991461475/ss_57773a1574208a10b2a5a12fdf3e0be991461475.600x338.jpg?t=1795798696"
-      ],
-      "discount_percent": 55,
-      "initial_price": 9460,
-      "final_price": 4257,
-      "initial_formatted": "¥ 9,460",
-      "final_formatted": "¥ 4,257",
-      "review_desc": "賛否両論",
-      "positive_rate": 50,
-      "total_reviews": 3909,
-      "deal_score": 50,
-      "genres": [
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
-      ],
-      "release_date": "2026年9月3日",
-      "supported_japanese": true,
-      "ai_overview": "『NBA 2K27』で終わりなき興奮を駆け抜けろ。マイキャリア、マイチーム、マイNBAで24時間いつでも頂点を目指し、あなたが夢見たバスケットボールを現実のものに！",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率50%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「RTX 2070」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2070",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4356430/"
-    },
-    {
       "appid": 4080220,
       "name": "EA SPORTS FC™ 27",
       "name_en": "EA SPORTS FC 27",
@@ -722,8 +725,8 @@
       "initial_formatted": "¥ 9,800",
       "final_formatted": "¥ 4,900",
       "review_desc": "賛否両論",
-      "positive_rate": 48,
-      "total_reviews": 15809,
+      "positive_rate": 49,
+      "total_reviews": 16101,
       "deal_score": 49,
       "genres": [
         "シミュレーション",
@@ -743,7 +746,7 @@
         "マルチプレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "直近レビューで賛否あり（好評率48%）：PC環境との相性や動作の重さに要注意",
+        "直近レビューで賛否あり（好評率49%）：PC環境との相性や動作の重さに要注意",
         "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
@@ -773,7 +776,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 100813,
+      "total_reviews": 101649,
       "deal_score": 39,
       "genres": [
         "レース",
