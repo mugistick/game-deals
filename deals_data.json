@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 09:07",
+  "updated_at": "2026-11-30 09:55",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 918942,
+      "total_reviews": 919545,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -59,6 +59,55 @@
       "steam_url": "https://store.steampowered.com/app/1091500/"
     },
     {
+      "appid": 2161700,
+      "name": "ペルソナ３ リロード",
+      "name_en": "Persona 3 Reload",
+      "publishers": [
+        "SEGA"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/ss_5008215f9acb361883505e3f948c9432f03ec65e.600x338.jpg?t=1764776430",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/ss_a5357e87ad2dae35811aa317a583ffe4332199e3.600x338.jpg?t=1764776430",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/ss_2209414b6a7ebcc0adb376bd3f0a2e0d3a0c118a.600x338.jpg?t=1764776430"
+      ],
+      "discount_percent": 65,
+      "initial_price": 7678,
+      "final_price": 2687,
+      "initial_formatted": "¥ 7,678",
+      "final_formatted": "¥ 2,687",
+      "review_desc": "非常に好評",
+      "positive_rate": 91,
+      "total_reviews": 46578,
+      "deal_score": 81,
+      "genres": [
+        "アドベンチャー",
+        "RPG",
+        "ストラテジー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "カスタム音量調整"
+      ],
+      "release_date": "2024年2月1日",
+      "supported_japanese": true,
+      "ai_overview": "『ペルソナ３』が、装いを新たに現行最新ハードにて生まれ変わる！",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計",
+        "要求スペックは軽め（GTX 1650目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1650",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/2161700/"
+    },
+    {
       "appid": 2052410,
       "name": "魔法使いの夜",
       "name_en": "WITCH ON THE HOLY NIGHT",
@@ -79,7 +128,7 @@
       "final_formatted": "¥ 3,300",
       "review_desc": "非常に好評",
       "positive_rate": 96,
-      "total_reviews": 7653,
+      "total_reviews": 7667,
       "deal_score": 74,
       "genres": [
         "アドベンチャー"
@@ -127,7 +176,7 @@
       "final_formatted": "¥ 2,154",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 881525,
+      "total_reviews": 883674,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -177,7 +226,7 @@
       "final_formatted": "¥ 2,402",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 19882,
+      "total_reviews": 19943,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -206,55 +255,6 @@
       "steam_url": "https://store.steampowered.com/app/2947440/"
     },
     {
-      "appid": 4656000,
-      "name": "BOMBANANA!",
-      "name_en": "BOMBANANA!",
-      "publishers": [
-        "TARK"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/99c086faba625a8d3bc459bab444087d257ccbe1/header.jpg?t=1795779405",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/429d033410531fc2ec6ba0cd24956868beaff095/ss_429d033410531fc2ec6ba0cd24956868beaff095.600x338.jpg?t=1795779405",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/e476a3ed312794922d58c9553130922acc7f393d/ss_e476a3ed312794922d58c9553130922acc7f393d.600x338.jpg?t=1795779405",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4656000/88b677bb5d6ec91c12ad8bfbdcc5faf3ff15a044/ss_88b677bb5d6ec91c12ad8bfbdcc5faf3ff15a044.600x338.jpg?t=1795779405"
-      ],
-      "discount_percent": 40,
-      "initial_price": 1050,
-      "final_price": 630,
-      "initial_formatted": "¥ 1,050",
-      "final_formatted": "¥ 630",
-      "review_desc": "圧倒的に好評",
-      "positive_rate": 97,
-      "total_reviews": 9187,
-      "deal_score": 70,
-      "genres": [
-        "カジュアル",
-        "インディー"
-      ],
-      "categories": [
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績",
-        "フルコントローラサポート"
-      ],
-      "release_date": "2026年9月2日",
-      "supported_japanese": true,
-      "ai_overview": "友達とサルと爆弾解除！「見猿」、「聞か猿」、「言わ猿」の三猿になって協力しよう。必要な情報は各自に一部だけ。意思疎通し、謎を解き、時間と勝負！爆発前に解除できる？",
-      "ai_pros": [
-        "フルコントローラー対応・オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「GTX 1050」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1050",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4656000/"
-    },
-    {
       "appid": 3489700,
       "name": "Stellar Blade™",
       "name_en": "Stellar Blade",
@@ -275,7 +275,7 @@
       "final_formatted": "¥ 5,346",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 63111,
+      "total_reviews": 63173,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -326,7 +326,7 @@
       "final_formatted": "¥ 6,016",
       "review_desc": "非常に好評",
       "positive_rate": 89,
-      "total_reviews": 18366,
+      "total_reviews": 18558,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -375,7 +375,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 65,
-      "total_reviews": 46583,
+      "total_reviews": 46690,
       "deal_score": 69,
       "genres": [
         "アクション",
@@ -426,7 +426,7 @@
       "final_formatted": "¥ 3,120",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 212605,
+      "total_reviews": 212694,
       "deal_score": 69,
       "genres": [
         "インディー",
@@ -475,7 +475,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 50,
-      "total_reviews": 27487,
+      "total_reviews": 27543,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -506,57 +506,6 @@
       "steam_url": "https://store.steampowered.com/app/2909400/"
     },
     {
-      "appid": 3101040,
-      "name": "魔法少女ノ魔女裁判",
-      "name_en": "Magical Girl Witch Trials",
-      "publishers": [
-        "Re,AER",
-        "CIRCLE LINE GAMES"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1789891545",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/6b66a3dc43a2f99d365ce94dc0a28ff23e742b53/ss_6b66a3dc43a2f99d365ce94dc0a28ff23e742b53.600x338.jpg?t=1789891545",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/5e02b3b022f7dc55abe50259ee6cca01b80d7b9b/ss_5e02b3b022f7dc55abe50259ee6cca01b80d7b9b.600x338.jpg?t=1789891545",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/64ce6ae5d1d9c88307373f4a9429843659fe497d/ss_64ce6ae5d1d9c88307373f4a9429843659fe497d.600x338.jpg?t=1789891545"
-      ],
-      "discount_percent": 20,
-      "initial_price": 3500,
-      "final_price": 2800,
-      "initial_formatted": "¥ 3,500",
-      "final_formatted": "¥ 2,800",
-      "review_desc": "圧倒的に好評",
-      "positive_rate": 96,
-      "total_reviews": 31192,
-      "deal_score": 63,
-      "genres": [
-        "アドベンチャー",
-        "インディー",
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "カスタム音量調整",
-        "マウスのみのオプション",
-        "時間制限付き入力なしでプレイ可能",
-        "タッチのみのオプション"
-      ],
-      "release_date": "2025年7月18日",
-      "supported_japanese": true,
-      "ai_overview": "少女たちが目覚めると、そこは見知らぬ牢屋敷――。来るべき「魔女裁判」に向け、牢屋敷を捜査して、少女に混ざりこんだ魔女を炙り出せ。魔女の魔法と嘘を暴き、処刑せよ。「Acacia」が送る魔法議論×ADVミステリー。",
-      "ai_pros": [
-        "アドベンチャー / インディー好きなら抑えておきたい注目作"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": false,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3101040/"
-    },
-    {
       "appid": 3240220,
       "name": "グランド・セフト・オートV エンハンスト",
       "name_en": "Grand Theft Auto V Enhanced",
@@ -577,7 +526,7 @@
       "final_formatted": "¥ 2,851",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 239684,
+      "total_reviews": 240952,
       "deal_score": 62,
       "genres": [
         "アクション",
@@ -628,8 +577,8 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 95,
-      "total_reviews": 1680,
-      "deal_score": 56,
+      "total_reviews": 2206,
+      "deal_score": 60,
       "genres": [
         "カジュアル",
         "インディー",
@@ -678,7 +627,7 @@
       "final_formatted": "¥ 9,592",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 24275,
+      "total_reviews": 24636,
       "deal_score": 56,
       "genres": [
         "アクション"
@@ -706,6 +655,55 @@
       "steam_url": "https://store.steampowered.com/app/2288340/"
     },
     {
+      "appid": 1808500,
+      "name": "ARC Raiders",
+      "name_en": "ARC Raiders",
+      "publishers": [
+        "Embark Studios"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/28261332e481ebd131af413063dbda81f145641b/header_alt_assets_10.jpg?t=1795511323",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/1763664f3ea80080867eafa751685b7feec950c8/ss_1763664f3ea80080867eafa751685b7feec950c8.600x338.jpg?t=1795511323",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/5188aa2b07920afe9753409ea9fe3d1324cfc294/ss_5188aa2b07920afe9753409ea9fe3d1324cfc294.600x338.jpg?t=1795511323",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/155fc161a45949e61f41e473282f9ed7ec221efe/ss_155fc161a45949e61f41e473282f9ed7ec221efe.600x338.jpg?t=1795511323"
+      ],
+      "discount_percent": 50,
+      "initial_price": 6390,
+      "final_price": 3195,
+      "initial_formatted": "¥ 6,390",
+      "final_formatted": "¥ 3,195",
+      "review_desc": "賛否両論",
+      "positive_rate": 63,
+      "total_reviews": 313868,
+      "deal_score": 54,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ",
+        "オンライン協力プレイ"
+      ],
+      "release_date": "2025年10月30日",
+      "supported_japanese": true,
+      "ai_overview": "『ARC Raiders』は、ARC と呼ばれる謎の機械によって荒廃した、危険に満ちた未来の地球を舞台とするマルチプレイヤー・エクストラクションアドベンチャーです。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率63%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 2070」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2070",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/1808500/"
+    },
+    {
       "appid": 4080220,
       "name": "EA SPORTS FC™ 27",
       "name_en": "EA SPORTS FC 27",
@@ -726,7 +724,7 @@
       "final_formatted": "¥ 4,900",
       "review_desc": "賛否両論",
       "positive_rate": 49,
-      "total_reviews": 16101,
+      "total_reviews": 16388,
       "deal_score": 49,
       "genres": [
         "シミュレーション",
@@ -776,7 +774,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 101649,
+      "total_reviews": 102471,
       "deal_score": 39,
       "genres": [
         "レース",
