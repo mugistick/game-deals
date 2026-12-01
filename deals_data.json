@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 09:55",
+  "updated_at": "2026-12-01 17:46",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 919545,
+      "total_reviews": 920141,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -59,53 +59,53 @@
       "steam_url": "https://store.steampowered.com/app/1091500/"
     },
     {
-      "appid": 2161700,
-      "name": "ペルソナ３ リロード",
-      "name_en": "Persona 3 Reload",
+      "appid": 2215430,
+      "name": "Ghost of Tsushima DIRECTOR'S CUT",
+      "name_en": "Ghost of Tsushima DIRECTORS CUT",
       "publishers": [
-        "SEGA"
+        "PlayStation Publishing LLC"
       ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/header.jpg?t=1764776430",
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/ss_5008215f9acb361883505e3f948c9432f03ec65e.600x338.jpg?t=1764776430",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/ss_a5357e87ad2dae35811aa317a583ffe4332199e3.600x338.jpg?t=1764776430",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2161700/ss_2209414b6a7ebcc0adb376bd3f0a2e0d3a0c118a.600x338.jpg?t=1764776430"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_51eb1a47a41271abb0aa781de576f704d95b601b.600x338.jpg?t=1763409398",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_d60e16422fc1605181e0fedee3e2cfc1e02c750e.600x338.jpg?t=1763409398",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/ss_11409331d57966ef193d66ffcded569d02a4e034.600x338.jpg?t=1763409398"
       ],
-      "discount_percent": 65,
-      "initial_price": 7678,
-      "final_price": 2687,
-      "initial_formatted": "¥ 7,678",
-      "final_formatted": "¥ 2,687",
+      "discount_percent": 50,
+      "initial_price": 7590,
+      "final_price": 3795,
+      "initial_formatted": "¥ 7,590",
+      "final_formatted": "¥ 3,795",
       "review_desc": "非常に好評",
-      "positive_rate": 91,
-      "total_reviews": 46578,
-      "deal_score": 81,
+      "positive_rate": 89,
+      "total_reviews": 67055,
+      "deal_score": 80,
       "genres": [
-        "アドベンチャー",
-        "RPG",
-        "ストラテジー"
+        "アクション",
+        "アドベンチャー"
       ],
       "categories": [
         "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "カスタム音量調整"
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
       ],
-      "release_date": "2024年2月1日",
+      "release_date": "2024年5月16日",
       "supported_japanese": true,
-      "ai_overview": "『ペルソナ３』が、装いを新たに現行最新ハードにて生まれ変わる！",
+      "ai_overview": "嵐が、来る。『Ghost of Tsushima DIRECTOR’S CUT』のPC用完全版でオープンワールド時代劇アクションアドベンチャーへ足を踏み入れ、自身の道を切り開こう。本作はSucker Punch Productions、Nixxes Software、PlayStation Studiosの共同制作でお届けします。",
       "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計",
-        "要求スペックは軽め（GTX 1650目安）で幅広いPCで快適動作"
+        "オンライン協力プレイ対応で快適に遊べる設計"
       ],
-      "ai_cons": [],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
       "picked_reviews": [],
-      "gpu_hint": "GTX 1650",
+      "gpu_hint": "RTX 2060",
       "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/2161700/"
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2215430/"
     },
     {
       "appid": 2052410,
@@ -128,7 +128,7 @@
       "final_formatted": "¥ 3,300",
       "review_desc": "非常に好評",
       "positive_rate": 96,
-      "total_reviews": 7667,
+      "total_reviews": 7682,
       "deal_score": 74,
       "genres": [
         "アドベンチャー"
@@ -176,7 +176,7 @@
       "final_formatted": "¥ 2,154",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 883674,
+      "total_reviews": 885192,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -226,7 +226,7 @@
       "final_formatted": "¥ 2,402",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 19943,
+      "total_reviews": 20006,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -275,7 +275,7 @@
       "final_formatted": "¥ 5,346",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 63173,
+      "total_reviews": 63212,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -326,7 +326,7 @@
       "final_formatted": "¥ 6,016",
       "review_desc": "非常に好評",
       "positive_rate": 89,
-      "total_reviews": 18558,
+      "total_reviews": 18706,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -375,7 +375,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 65,
-      "total_reviews": 46690,
+      "total_reviews": 46787,
       "deal_score": 69,
       "genres": [
         "アクション",
@@ -426,7 +426,7 @@
       "final_formatted": "¥ 3,120",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 212694,
+      "total_reviews": 212766,
       "deal_score": 69,
       "genres": [
         "インディー",
@@ -474,9 +474,9 @@
       "initial_formatted": "¥ 6,578",
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
-      "positive_rate": 50,
-      "total_reviews": 27543,
-      "deal_score": 63,
+      "positive_rate": 51,
+      "total_reviews": 27602,
+      "deal_score": 64,
       "genres": [
         "アクション",
         "アドベンチャー",
@@ -496,7 +496,7 @@
         "フルコントローラー対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率50%）：ゲームシステムや難易度の事前確認を推奨",
+        "好みが分かれる作品（好評率51%）：ゲームシステムや難易度の事前確認を推奨",
         "高負荷3Dグラフィック：快適プレイには「RTX 2070」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
@@ -526,7 +526,7 @@
       "final_formatted": "¥ 2,851",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 240952,
+      "total_reviews": 241793,
       "deal_score": 62,
       "genres": [
         "アクション",
@@ -564,11 +564,11 @@
         "Unruled Games"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1795785016",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/d62c870790fcce767edd856ce3e7e6df2a9b1395/header.jpg?t=1796064209",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/1557480638a245a74dcb7210220ca5a2eae66ecb/ss_1557480638a245a74dcb7210220ca5a2eae66ecb.600x338.jpg?t=1795785016",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6d01f427dfeb37082da8d430b5d5b12b3b67636c/ss_6d01f427dfeb37082da8d430b5d5b12b3b67636c.600x338.jpg?t=1795785016",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d/ss_f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d.600x338.jpg?t=1795785016"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/1557480638a245a74dcb7210220ca5a2eae66ecb/ss_1557480638a245a74dcb7210220ca5a2eae66ecb.600x338.jpg?t=1796064209",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/6d01f427dfeb37082da8d430b5d5b12b3b67636c/ss_6d01f427dfeb37082da8d430b5d5b12b3b67636c.600x338.jpg?t=1796064209",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5527800/f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d/ss_f4b361b1955b12e7b2dd3bc37eeb9fc03431ef1d.600x338.jpg?t=1796064209"
       ],
       "discount_percent": 20,
       "initial_price": 1150,
@@ -577,7 +577,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 95,
-      "total_reviews": 2206,
+      "total_reviews": 2607,
       "deal_score": 60,
       "genres": [
         "カジュアル",
@@ -614,11 +614,11 @@
         "Bandai Namco Entertainment Inc."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1795172278",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796112708",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1795172278",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1795172278",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1795172278"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1796112708",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1796112708",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1796112708"
       ],
       "discount_percent": 20,
       "initial_price": 11990,
@@ -627,7 +627,7 @@
       "final_formatted": "¥ 9,592",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 24636,
+      "total_reviews": 24937,
       "deal_score": 56,
       "genres": [
         "アクション"
@@ -675,7 +675,7 @@
       "final_formatted": "¥ 3,195",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 313868,
+      "total_reviews": 314112,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -724,7 +724,7 @@
       "final_formatted": "¥ 4,900",
       "review_desc": "賛否両論",
       "positive_rate": 49,
-      "total_reviews": 16388,
+      "total_reviews": 16603,
       "deal_score": 49,
       "genres": [
         "シミュレーション",
@@ -774,7 +774,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 102471,
+      "total_reviews": 102968,
       "deal_score": 39,
       "genres": [
         "レース",
