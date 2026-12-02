@@ -2,8 +2,10 @@ name: Daily Steam Deals Update
 
 on:
   schedule:
-    # 毎日 04:00 AM (日本時間 / UTC 19:00) に自動実行（Steamの毎日午前2〜3時のセール切り替え直後）
-    - cron: '0 19 * * *'
+    # 1回目: 毎日 03:37 AM (日本時間 / UTC 18:37) に自動実行（:00集中によるGitHub遅延回避）
+    - cron: '37 18 * * *'
+    # 2回目（予備）: 毎日 08:23 AM (日本時間 / UTC 23:23) に自動実行（11:30の下書き作成前の保険）
+    - cron: '23 23 * * *'
   workflow_dispatch: # GitHubの管理画面からいつでも手動1クリックで即時更新も可能
 
 permissions:
