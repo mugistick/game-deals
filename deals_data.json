@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 04:54",
+  "updated_at": "2026-12-04 07:11",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 921191,
+      "total_reviews": 921236,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 2,154",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 886751,
+      "total_reviews": 886845,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -129,7 +129,7 @@
       "final_formatted": "¥ 2,402",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 20136,
+      "total_reviews": 20137,
       "deal_score": 69,
       "genres": [
         "アクション",
@@ -157,55 +157,6 @@
       "has_controller": true,
       "is_heavy_3d": true,
       "steam_url": "https://store.steampowered.com/app/2947440/"
-    },
-    {
-      "appid": 294100,
-      "name": "RimWorld",
-      "name_en": "RimWorld",
-      "publishers": [
-        "Ludeon Studios"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/80e383ef19353058791efe17a6485849246c9c17/ss_80e383ef19353058791efe17a6485849246c9c17.600x338.jpg?t=1782756789",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/a6158c5cef23ac8157b37dd3eb17f3c2d2649e93/ss_a6158c5cef23ac8157b37dd3eb17f3c2d2649e93.600x338.jpg?t=1782756789",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/cccfece4c643fd32d438642fbea1b980bc519a48/ss_cccfece4c643fd32d438642fbea1b980bc519a48.600x338.jpg?t=1782756789"
-      ],
-      "discount_percent": 20,
-      "initial_price": 3900,
-      "final_price": 3120,
-      "initial_formatted": "¥ 3,900",
-      "final_formatted": "¥ 3,120",
-      "review_desc": "非常に好評",
-      "positive_rate": 94,
-      "total_reviews": 212880,
-      "deal_score": 69,
-      "genres": [
-        "インディー",
-        "シミュレーション",
-        "ストラテジー"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steamワークショップ",
-        "テキストサイズの調整",
-        "カメラの快適性",
-        "カスタム音量調整"
-      ],
-      "release_date": "2018年10月17日",
-      "supported_japanese": true,
-      "ai_overview": "知性のあるAIストーリーテラーによって織りなされるSFコロニーシミュレーションゲームです。人の性格、自然環境、銃撃戦、近接戦、気候、バイオーム、外交、対人関係、芸術、医学、貿易などをシミュレートし、ストーリーを生成します。",
-      "ai_pros": [
-        "MOD（Steamワークショップ）対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/294100/"
     },
     {
       "appid": 2914150,
@@ -277,7 +228,7 @@
       "final_formatted": "¥ 4,504",
       "review_desc": "非常に好評",
       "positive_rate": 82,
-      "total_reviews": 41671,
+      "total_reviews": 41670,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -327,7 +278,7 @@
       "final_formatted": "¥ 2,851",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 242569,
+      "total_reviews": 242609,
       "deal_score": 62,
       "genres": [
         "アクション",
@@ -428,7 +379,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 95,
-      "total_reviews": 3111,
+      "total_reviews": 3124,
       "deal_score": 60,
       "genres": [
         "カジュアル",
@@ -477,9 +428,9 @@
       "initial_formatted": "¥ 1,150",
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
-      "positive_rate": 96,
-      "total_reviews": 1066,
-      "deal_score": 57,
+      "positive_rate": 97,
+      "total_reviews": 1104,
+      "deal_score": 58,
       "genres": [
         "シミュレーション"
       ],
@@ -526,7 +477,7 @@
       "final_formatted": "¥ 9,592",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 25093,
+      "total_reviews": 25095,
       "deal_score": 56,
       "genres": [
         "アクション"
@@ -554,6 +505,57 @@
       "steam_url": "https://store.steampowered.com/app/2288340/"
     },
     {
+      "appid": 3020510,
+      "name": "Heroes' Vow: Three Kingdoms",
+      "name_en": "Heroes Vow: Three Kingdoms",
+      "publishers": [
+        "Free Wing",
+        "NPC Entertainment"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020510/5da5e2f53fa0a7b7d7eb97f6006f8567dd60f663/header_japanese.jpg?t=1793698016",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020510/f654884a00a2826ec1abb19a35e1c5b73307dfe3/ss_f654884a00a2826ec1abb19a35e1c5b73307dfe3.600x338.jpg?t=1793698016",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020510/334c2e77b1cae63b2b9fcb59ec2d01bbf75917f6/ss_334c2e77b1cae63b2b9fcb59ec2d01bbf75917f6.600x338.jpg?t=1793698016",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3020510/12983b1ef6a77f82addfc097ef4637702e30e3ef/ss_12983b1ef6a77f82addfc097ef4637702e30e3ef.600x338.jpg?t=1793698016"
+      ],
+      "discount_percent": 20,
+      "initial_price": 2300,
+      "final_price": 1840,
+      "initial_formatted": "¥ 2,300",
+      "final_formatted": "¥ 1,840",
+      "review_desc": "非常に好評",
+      "positive_rate": 87,
+      "total_reviews": 7910,
+      "deal_score": 56,
+      "genres": [
+        "インディー",
+        "RPG",
+        "シミュレーション",
+        "ストラテジー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "Steamクラウド",
+        "ファミリーシェアリング"
+      ],
+      "release_date": "2026年9月23日",
+      "supported_japanese": true,
+      "ai_overview": "本作は三国志を背景としたRPGサンドボックスゲームです。あなたは一人の英雄となり、後漢末期の三国世界で思うままに振る舞うことができます。君主、臣下、あるいは隠者として生きることも可能です。交友、結婚と子育て、一族の運営、邸宅の管理、自身や仲間たちの育成、内政の処理、精鋭部隊の訓練、歴史的な大事件の体験や改変を行い、最後には武力で天下を席巻し、民心を掴んで天下統一を果たします。",
+      "ai_pros": [
+        "クラウドセーブ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX2060",
+      "has_controller": false,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3020510/"
+    },
+    {
       "appid": 381210,
       "name": "デッドバイデイライト",
       "name_en": "Dead by Daylight",
@@ -574,7 +576,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 702700,
+      "total_reviews": 702708,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -623,7 +625,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52417,
+      "total_reviews": 52419,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -673,7 +675,7 @@
       "final_formatted": "¥ 5,560",
       "review_desc": "賛否両論",
       "positive_rate": 49,
-      "total_reviews": 16968,
+      "total_reviews": 16989,
       "deal_score": 53,
       "genres": [
         "シミュレーション",
@@ -723,7 +725,7 @@
       "final_formatted": "¥ 2,622",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 124,
+      "total_reviews": 125,
       "deal_score": 51,
       "genres": [
         "アクション",
@@ -772,7 +774,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205535,
+      "total_reviews": 205537,
       "deal_score": 35,
       "genres": [
         "アクション",
