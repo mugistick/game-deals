@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04 20:35",
+  "updated_at": "2026-12-05 10:16",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 798",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 82067,
+      "total_reviews": 82082,
       "deal_score": 84,
       "genres": [
         "アクション"
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 921419,
+      "total_reviews": 921715,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -127,7 +127,7 @@
       "final_formatted": "¥ 777",
       "review_desc": "やや好評",
       "positive_rate": 76,
-      "total_reviews": 323882,
+      "total_reviews": 323899,
       "deal_score": 71,
       "genres": [
         "アクション"
@@ -175,7 +175,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 119674,
+      "total_reviews": 119703,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -204,53 +204,54 @@
       "steam_url": "https://store.steampowered.com/app/3764200/"
     },
     {
-      "appid": 294100,
-      "name": "RimWorld",
-      "name_en": "RimWorld",
+      "appid": 2947440,
+      "name": "SILENT HILL f",
+      "name_en": "SILENT HILL f",
       "publishers": [
-        "Ludeon Studios"
+        "KONAMI"
       ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/76e0613b8197327299d5dbabb0a7fd7828a689a2/header.jpg?t=1782756789",
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/80e383ef19353058791efe17a6485849246c9c17/ss_80e383ef19353058791efe17a6485849246c9c17.600x338.jpg?t=1782756789",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/a6158c5cef23ac8157b37dd3eb17f3c2d2649e93/ss_a6158c5cef23ac8157b37dd3eb17f3c2d2649e93.600x338.jpg?t=1782756789",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/cccfece4c643fd32d438642fbea1b980bc519a48/ss_cccfece4c643fd32d438642fbea1b980bc519a48.600x338.jpg?t=1782756789"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/93e420a6665b42229735a3495b86bd35b7cb8c53/ss_93e420a6665b42229735a3495b86bd35b7cb8c53.600x338.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/fdfc1171e15f271eb16750cd0e5575e5e312a6af/ss_fdfc1171e15f271eb16750cd0e5575e5e312a6af.600x338.jpg?t=1770169624",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/212938a6419ccb6f2d2b6bdfe9c09a2600b7d846/ss_212938a6419ccb6f2d2b6bdfe9c09a2600b7d846.600x338.jpg?t=1770169624"
       ],
-      "discount_percent": 20,
-      "initial_price": 3900,
-      "final_price": 3120,
-      "initial_formatted": "¥ 3,900",
-      "final_formatted": "¥ 3,120",
-      "review_desc": "非常に好評",
-      "positive_rate": 94,
-      "total_reviews": 212950,
+      "discount_percent": 72,
+      "initial_price": 8580,
+      "final_price": 2402,
+      "initial_formatted": "¥ 8,580",
+      "final_formatted": "¥ 2,402",
+      "review_desc": "やや好評",
+      "positive_rate": 74,
+      "total_reviews": 20189,
       "deal_score": 69,
       "genres": [
-        "インディー",
-        "シミュレーション",
-        "ストラテジー"
+        "アクション",
+        "アドベンチャー"
       ],
       "categories": [
         "シングルプレイヤー",
-        "Steamワークショップ",
-        "テキストサイズの調整",
-        "カメラの快適性",
+        "Steam実績",
+        "フルコントローラサポート",
+        "色のオプション",
         "カスタム音量調整"
       ],
-      "release_date": "2018年10月17日",
+      "release_date": "2025年9月24日",
       "supported_japanese": true,
-      "ai_overview": "知性のあるAIストーリーテラーによって織りなされるSFコロニーシミュレーションゲームです。人の性格、自然環境、銃撃戦、近接戦、気候、バイオーム、外交、対人関係、芸術、医学、貿易などをシミュレートし、ストーリーを生成します。",
+      "ai_overview": "山々に囲まれた日本の田舎町・戎ヶ丘に住む主人公の高校生・深水雛子（しみず ひなこ）。彼女の日常は、謎の白い「バケモノ」によって突如崩れ去った。変り果てた見慣れた町を探索し、戦い、謎を解きながら、やがて彼女はある「結末」にたどり着く。",
       "ai_pros": [
-        "MOD（Steamワークショップ）対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+        "フルコントローラー対応で快適に遊べる設計"
       ],
-      "ai_cons": [],
+      "ai_cons": [
+        "好みが分かれる作品（好評率74%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 2080」以上のPC環境を推奨"
+      ],
       "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
+      "gpu_hint": "RTX 2080",
       "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/294100/"
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2947440/"
     },
     {
       "appid": 3357650,
@@ -273,7 +274,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37471,
+      "total_reviews": 37490,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -302,6 +303,56 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 5207980,
+      "name": "OUTLIER",
+      "name_en": "OUTLIER",
+      "publishers": [
+        "PEPPERTUNA"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1796180338",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/36750a8ace54039076cc1e2618bfda6bd5a20f57/ss_36750a8ace54039076cc1e2618bfda6bd5a20f57.600x338.jpg?t=1796180338",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/afaa895ce4708b1434d42427a3382082e562ea26/ss_afaa895ce4708b1434d42427a3382082e562ea26.600x338.jpg?t=1796180338",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/705b8209c81dc48094d4febcd1bfd3fe0bc24b7c/ss_705b8209c81dc48094d4febcd1bfd3fe0bc24b7c.600x338.jpg?t=1796180338"
+      ],
+      "discount_percent": 38,
+      "initial_price": 880,
+      "final_price": 545,
+      "initial_formatted": "¥ 880",
+      "final_formatted": "¥ 545",
+      "review_desc": "好評",
+      "positive_rate": 93,
+      "total_reviews": 500,
+      "deal_score": 64,
+      "genres": [
+        "アクション",
+        "カジュアル",
+        "インディー"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "テキストサイズの調整",
+        "カメラの快適性"
+      ],
+      "release_date": "2026年12月1日",
+      "supported_japanese": true,
+      "ai_overview": "最大16人で遊べる、バックルームが舞台のオンラインかくれんぼ。地図にないエリアで、奇妙な症状が広がり始めています。おそろいの防護服を着た群衆に紛れて、抑えきれない衝動をこっそり発散しましょう。監視員の目が光るなか、最後まで何食わぬ顔でいられますか？",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3060",
+      "has_controller": false,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/5207980/"
+    },
+    {
       "appid": 3240220,
       "name": "グランド・セフト・オートV エンハンスト",
       "name_en": "Grand Theft Auto V Enhanced",
@@ -322,7 +373,7 @@
       "final_formatted": "¥ 2,851",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 242730,
+      "total_reviews": 242937,
       "deal_score": 62,
       "genres": [
         "アクション",
@@ -353,56 +404,6 @@
       "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "appid": 5207980,
-      "name": "OUTLIER",
-      "name_en": "OUTLIER",
-      "publishers": [
-        "PEPPERTUNA"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/c50ef37cc1e9a35b026f4e7f659ef20cf8a6cd1b/header.jpg?t=1796180338",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/36750a8ace54039076cc1e2618bfda6bd5a20f57/ss_36750a8ace54039076cc1e2618bfda6bd5a20f57.600x338.jpg?t=1796180338",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/afaa895ce4708b1434d42427a3382082e562ea26/ss_afaa895ce4708b1434d42427a3382082e562ea26.600x338.jpg?t=1796180338",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5207980/705b8209c81dc48094d4febcd1bfd3fe0bc24b7c/ss_705b8209c81dc48094d4febcd1bfd3fe0bc24b7c.600x338.jpg?t=1796180338"
-      ],
-      "discount_percent": 38,
-      "initial_price": 880,
-      "final_price": 545,
-      "initial_formatted": "¥ 880",
-      "final_formatted": "¥ 545",
-      "review_desc": "好評",
-      "positive_rate": 90,
-      "total_reviews": 500,
-      "deal_score": 62,
-      "genres": [
-        "アクション",
-        "カジュアル",
-        "インディー"
-      ],
-      "categories": [
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "テキストサイズの調整",
-        "カメラの快適性"
-      ],
-      "release_date": "2026年12月1日",
-      "supported_japanese": true,
-      "ai_overview": "最大16人で遊べる、バックルームが舞台のオンラインかくれんぼ。地図にないエリアで、奇妙な症状が広がり始めています。おそろいの防護服を着た群衆に紛れて、抑えきれない衝動をこっそり発散しましょう。監視員の目が光るなか、最後まで何食わぬ顔でいられますか？",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": false,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/5207980/"
-    },
-    {
       "appid": 2638890,
       "name": "鬼武者 Way of the Sword",
       "name_en": "Onimusha: Way of the Sword",
@@ -422,8 +423,8 @@
       "initial_formatted": "¥ 8,990",
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
-      "positive_rate": 89,
-      "total_reviews": 18800,
+      "positive_rate": 90,
+      "total_reviews": 18807,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -473,7 +474,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 1392,
+      "total_reviews": 1690,
       "deal_score": 58,
       "genres": [
         "シミュレーション"
@@ -521,7 +522,7 @@
       "final_formatted": "¥ 9,592",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 25129,
+      "total_reviews": 25163,
       "deal_score": 56,
       "genres": [
         "アクション"
@@ -569,7 +570,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 702778,
+      "total_reviews": 702852,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -618,7 +619,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52424,
+      "total_reviews": 52438,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -655,11 +656,11 @@
         "Electronic Arts"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1793610006",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.600x338.jpg?t=1793610006",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1793610006",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.600x338.jpg?t=1793610006"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.600x338.jpg?t=1796407205",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1796407205",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.600x338.jpg?t=1796407205"
       ],
       "discount_percent": 60,
       "initial_price": 13900,
@@ -668,7 +669,7 @@
       "final_formatted": "¥ 5,560",
       "review_desc": "賛否両論",
       "positive_rate": 49,
-      "total_reviews": 17060,
+      "total_reviews": 17168,
       "deal_score": 53,
       "genres": [
         "シミュレーション",
@@ -718,7 +719,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "賛否両論",
       "positive_rate": 44,
-      "total_reviews": 79646,
+      "total_reviews": 79663,
       "deal_score": 37,
       "genres": [
         "アクション",
@@ -768,7 +769,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205556,
+      "total_reviews": 205575,
       "deal_score": 35,
       "genres": [
         "アクション",
