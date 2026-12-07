@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 09:34",
+  "updated_at": "2026-12-07 13:22",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 798",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 82122,
+      "total_reviews": 82130,
       "deal_score": 84,
       "genres": [
         "アクション"
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 922735,
+      "total_reviews": 922821,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -127,7 +127,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 119862,
+      "total_reviews": 119877,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -176,7 +176,7 @@
       "final_formatted": "¥ 2,402",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 20316,
+      "total_reviews": 20328,
       "deal_score": 69,
       "genres": [
         "アクション",
@@ -226,7 +226,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37580,
+      "total_reviews": 37591,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -274,9 +274,9 @@
       "initial_formatted": "¥ 880",
       "final_formatted": "¥ 545",
       "review_desc": "非常に好評",
-      "positive_rate": 92,
+      "positive_rate": 93,
       "total_reviews": 500,
-      "deal_score": 63,
+      "deal_score": 64,
       "genres": [
         "アクション",
         "カジュアル",
@@ -325,7 +325,7 @@
       "final_formatted": "¥ 2,851",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 243641,
+      "total_reviews": 243678,
       "deal_score": 62,
       "genres": [
         "アクション",
@@ -376,7 +376,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 3052,
+      "total_reviews": 3178,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -424,7 +424,7 @@
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 18853,
+      "total_reviews": 18861,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -474,7 +474,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 95,
-      "total_reviews": 3618,
+      "total_reviews": 3635,
       "deal_score": 60,
       "genres": [
         "カジュアル",
@@ -524,7 +524,7 @@
       "final_formatted": "¥ 9,592",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25301,
+      "total_reviews": 25310,
       "deal_score": 57,
       "genres": [
         "アクション"
@@ -572,7 +572,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703142,
+      "total_reviews": 703160,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -621,7 +621,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52480,
+      "total_reviews": 52481,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -671,7 +671,7 @@
       "final_formatted": "¥ 5,560",
       "review_desc": "賛否両論",
       "positive_rate": 48,
-      "total_reviews": 17495,
+      "total_reviews": 17514,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -721,7 +721,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "賛否両論",
       "positive_rate": 44,
-      "total_reviews": 79715,
+      "total_reviews": 79719,
       "deal_score": 37,
       "genres": [
         "アクション",
@@ -771,7 +771,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205693,
+      "total_reviews": 205702,
       "deal_score": 35,
       "genres": [
         "アクション",
