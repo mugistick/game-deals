@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 13:22",
+  "updated_at": "2026-12-08 15:14",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 798",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 82130,
+      "total_reviews": 82166,
       "deal_score": 84,
       "genres": [
         "アクション"
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 922821,
+      "total_reviews": 923265,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -107,6 +107,106 @@
       "steam_url": "https://store.steampowered.com/app/1091500/"
     },
     {
+      "appid": 251570,
+      "name": "7 Days to Die",
+      "name_en": "7 Days to Die",
+      "publishers": [
+        "The Fun Pimps Entertainment LLC"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/766ed3debfe7b894fbb5650aa89fa213fa254d5d/ss_766ed3debfe7b894fbb5650aa89fa213fa254d5d.600x338.jpg?t=1796335623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/2d243d95de4989b37df448f29de123f0d662088c/ss_2d243d95de4989b37df448f29de123f0d662088c.600x338.jpg?t=1796335623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/33edbeefc7f5ff8ccda4bda274b01eff84eb4eb8/ss_33edbeefc7f5ff8ccda4bda274b01eff84eb4eb8.600x338.jpg?t=1796335623"
+      ],
+      "discount_percent": 45,
+      "initial_price": 4900,
+      "final_price": 2695,
+      "initial_formatted": "¥ 4,900",
+      "final_formatted": "¥ 2,695",
+      "review_desc": "非常に好評",
+      "positive_rate": 87,
+      "total_reviews": 282501,
+      "deal_score": 77,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "LAN PvP"
+      ],
+      "release_date": "2024年7月25日",
+      "supported_japanese": true,
+      "ai_overview": "『7 Days to Die』は、FPS、サバイバルホラー、タワーディフェンス、ロールプレイングゲームをユニークに組み合わせたオープンワールド型のゲームです。元祖ゾンビサバイバルなサンドボックスRPGゲームをプレイしましょう。ナベズゲインがあなたを待っています！",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/251570/"
+    },
+    {
+      "appid": 1217060,
+      "name": "Gunfire Reborn",
+      "name_en": "Gunfire Reborn",
+      "publishers": [
+        "Duoyi Games"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/88cd30392a3430cebf6d28be76db2f886ea7af25/header_alt_assets_1.jpg?t=1796642467",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/ss_766c04e48e2c7b3d86406368c8c4b4b9cfddedcc.600x338.jpg?t=1796642467",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/ss_b489e3c646b594f7c1a066a4657cad1006468050.600x338.jpg?t=1796642467",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/ss_f2018a6b4525a0142e4a50776f7f06186881c185.600x338.jpg?t=1796642467"
+      ],
+      "discount_percent": 45,
+      "initial_price": 2050,
+      "final_price": 1127,
+      "initial_formatted": "¥ 2,050",
+      "final_formatted": "¥ 1,127",
+      "review_desc": "非常に好評",
+      "positive_rate": 88,
+      "total_reviews": 88885,
+      "deal_score": 72,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "Steam実績"
+      ],
+      "release_date": "2021年11月17日",
+      "supported_japanese": true,
+      "ai_overview": "Gunfire Rebornは、FPS、Roguelite、RPG内容を備えたアドベンチャーレベルのゲームです。プレイヤーはさまざまな能力を持つヒーローを操作して、さまざまな成長やゲームプレイを体験したり、ランダムにドロップした武器を使用してランダムな世界で冒険したりできます。このゲームは、シングルプレイもでき、または最大4人の協力プレイもできます。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（GTX 1060目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1060",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/1217060/"
+    },
+    {
       "appid": 3764200,
       "name": "BIOHAZARD requiem",
       "name_en": "Resident Evil Requiem",
@@ -126,9 +226,9 @@
       "initial_formatted": "¥ 8,990",
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
-      "positive_rate": 87,
-      "total_reviews": 119877,
-      "deal_score": 71,
+      "positive_rate": 86,
+      "total_reviews": 119968,
+      "deal_score": 70,
       "genres": [
         "アクション",
         "アドベンチャー"
@@ -176,7 +276,7 @@
       "final_formatted": "¥ 2,402",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 20328,
+      "total_reviews": 20380,
       "deal_score": 69,
       "genres": [
         "アクション",
@@ -226,7 +326,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37591,
+      "total_reviews": 37635,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -274,9 +374,9 @@
       "initial_formatted": "¥ 880",
       "final_formatted": "¥ 545",
       "review_desc": "非常に好評",
-      "positive_rate": 93,
+      "positive_rate": 92,
       "total_reviews": 500,
-      "deal_score": 64,
+      "deal_score": 63,
       "genres": [
         "アクション",
         "カジュアル",
@@ -305,57 +405,6 @@
       "steam_url": "https://store.steampowered.com/app/5207980/"
     },
     {
-      "appid": 3240220,
-      "name": "グランド・セフト・オートV エンハンスト",
-      "name_en": "Grand Theft Auto V Enhanced",
-      "publishers": [
-        "Rockstar Games"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.600x338.jpg?t=1781187782"
-      ],
-      "discount_percent": 56,
-      "initial_price": 6480,
-      "final_price": 2851,
-      "initial_formatted": "¥ 6,480",
-      "final_formatted": "¥ 2,851",
-      "review_desc": "やや好評",
-      "positive_rate": 73,
-      "total_reviews": 243678,
-      "deal_score": 62,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "レース"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
-      ],
-      "release_date": "2025年3月4日",
-      "supported_japanese": true,
-      "ai_overview": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率73%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3240220/"
-    },
-    {
       "appid": 5279840,
       "name": "SCRAPSCRAP",
       "name_en": "SCRAPSCRAP",
@@ -363,11 +412,11 @@
         "Maison Bap"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796264987",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796702274",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1796264987",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1796264987",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1796264987"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1796702274",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1796702274",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1796702274"
       ],
       "discount_percent": 20,
       "initial_price": 1150,
@@ -376,7 +425,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 3178,
+      "total_reviews": 3792,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -424,7 +473,7 @@
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 18861,
+      "total_reviews": 18881,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -474,7 +523,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 95,
-      "total_reviews": 3635,
+      "total_reviews": 3743,
       "deal_score": 60,
       "genres": [
         "カジュアル",
@@ -504,30 +553,32 @@
       "steam_url": "https://store.steampowered.com/app/5527800/"
     },
     {
-      "appid": 2288340,
-      "name": "ACE COMBAT 8: WINGS OF THEVE",
-      "name_en": "ACE COMBAT 8: WINGS OF THEVE",
+      "appid": 3240220,
+      "name": "グランド・セフト・オートV エンハンスト",
+      "name_en": "Grand Theft Auto V Enhanced",
       "publishers": [
-        "Bandai Namco Entertainment Inc."
+        "Rockstar Games"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796112708",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1796112708",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1796112708",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1796112708"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.600x338.jpg?t=1781187782"
       ],
-      "discount_percent": 20,
-      "initial_price": 11990,
-      "final_price": 9592,
-      "initial_formatted": "¥ 11,990",
-      "final_formatted": "¥ 9,592",
-      "review_desc": "非常に好評",
-      "positive_rate": 84,
-      "total_reviews": 25310,
-      "deal_score": 57,
+      "discount_percent": 50,
+      "initial_price": 4380,
+      "final_price": 2190,
+      "initial_formatted": "¥ 4,380",
+      "final_formatted": "¥ 2,190",
+      "review_desc": "やや好評",
+      "positive_rate": 73,
+      "total_reviews": 243961,
+      "deal_score": 59,
       "genres": [
-        "アクション"
+        "アクション",
+        "アドベンチャー",
+        "レース"
       ],
       "categories": [
         "シングルプレイヤー",
@@ -536,20 +587,21 @@
         "オンラインPvP",
         "協力プレイ"
       ],
-      "release_date": "2026年10月1日",
+      "release_date": "2025年3月4日",
       "supported_japanese": true,
-      "ai_overview": "空を自由自在に飛び回る爽快感、自身の状況判断で次々と敵を撃破する快感、難局を打破し英雄となる達成感を味わうドラマティックフライトシューティング。最高峰の空・自然・都市のグラフィックと没入感の高いシネマ表現によって体感する、本物のエースパイロットとなる物語。",
+      "ai_overview": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。",
       "ai_pros": [
         "オンライン協力プレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3070」以上のPC環境を推奨"
+        "好みが分かれる作品（好評率73%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "RTX 3070",
+      "gpu_hint": "RTX 3060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2288340/"
+      "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
       "appid": 381210,
@@ -572,7 +624,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703160,
+      "total_reviews": 703285,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -608,11 +660,11 @@
         "CAPCOM Co., Ltd."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796270712",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/header.jpg?t=1796690763",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_387137f8cccb048c35a8685634372e97785d40aa.600x338.jpg?t=1796270712",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_a381f1b3b450c18900d47b991ce8e7456e9cdba5.600x338.jpg?t=1796270712",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_f62ce93269a6d8e0027853358af4d6368e2c4b93.600x338.jpg?t=1796270712"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_387137f8cccb048c35a8685634372e97785d40aa.600x338.jpg?t=1796690763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_a381f1b3b450c18900d47b991ce8e7456e9cdba5.600x338.jpg?t=1796690763",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1364780/ss_f62ce93269a6d8e0027853358af4d6368e2c4b93.600x338.jpg?t=1796690763"
       ],
       "discount_percent": 50,
       "initial_price": 4990,
@@ -621,7 +673,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52481,
+      "total_reviews": 52501,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -671,7 +723,7 @@
       "final_formatted": "¥ 5,560",
       "review_desc": "賛否両論",
       "positive_rate": 48,
-      "total_reviews": 17514,
+      "total_reviews": 17660,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -701,56 +753,6 @@
       "steam_url": "https://store.steampowered.com/app/4080220/"
     },
     {
-      "appid": 2054970,
-      "name": "Dragon's Dogma 2",
-      "name_en": "Dragons Dogma 2",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_f419f8b6577558b40ce8c384f4bfaabbf44c8a8e.600x338.jpg?t=1791504871",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_084be4d2bf3c7365c2b684c4b5578a1ad8deefac.600x338.jpg?t=1791504871",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_037861574d85abdfb8908204e446544abd92effe.600x338.jpg?t=1791504871"
-      ],
-      "discount_percent": 25,
-      "initial_price": 4990,
-      "final_price": 3742,
-      "initial_formatted": "¥ 4,990",
-      "final_formatted": "¥ 3,742",
-      "review_desc": "賛否両論",
-      "positive_rate": 44,
-      "total_reviews": 79719,
-      "deal_score": 37,
-      "genres": [
-        "アクション",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "Steamトレーディングカード",
-        "ゲームパッド推奨",
-        "DUALSHOCKコントローラーサポート"
-      ],
-      "release_date": "2024年3月21日",
-      "supported_japanese": true,
-      "ai_overview": "プレイヤーの想像に応える多彩なアクションと、1人プレイなのに“他の誰かと冒険する楽しさ”が味わえるゲーム体験。最新のグラフィックと物理演算、AIによって緻密に織り上げられた王道ファンタジーの世界には驚きと実在感が満ち溢れている。旅の仲間=ポーンと共に無二の冒険へ、さあ踏み出そう。",
-      "ai_pros": [
-        "コントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "直近レビューで賛否あり（好評率44%）：PC環境との相性や動作の重さに要注意",
-        "高負荷3Dグラフィック：快適プレイには「RTX 2070」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2070",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2054970/"
-    },
-    {
       "appid": 2246340,
       "name": "モンスターハンターワイルズ",
       "name_en": "Monster Hunter Wilds",
@@ -771,7 +773,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205702,
+      "total_reviews": 205776,
       "deal_score": 35,
       "genres": [
         "アクション",
