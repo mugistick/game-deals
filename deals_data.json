@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09 12:54",
+  "updated_at": "2026-12-09 16:46",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "無料",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 173447,
+      "total_reviews": 173456,
       "deal_score": 88,
       "genres": [
         "アドベンチャー",
@@ -80,7 +80,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 923944,
+      "total_reviews": 924032,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -128,7 +128,7 @@
       "final_formatted": "¥ 2,695",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 282519,
+      "total_reviews": 282522,
       "deal_score": 77,
       "genres": [
         "アクション",
@@ -178,7 +178,7 @@
       "final_formatted": "¥ 1,127",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 88918,
+      "total_reviews": 88922,
       "deal_score": 72,
       "genres": [
         "アクション",
@@ -228,7 +228,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 120055,
+      "total_reviews": 120069,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -277,7 +277,7 @@
       "final_formatted": "¥ 2,402",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 20444,
+      "total_reviews": 20449,
       "deal_score": 69,
       "genres": [
         "アクション",
@@ -327,7 +327,7 @@
       "final_formatted": "¥ 1,270",
       "review_desc": "非常に好評",
       "positive_rate": 93,
-      "total_reviews": 5136,
+      "total_reviews": 5139,
       "deal_score": 68,
       "genres": [
         "アドベンチャー",
@@ -376,7 +376,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37660,
+      "total_reviews": 37666,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -405,6 +405,59 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 2399830,
+      "name": "ARK: Survival Ascended",
+      "name_en": "ARK: Survival Ascended",
+      "publishers": [
+        "Studio Wildcard",
+        "Snail Games USA"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.600x338.jpg?t=1793226168",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.600x338.jpg?t=1793226168",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.600x338.jpg?t=1793226168"
+      ],
+      "discount_percent": 75,
+      "initial_price": 6760,
+      "final_price": 1690,
+      "initial_formatted": "¥ 6,760",
+      "final_formatted": "¥ 1,690",
+      "review_desc": "賛否両論",
+      "positive_rate": 53,
+      "total_reviews": 111748,
+      "deal_score": 60,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
+        "MM（Massively Multiplayer）"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "MMO",
+        "PvP",
+        "オンラインPvP"
+      ],
+      "release_date": "2023年10月25日",
+      "supported_japanese": true,
+      "ai_overview": "ARKは、Unreal Engine 5を使用したこの次世代のビデオゲームテクノロジーのゼロから再考されます。部族を形成し、何百ものユニークな恐竜と原始の生き物を飼いならし、繁殖させ、食物鎖の頂上までの道を探索、工芸、建設し、戦います。あなたの新しい世界が待っています！",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率53%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「Radeon RX 6800」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "Radeon RX 6800",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2399830/"
+    },
+    {
       "appid": 5279840,
       "name": "SCRAPSCRAP",
       "name_en": "SCRAPSCRAP",
@@ -412,11 +465,11 @@
         "Maison Bap"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796736025",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796797674",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1796736025",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1796736025",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1796736025"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1796797674",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1796797674",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1796797674"
       ],
       "discount_percent": 20,
       "initial_price": 1150,
@@ -425,23 +478,23 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 4182,
+      "total_reviews": 4247,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
       ],
       "categories": [
+        "シングルプレイヤー",
         "マルチプレイヤー",
         "協力プレイ",
         "オンライン協力プレイ",
-        "Steam実績",
-        "フルコントローラサポート"
+        "Steam実績"
       ],
       "release_date": "2026年12月1日",
       "supported_japanese": true,
       "ai_overview": "あなたは人類が残したゴミをすべて片付けるため、ひとり取り残されたロボット。ゴミを一つずつ解体し、ツールやアップグレード、そして頼れるお手伝いボットたちへとリサイクルしよう。ゴミを積み上げて地球をよみがえらせる、物理演算インクリメンタルゲーム。ソロでも、最大2人のフレンドとの協力プレイでも遊べる。",
       "ai_pros": [
-        "フルコントローラー対応・オンライン協力プレイ対応で快適に遊べる設計"
+        "オンライン協力プレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
         "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
@@ -473,7 +526,7 @@
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 18901,
+      "total_reviews": 18908,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -523,7 +576,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 244256,
+      "total_reviews": 244310,
       "deal_score": 59,
       "genres": [
         "アクション",
@@ -574,7 +627,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703430,
+      "total_reviews": 703454,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -623,7 +676,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52516,
+      "total_reviews": 52517,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -673,7 +726,7 @@
       "final_formatted": "¥ 5,560",
       "review_desc": "賛否両論",
       "positive_rate": 48,
-      "total_reviews": 17765,
+      "total_reviews": 17784,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -703,56 +756,6 @@
       "steam_url": "https://store.steampowered.com/app/4080220/"
     },
     {
-      "appid": 2054970,
-      "name": "Dragon's Dogma 2",
-      "name_en": "Dragons Dogma 2",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_f419f8b6577558b40ce8c384f4bfaabbf44c8a8e.600x338.jpg?t=1791504871",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_084be4d2bf3c7365c2b684c4b5578a1ad8deefac.600x338.jpg?t=1791504871",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_037861574d85abdfb8908204e446544abd92effe.600x338.jpg?t=1791504871"
-      ],
-      "discount_percent": 25,
-      "initial_price": 4990,
-      "final_price": 3742,
-      "initial_formatted": "¥ 4,990",
-      "final_formatted": "¥ 3,742",
-      "review_desc": "賛否両論",
-      "positive_rate": 44,
-      "total_reviews": 79770,
-      "deal_score": 37,
-      "genres": [
-        "アクション",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "Steamトレーディングカード",
-        "ゲームパッド推奨",
-        "DUALSHOCKコントローラーサポート"
-      ],
-      "release_date": "2024年3月21日",
-      "supported_japanese": true,
-      "ai_overview": "プレイヤーの想像に応える多彩なアクションと、1人プレイなのに“他の誰かと冒険する楽しさ”が味わえるゲーム体験。最新のグラフィックと物理演算、AIによって緻密に織り上げられた王道ファンタジーの世界には驚きと実在感が満ち溢れている。旅の仲間=ポーンと共に無二の冒険へ、さあ踏み出そう。",
-      "ai_pros": [
-        "コントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "直近レビューで賛否あり（好評率44%）：PC環境との相性や動作の重さに要注意",
-        "高負荷3Dグラフィック：快適プレイには「RTX 2070」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2070",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2054970/"
-    },
-    {
       "appid": 2246340,
       "name": "モンスターハンターワイルズ",
       "name_en": "Monster Hunter Wilds",
@@ -773,7 +776,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205829,
+      "total_reviews": 205841,
       "deal_score": 35,
       "genres": [
         "アクション",
