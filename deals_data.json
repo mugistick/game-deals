@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10 16:52",
+  "updated_at": "2026-12-10 20:23",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -11,54 +11,6 @@
   },
   "deals": [
     {
-      "appid": 1446780,
-      "name": "モンスターハンターライズ",
-      "name_en": "MONSTER HUNTER RISE",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/header.jpg?t=1792548454",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_f8249da14987e3c2d10fd4024736f28774c713da.600x338.jpg?t=1792548454",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_25686086b61ca88a859bc20d588682be92ab4d63.600x338.jpg?t=1792548454",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1446780/ss_d8d96313f1049c800d37a3fc521f06f926fca3ac.600x338.jpg?t=1792548454"
-      ],
-      "discount_percent": 80,
-      "initial_price": 3990,
-      "final_price": 798,
-      "initial_formatted": "¥ 3,990",
-      "final_formatted": "¥ 798",
-      "review_desc": "非常に好評",
-      "positive_rate": 81,
-      "total_reviews": 82214,
-      "deal_score": 84,
-      "genres": [
-        "アクション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
-      ],
-      "release_date": "2022年1月12日",
-      "supported_japanese": true,
-      "ai_overview": "躍動する狩猟本能！ 狩猟に新風を巻き起こす、縦横無尽に躍動するアクション。思いのままに翔けあがれる、新たなフィールド。未知の興奮や驚きをもたらす、全く新しいモンスターたち。 「モンスターハンターライズ」で、かつてない狩猟体験がハンターたちを待っている！",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「GTX 1060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/1446780/"
-    },
-    {
       "appid": 1091500,
       "name": "サイバーパンク2077",
       "name_en": "Cyberpunk 2077",
@@ -66,7 +18,7 @@
         "CD PROJEKT RED"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/48a93d6445a67520ea49833c93dae8f2e68fc540/header_alt_assets_9.jpg?t=1794474878",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "screenshots": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
@@ -79,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 924454,
+      "total_reviews": 924513,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -127,7 +79,7 @@
       "final_formatted": "¥ 2,695",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 282563,
+      "total_reviews": 282571,
       "deal_score": 77,
       "genres": [
         "アクション",
@@ -157,43 +109,46 @@
       "steam_url": "https://store.steampowered.com/app/251570/"
     },
     {
-      "appid": 1284190,
-      "name": "The Planet Crafter",
-      "name_en": "The Planet Crafter",
+      "appid": 2190220,
+      "name": "東方ダンマクカグラ ファンタジア・ロスト",
+      "name_en": "Touhou Danmaku Kagura Phantasia Lost",
       "publishers": [
-        "Miju Games"
+        "Alliance Arts"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/06f246d899098b4ddf0cd3bf4f907ed1510ff051/header_alt_assets_14_japanese.jpg?t=1796740334",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190220/header_japanese.jpg?t=1794429644",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/ss_4d9dc40278682339d3687ab7489935e2fc2ad2f8.600x338.jpg?t=1796740334",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/ss_f212f88a36949b32fe343348f78fef1b78c93b2e.600x338.jpg?t=1796740334",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/ss_59b42b52f5bda0118ab0337665e66fa7ea1fc034.600x338.jpg?t=1796740334"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190220/ss_342025fcb6dc2473d9b1e729e0ec475efe6024da.600x338.jpg?t=1794429644",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190220/ss_3b89027fc1403cef9c62cbc3b6c5a201fe06ef0c.600x338.jpg?t=1794429644",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2190220/ss_3b2079262d66acc4505aa579b9d403ec380d657c.600x338.jpg?t=1794429644"
       ],
-      "discount_percent": 50,
-      "initial_price": 2900,
-      "final_price": 1450,
-      "initial_formatted": "¥ 2,900",
-      "final_formatted": "¥ 1,450",
+      "discount_percent": 70,
+      "initial_price": 2650,
+      "final_price": 795,
+      "initial_formatted": "¥ 2,650",
+      "final_formatted": "¥ 795",
       "review_desc": "非常に好評",
-      "positive_rate": 91,
-      "total_reviews": 70978,
+      "positive_rate": 83,
+      "total_reviews": 2323,
       "deal_score": 76,
       "genres": [
-        "アドベンチャー"
+        "アクション",
+        "アドベンチャー",
+        "カジュアル",
+        "インディー"
       ],
       "categories": [
         "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamクラウド",
+        "ファミリーシェアリング"
       ],
-      "release_date": "2024年4月10日",
+      "release_date": "2024年2月7日",
       "supported_japanese": true,
-      "ai_overview": "宇宙でのサバイバルを目指すオープンワールド・テラフォーミング×クラフトゲーム。1～10人でプレイ可能。居住に適さない環境を作り変えて、人類の住める惑星にしよう。生存の第一歩は資源の収集と基地の建設から。次に酸素、熱、気圧を発生させて、まったく新しい生物圏を作り出そう。",
+      "ai_overview": "「幻想郷が毀れたのは、君のせいなんだよーー」毀れた幻想郷の復興を目指し、霊夢の旅が始まる。 東方Projectの人気アレンジ楽曲や原曲をプレイ可能な公認二次創作リズムアクションゲーム。",
       "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計",
+        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計",
         "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
       ],
       "ai_cons": [],
@@ -201,7 +156,56 @@
       "gpu_hint": "ミドルクラスGPU",
       "has_controller": true,
       "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/1284190/"
+      "steam_url": "https://store.steampowered.com/app/2190220/"
+    },
+    {
+      "appid": 1151340,
+      "name": "Fallout 76",
+      "name_en": "Fallout 76",
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.600x338.jpg?t=1796144842",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.600x338.jpg?t=1796144842",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.600x338.jpg?t=1796144842"
+      ],
+      "discount_percent": 80,
+      "initial_price": 4800,
+      "final_price": 960,
+      "initial_formatted": "¥ 4,800",
+      "final_formatted": "¥ 960",
+      "review_desc": "賛否両論",
+      "positive_rate": 67,
+      "total_reviews": 79715,
+      "deal_score": 70,
+      "genres": [
+        "RPG"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "MMO",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2020年4月14日",
+      "supported_japanese": true,
+      "ai_overview": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（GTX 970目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率67%）：ゲームシステムや難易度の事前確認を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 970",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/1151340/"
     },
     {
       "appid": 3764200,
@@ -224,7 +228,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 120151,
+      "total_reviews": 120168,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -273,7 +277,7 @@
       "final_formatted": "¥ 1,270",
       "review_desc": "非常に好評",
       "positive_rate": 93,
-      "total_reviews": 5163,
+      "total_reviews": 5164,
       "deal_score": 68,
       "genres": [
         "アドベンチャー",
@@ -322,7 +326,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37707,
+      "total_reviews": 37708,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -351,6 +355,55 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 1384160,
+      "name": "GUILTY GEAR -STRIVE-",
+      "name_en": "GUILTY GEAR -STRIVE-",
+      "publishers": [
+        "Arc System Works"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1788400087",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.600x338.jpg?t=1788400087",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.600x338.jpg?t=1788400087",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.600x338.jpg?t=1788400087"
+      ],
+      "discount_percent": 50,
+      "initial_price": 3990,
+      "final_price": 1995,
+      "initial_formatted": "¥ 3,990",
+      "final_formatted": "¥ 1,995",
+      "review_desc": "やや好評",
+      "positive_rate": 72,
+      "total_reviews": 48224,
+      "deal_score": 64,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "共有／分割画面でのPvP"
+      ],
+      "release_date": "2021年6月11日",
+      "supported_japanese": true,
+      "ai_overview": "手描きアニメにしか見えない超美麗グラフィックは更に進化。細部まで徹底的にこだわり抜いた新世代の映像表現に震撼せよ！",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（GTX 660目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率72%）：ゲームシステムや難易度の事前確認を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 660",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/1384160/"
+    },
+    {
       "appid": 881020,
       "name": "GRANBLUE FANTASY: Relink",
       "name_en": "Granblue Fantasy: Relink",
@@ -371,7 +424,7 @@
       "final_formatted": "¥ 4,504",
       "review_desc": "非常に好評",
       "positive_rate": 82,
-      "total_reviews": 41726,
+      "total_reviews": 41727,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -422,7 +475,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 111805,
+      "total_reviews": 111814,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -474,7 +527,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 4603,
+      "total_reviews": 4643,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -522,7 +575,7 @@
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 18934,
+      "total_reviews": 18936,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -572,7 +625,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 244582,
+      "total_reviews": 244618,
       "deal_score": 59,
       "genres": [
         "アクション",
@@ -623,7 +676,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703587,
+      "total_reviews": 703593,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -672,7 +725,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52534,
+      "total_reviews": 52536,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -702,56 +755,6 @@
       "steam_url": "https://store.steampowered.com/app/1364780/"
     },
     {
-      "appid": 2054970,
-      "name": "Dragon's Dogma 2",
-      "name_en": "Dragons Dogma 2",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/header.jpg?t=1791504871",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_f419f8b6577558b40ce8c384f4bfaabbf44c8a8e.600x338.jpg?t=1791504871",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_084be4d2bf3c7365c2b684c4b5578a1ad8deefac.600x338.jpg?t=1791504871",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/ss_037861574d85abdfb8908204e446544abd92effe.600x338.jpg?t=1791504871"
-      ],
-      "discount_percent": 25,
-      "initial_price": 4990,
-      "final_price": 3742,
-      "initial_formatted": "¥ 4,990",
-      "final_formatted": "¥ 3,742",
-      "review_desc": "賛否両論",
-      "positive_rate": 44,
-      "total_reviews": 79786,
-      "deal_score": 37,
-      "genres": [
-        "アクション",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "Steamトレーディングカード",
-        "ゲームパッド推奨",
-        "DUALSHOCKコントローラーサポート"
-      ],
-      "release_date": "2024年3月21日",
-      "supported_japanese": true,
-      "ai_overview": "プレイヤーの想像に応える多彩なアクションと、1人プレイなのに“他の誰かと冒険する楽しさ”が味わえるゲーム体験。最新のグラフィックと物理演算、AIによって緻密に織り上げられた王道ファンタジーの世界には驚きと実在感が満ち溢れている。旅の仲間=ポーンと共に無二の冒険へ、さあ踏み出そう。",
-      "ai_pros": [
-        "コントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "直近レビューで賛否あり（好評率44%）：PC環境との相性や動作の重さに要注意",
-        "高負荷3Dグラフィック：快適プレイには「RTX 2070」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2070",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2054970/"
-    },
-    {
       "appid": 2246340,
       "name": "モンスターハンターワイルズ",
       "name_en": "Monster Hunter Wilds",
@@ -772,7 +775,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205900,
+      "total_reviews": 205910,
       "deal_score": 35,
       "genres": [
         "アクション",
