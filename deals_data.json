@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 18:24",
+  "updated_at": "2026-12-11 21:09",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 79,
-      "total_reviews": 119762,
+      "total_reviews": 119765,
       "deal_score": 85,
       "genres": [
         "アドベンチャー",
@@ -59,6 +59,56 @@
       "steam_url": "https://store.steampowered.com/app/361420/"
     },
     {
+      "appid": 251570,
+      "name": "7 Days to Die",
+      "name_en": "7 Days to Die",
+      "publishers": [
+        "The Fun Pimps Entertainment LLC"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/766ed3debfe7b894fbb5650aa89fa213fa254d5d/ss_766ed3debfe7b894fbb5650aa89fa213fa254d5d.600x338.jpg?t=1796335623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/2d243d95de4989b37df448f29de123f0d662088c/ss_2d243d95de4989b37df448f29de123f0d662088c.600x338.jpg?t=1796335623",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/33edbeefc7f5ff8ccda4bda274b01eff84eb4eb8/ss_33edbeefc7f5ff8ccda4bda274b01eff84eb4eb8.600x338.jpg?t=1796335623"
+      ],
+      "discount_percent": 45,
+      "initial_price": 4900,
+      "final_price": 2695,
+      "initial_formatted": "¥ 4,900",
+      "final_formatted": "¥ 2,695",
+      "review_desc": "非常に好評",
+      "positive_rate": 87,
+      "total_reviews": 282604,
+      "deal_score": 77,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "LAN PvP"
+      ],
+      "release_date": "2024年7月25日",
+      "supported_japanese": true,
+      "ai_overview": "『7 Days to Die』は、FPS、サバイバルホラー、タワーディフェンス、ロールプレイングゲームをユニークに組み合わせたオープンワールド型のゲームです。元祖ゾンビサバイバルなサンドボックスRPGゲームをプレイしましょう。ナベズゲインがあなたを待っています！",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/251570/"
+    },
+    {
       "appid": 1888160,
       "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
       "name_en": "ARMORED CORE VI FIRES OF RUBICON",
@@ -80,7 +130,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67612,
+      "total_reviews": 67613,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -128,7 +178,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 120262,
+      "total_reviews": 120281,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -155,55 +205,6 @@
       "has_controller": true,
       "is_heavy_3d": true,
       "steam_url": "https://store.steampowered.com/app/3764200/"
-    },
-    {
-      "appid": 1151340,
-      "name": "Fallout 76",
-      "name_en": "Fallout 76",
-      "publishers": [
-        "Bethesda Softworks"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.600x338.jpg?t=1796144842",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.600x338.jpg?t=1796144842",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.600x338.jpg?t=1796144842"
-      ],
-      "discount_percent": 80,
-      "initial_price": 4800,
-      "final_price": 960,
-      "initial_formatted": "¥ 4,800",
-      "final_formatted": "¥ 960",
-      "review_desc": "賛否両論",
-      "positive_rate": 67,
-      "total_reviews": 79738,
-      "deal_score": 70,
-      "genres": [
-        "RPG"
-      ],
-      "categories": [
-        "マルチプレイヤー",
-        "MMO",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
-      ],
-      "release_date": "2020年4月14日",
-      "supported_japanese": true,
-      "ai_overview": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（GTX 970目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率67%）：ゲームシステムや難易度の事前確認を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 970",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/1151340/"
     },
     {
       "appid": 1984270,
@@ -254,53 +255,53 @@
       "steam_url": "https://store.steampowered.com/app/1984270/"
     },
     {
-      "appid": 1384160,
-      "name": "GUILTY GEAR -STRIVE-",
-      "name_en": "GUILTY GEAR -STRIVE-",
+      "appid": 3357650,
+      "name": "PRAGMATA",
+      "name_en": "PRAGMATA",
       "publishers": [
-        "Arc System Works"
+        "CAPCOM Co., Ltd."
       ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1796974484",
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.600x338.jpg?t=1796974484",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.600x338.jpg?t=1796974484",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.600x338.jpg?t=1796974484"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.600x338.jpg?t=1791454600",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1791454600",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.600x338.jpg?t=1791454600"
       ],
-      "discount_percent": 50,
-      "initial_price": 3990,
-      "final_price": 1995,
-      "initial_formatted": "¥ 3,990",
-      "final_formatted": "¥ 1,995",
-      "review_desc": "やや好評",
-      "positive_rate": 72,
-      "total_reviews": 48235,
-      "deal_score": 64,
+      "discount_percent": 34,
+      "initial_price": 7990,
+      "final_price": 5273,
+      "initial_formatted": "¥ 7,990",
+      "final_formatted": "¥ 5,273",
+      "review_desc": "非常に好評",
+      "positive_rate": 94,
+      "total_reviews": 37744,
+      "deal_score": 68,
       "genres": [
-        "アクション"
+        "アクション",
+        "アドベンチャー"
       ],
       "categories": [
         "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "キャプション使用可能"
       ],
-      "release_date": "2021年6月11日",
+      "release_date": "2026年4月16日",
       "supported_japanese": true,
-      "ai_overview": "手描きアニメにしか見えない超美麗グラフィックは更に進化。細部まで徹底的にこだわり抜いた新世代の映像表現に震撼せよ！",
+      "ai_overview": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
       "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（GTX 660目安）で幅広いPCで快適動作"
+        "フルコントローラー対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率72%）：ゲームシステムや難易度の事前確認を推奨"
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "GTX 660",
+      "gpu_hint": "RTX 2060",
       "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/1384160/"
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
       "appid": 2288340,
@@ -323,7 +324,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25503,
+      "total_reviews": 25515,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -371,7 +372,7 @@
       "final_formatted": "¥ 2,300",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1188669,
+      "total_reviews": 1188687,
       "deal_score": 61,
       "genres": [
         "アクション",
@@ -423,7 +424,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 111891,
+      "total_reviews": 111907,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -455,56 +456,6 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
-      "appid": 2638890,
-      "name": "鬼武者 Way of the Sword",
-      "name_en": "Onimusha: Way of the Sword",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.600x338.jpg?t=1794985748",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/8be802aef40ce301104a3ff5d3c6462913d57807/ss_8be802aef40ce301104a3ff5d3c6462913d57807.600x338.jpg?t=1794985748",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c/ss_b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c.600x338.jpg?t=1794985748"
-      ],
-      "discount_percent": 20,
-      "initial_price": 8990,
-      "final_price": 7192,
-      "initial_formatted": "¥ 8,990",
-      "final_formatted": "¥ 7,192",
-      "review_desc": "非常に好評",
-      "positive_rate": 90,
-      "total_reviews": 18950,
-      "deal_score": 60,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "Steamクラウド"
-      ],
-      "release_date": "2026年9月3日",
-      "supported_japanese": true,
-      "ai_overview": "血で血を洗う至高の剣戟アクション。不可思議に変貌した京都で異形・幻魔を斬りまくるのは、「鬼の篭手」をつけた一人の侍。壮絶な剣戟で血に塗れながら戦う理由を問う。己の進む道は、いったいどこに行きつくのか。",
-      "ai_pros": [
-        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2638890/"
-    },
-    {
       "appid": 5279840,
       "name": "SCRAPSCRAP",
       "name_en": "SCRAPSCRAP",
@@ -525,7 +476,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 4960,
+      "total_reviews": 4977,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -573,7 +524,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 244914,
+      "total_reviews": 244950,
       "deal_score": 59,
       "genres": [
         "アクション",
@@ -604,6 +555,55 @@
       "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
+      "appid": 1384160,
+      "name": "GUILTY GEAR -STRIVE-",
+      "name_en": "GUILTY GEAR -STRIVE-",
+      "publishers": [
+        "Arc System Works"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1796974484",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.600x338.jpg?t=1796974484",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.600x338.jpg?t=1796974484",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.600x338.jpg?t=1796974484"
+      ],
+      "discount_percent": 50,
+      "initial_price": 3990,
+      "final_price": 1995,
+      "initial_formatted": "¥ 3,990",
+      "final_formatted": "¥ 1,995",
+      "review_desc": "やや好評",
+      "positive_rate": 72,
+      "total_reviews": 48239,
+      "deal_score": 58,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "共有／分割画面でのPvP"
+      ],
+      "release_date": "2021年6月11日",
+      "supported_japanese": true,
+      "ai_overview": "手描きアニメにしか見えない超美麗グラフィックは更に進化。細部まで徹底的にこだわり抜いた新世代の映像表現に震撼せよ！",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（GTX 660目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率72%）：ゲームシステムや難易度の事前確認を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 660",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/1384160/"
+    },
+    {
       "appid": 381210,
       "name": "デッドバイデイライト",
       "name_en": "Dead by Daylight",
@@ -624,7 +624,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703720,
+      "total_reviews": 703728,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -673,7 +673,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52556,
+      "total_reviews": 52558,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -723,7 +723,7 @@
       "final_formatted": "¥ 5,560",
       "review_desc": "賛否両論",
       "positive_rate": 48,
-      "total_reviews": 18148,
+      "total_reviews": 18161,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -773,7 +773,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205983,
+      "total_reviews": 205993,
       "deal_score": 35,
       "genres": [
         "アクション",
