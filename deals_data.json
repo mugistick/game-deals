@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 21:09",
+  "updated_at": "2026-12-12 18:53",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 79,
-      "total_reviews": 119765,
+      "total_reviews": 119821,
       "deal_score": 85,
       "genres": [
         "アドベンチャー",
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 2,695",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 282604,
+      "total_reviews": 282638,
       "deal_score": 77,
       "genres": [
         "アクション",
@@ -130,7 +130,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67613,
+      "total_reviews": 67663,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -178,7 +178,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 120281,
+      "total_reviews": 120386,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -227,7 +227,7 @@
       "final_formatted": "¥ 4,455",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 16281,
+      "total_reviews": 16284,
       "deal_score": 70,
       "genres": [
         "RPG"
@@ -275,7 +275,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37744,
+      "total_reviews": 37797,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -304,6 +304,55 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 1384160,
+      "name": "GUILTY GEAR -STRIVE-",
+      "name_en": "GUILTY GEAR -STRIVE-",
+      "publishers": [
+        "Arc System Works"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1796974484",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.600x338.jpg?t=1796974484",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.600x338.jpg?t=1796974484",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.600x338.jpg?t=1796974484"
+      ],
+      "discount_percent": 50,
+      "initial_price": 3990,
+      "final_price": 1995,
+      "initial_formatted": "¥ 3,990",
+      "final_formatted": "¥ 1,995",
+      "review_desc": "やや好評",
+      "positive_rate": 72,
+      "total_reviews": 48272,
+      "deal_score": 64,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "共有／分割画面でのPvP"
+      ],
+      "release_date": "2021年6月11日",
+      "supported_japanese": true,
+      "ai_overview": "手描きアニメにしか見えない超美麗グラフィックは更に進化。細部まで徹底的にこだわり抜いた新世代の映像表現に震撼せよ！",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（GTX 660目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率72%）：ゲームシステムや難易度の事前確認を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 660",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/1384160/"
+    },
+    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -324,7 +373,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25515,
+      "total_reviews": 25624,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -372,7 +421,7 @@
       "final_formatted": "¥ 2,300",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1188687,
+      "total_reviews": 1188862,
       "deal_score": 61,
       "genres": [
         "アクション",
@@ -424,7 +473,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 111907,
+      "total_reviews": 112017,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -463,11 +512,11 @@
         "Maison Bap"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1796824070",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797020757",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1796824070",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1796824070",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1796824070"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1797020757",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1797020757",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1797020757"
       ],
       "discount_percent": 20,
       "initial_price": 1150,
@@ -476,7 +525,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 4977,
+      "total_reviews": 5321,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -504,6 +553,56 @@
       "steam_url": "https://store.steampowered.com/app/5279840/"
     },
     {
+      "appid": 2638890,
+      "name": "鬼武者 Way of the Sword",
+      "name_en": "Onimusha: Way of the Sword",
+      "publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1794985748",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.600x338.jpg?t=1794985748",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/8be802aef40ce301104a3ff5d3c6462913d57807/ss_8be802aef40ce301104a3ff5d3c6462913d57807.600x338.jpg?t=1794985748",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c/ss_b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c.600x338.jpg?t=1794985748"
+      ],
+      "discount_percent": 20,
+      "initial_price": 8990,
+      "final_price": 7192,
+      "initial_formatted": "¥ 8,990",
+      "final_formatted": "¥ 7,192",
+      "review_desc": "非常に好評",
+      "positive_rate": 90,
+      "total_reviews": 18974,
+      "deal_score": 60,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "Steamクラウド"
+      ],
+      "release_date": "2026年9月3日",
+      "supported_japanese": true,
+      "ai_overview": "血で血を洗う至高の剣戟アクション。不可思議に変貌した京都で異形・幻魔を斬りまくるのは、「鬼の篭手」をつけた一人の侍。壮絶な剣戟で血に塗れながら戦う理由を問う。己の進む道は、いったいどこに行きつくのか。",
+      "ai_pros": [
+        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2638890/"
+    },
+    {
       "appid": 3240220,
       "name": "グランド・セフト・オートV エンハンスト",
       "name_en": "Grand Theft Auto V Enhanced",
@@ -524,7 +623,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 244950,
+      "total_reviews": 245282,
       "deal_score": 59,
       "genres": [
         "アクション",
@@ -555,55 +654,6 @@
       "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "appid": 1384160,
-      "name": "GUILTY GEAR -STRIVE-",
-      "name_en": "GUILTY GEAR -STRIVE-",
-      "publishers": [
-        "Arc System Works"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1796974484",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.600x338.jpg?t=1796974484",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.600x338.jpg?t=1796974484",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.600x338.jpg?t=1796974484"
-      ],
-      "discount_percent": 50,
-      "initial_price": 3990,
-      "final_price": 1995,
-      "initial_formatted": "¥ 3,990",
-      "final_formatted": "¥ 1,995",
-      "review_desc": "やや好評",
-      "positive_rate": 72,
-      "total_reviews": 48239,
-      "deal_score": 58,
-      "genres": [
-        "アクション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
-      ],
-      "release_date": "2021年6月11日",
-      "supported_japanese": true,
-      "ai_overview": "手描きアニメにしか見えない超美麗グラフィックは更に進化。細部まで徹底的にこだわり抜いた新世代の映像表現に震撼せよ！",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（GTX 660目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率72%）：ゲームシステムや難易度の事前確認を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 660",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/1384160/"
-    },
-    {
       "appid": 381210,
       "name": "デッドバイデイライト",
       "name_en": "Dead by Daylight",
@@ -624,7 +674,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703728,
+      "total_reviews": 703864,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -673,7 +723,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52558,
+      "total_reviews": 52575,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -703,56 +753,6 @@
       "steam_url": "https://store.steampowered.com/app/1364780/"
     },
     {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "name_en": "EA SPORTS FC 27",
-      "publishers": [
-        "Electronic Arts"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.600x338.jpg?t=1796407205",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1796407205",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.600x338.jpg?t=1796407205"
-      ],
-      "discount_percent": 60,
-      "initial_price": 13900,
-      "final_price": 5560,
-      "initial_formatted": "¥ 13,900",
-      "final_formatted": "¥ 5,560",
-      "review_desc": "賛否両論",
-      "positive_rate": 48,
-      "total_reviews": 18161,
-      "deal_score": 52,
-      "genres": [
-        "シミュレーション",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
-      ],
-      "release_date": "2026年9月24日",
-      "supported_japanese": true,
-      "ai_overview": "「EA SPORTS FC™ 27」の世界のゲームへようこそ。 「The Grounds」へ足を踏み入れましょう。ストリートとスタジアムが融合したサッカーのプレイグラウンドを体験しましょう。コミュニティ主導の革新によって、よりリアルなサッカーゲームプレイが実現され、あらゆるモードでより優れた操作性を体感できます。",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "直近レビューで賛否あり（好評率48%）：PC環境との相性や動作の重さに要注意",
-        "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1660",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4080220/"
-    },
-    {
       "appid": 2246340,
       "name": "モンスターハンターワイルズ",
       "name_en": "Monster Hunter Wilds",
@@ -773,7 +773,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 205993,
+      "total_reviews": 206072,
       "deal_score": 35,
       "genres": [
         "アクション",
