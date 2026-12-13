@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 21:23",
+  "updated_at": "2026-12-13 16:42",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 79,
-      "total_reviews": 119833,
+      "total_reviews": 119918,
       "deal_score": 85,
       "genres": [
         "アドベンチャー",
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 2,695",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 282641,
+      "total_reviews": 282660,
       "deal_score": 77,
       "genres": [
         "アクション",
@@ -130,7 +130,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67667,
+      "total_reviews": 67712,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -178,7 +178,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 120399,
+      "total_reviews": 120504,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -227,7 +227,7 @@
       "final_formatted": "¥ 4,455",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 16286,
+      "total_reviews": 16293,
       "deal_score": 70,
       "genres": [
         "RPG"
@@ -275,7 +275,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37801,
+      "total_reviews": 37851,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -324,7 +324,7 @@
       "final_formatted": "¥ 1,995",
       "review_desc": "やや好評",
       "positive_rate": 72,
-      "total_reviews": 48273,
+      "total_reviews": 48301,
       "deal_score": 64,
       "genres": [
         "アクション"
@@ -373,7 +373,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25632,
+      "total_reviews": 25725,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -401,57 +401,6 @@
       "steam_url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "appid": 252490,
-      "name": "Rust",
-      "name_en": "Rust",
-      "publishers": [
-        "Facepunch Studios"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.600x338.jpg?t=1781536981",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.600x338.jpg?t=1781536981",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.600x338.jpg?t=1781536981"
-      ],
-      "discount_percent": 50,
-      "initial_price": 4600,
-      "final_price": 2300,
-      "initial_formatted": "¥ 4,600",
-      "final_formatted": "¥ 2,300",
-      "review_desc": "やや好評",
-      "positive_rate": 77,
-      "total_reviews": 1188879,
-      "deal_score": 61,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "インディー",
-        "MM（Massively Multiplayer）"
-      ],
-      "categories": [
-        "マルチプレイヤー",
-        "MMO",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
-      ],
-      "release_date": "2018年2月8日",
-      "supported_japanese": true,
-      "ai_overview": "『Rust』における唯一の目的は、生き残ること。島の野生生物、そこに住む他の者たち、自然環境、そして他の生存者たち——あらゆるものがプレイヤーの命を狙う。どんな手を使ってでも、次の夜を生き延びろ。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「Radeon RX 6600」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "Radeon RX 6600",
-      "has_controller": false,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/252490/"
-    },
-    {
       "appid": 2399830,
       "name": "ARK: Survival Ascended",
       "name_en": "ARK: Survival Ascended",
@@ -473,7 +422,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112027,
+      "total_reviews": 112164,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -525,7 +474,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 5366,
+      "total_reviews": 5679,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -573,7 +522,7 @@
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 18979,
+      "total_reviews": 19003,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -623,7 +572,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 245308,
+      "total_reviews": 245623,
       "deal_score": 59,
       "genres": [
         "アクション",
@@ -654,6 +603,56 @@
       "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
+      "appid": 4738100,
+      "name": "10 Million Pixels",
+      "name_en": "10 Million Pixels",
+      "publishers": [
+        "BATTLE LAB"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797039131",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/e1d1340cf8aa84ef3bc387c72b277ffebb3e574f/ss_e1d1340cf8aa84ef3bc387c72b277ffebb3e574f.600x338.jpg?t=1797039131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b4679c58305011f134cfb37f09fd657963a7be65/ss_b4679c58305011f134cfb37f09fd657963a7be65.600x338.jpg?t=1797039131",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/21af53430f9261f8b6823eaad3f638c258aee940/ss_21af53430f9261f8b6823eaad3f638c258aee940.600x338.jpg?t=1797039131"
+      ],
+      "discount_percent": 25,
+      "initial_price": 1150,
+      "final_price": 862,
+      "initial_formatted": "¥ 1,150",
+      "final_formatted": "¥ 862",
+      "review_desc": "非常に好評",
+      "positive_rate": 88,
+      "total_reviews": 941,
+      "deal_score": 55,
+      "genres": [
+        "アドベンチャー",
+        "カジュアル",
+        "インディー",
+        "シミュレーション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "カスタム音量調整",
+        "マウスのみのオプション",
+        "#category_playable_at_your_own_pace"
+      ],
+      "release_date": "2026年12月10日",
+      "supported_japanese": true,
+      "ai_overview": "何百万ものピクセルを掘り進み、たった1つのゴールデンピクセルを見つけよう。探索と侵食をテーマにした、思わず夢中になるインクリメンタルゲーム。",
+      "ai_pros": [
+        "アドベンチャー / カジュアル好きなら抑えておきたい注目作",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": false,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/4738100/"
+    },
+    {
       "appid": 381210,
       "name": "デッドバイデイライト",
       "name_en": "Dead by Daylight",
@@ -674,7 +673,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703873,
+      "total_reviews": 703982,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -723,7 +722,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52576,
+      "total_reviews": 52597,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -773,7 +772,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206084,
+      "total_reviews": 206173,
       "deal_score": 35,
       "genres": [
         "アクション",
