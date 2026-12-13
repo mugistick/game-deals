@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 16:42",
+  "updated_at": "2026-12-13 19:05",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 79,
-      "total_reviews": 119918,
+      "total_reviews": 119925,
       "deal_score": 85,
       "genres": [
         "アドベンチャー",
@@ -79,7 +79,7 @@
       "final_formatted": "¥ 2,695",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 282660,
+      "total_reviews": 282662,
       "deal_score": 77,
       "genres": [
         "アクション",
@@ -130,7 +130,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67712,
+      "total_reviews": 67717,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -178,7 +178,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 120504,
+      "total_reviews": 120518,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -275,7 +275,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37851,
+      "total_reviews": 37858,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -304,6 +304,54 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 1478500,
+      "name": "Big Walk",
+      "name_en": "Big Walk",
+      "publishers": [
+        "Panic"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/69e83f754bbdb7bba0587b61d45cdcdf18ab956a/ss_69e83f754bbdb7bba0587b61d45cdcdf18ab956a.600x338.jpg?t=1785911674",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/fb03f4d478bfa9f90e655854c0b0b60fb81d7c7b/ss_fb03f4d478bfa9f90e655854c0b0b60fb81d7c7b.600x338.jpg?t=1785911674",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/1ecbbe2f694f94fd25767a347b8e0c3076ff78f6/ss_1ecbbe2f694f94fd25767a347b8e0c3076ff78f6.600x338.jpg?t=1785911674"
+      ],
+      "discount_percent": 25,
+      "initial_price": 2300,
+      "final_price": 1725,
+      "initial_formatted": "¥ 2,300",
+      "final_formatted": "¥ 1,725",
+      "review_desc": "非常に好評",
+      "positive_rate": 93,
+      "total_reviews": 57597,
+      "deal_score": 66,
+      "genres": [
+        "アドベンチャー"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "クロスプラットフォームマルチプレイヤー",
+        "Steam実績"
+      ],
+      "release_date": "2026年8月4日",
+      "supported_japanese": true,
+      "ai_overview": "親しい友人たちと広大な世界を探索したり、迷子になったりしてみよう。『Untitled Goose Game』の開発陣が贈る、協力型オンライン通信ゲーム。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 1070」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1070",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/1478500/"
+    },
+    {
       "appid": 1384160,
       "name": "GUILTY GEAR -STRIVE-",
       "name_en": "GUILTY GEAR -STRIVE-",
@@ -324,7 +372,7 @@
       "final_formatted": "¥ 1,995",
       "review_desc": "やや好評",
       "positive_rate": 72,
-      "total_reviews": 48301,
+      "total_reviews": 48303,
       "deal_score": 64,
       "genres": [
         "アクション"
@@ -373,7 +421,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25725,
+      "total_reviews": 25735,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -422,7 +470,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112164,
+      "total_reviews": 112181,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -474,7 +522,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 5679,
+      "total_reviews": 5717,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -522,7 +570,7 @@
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 19003,
+      "total_reviews": 19006,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -572,7 +620,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 245623,
+      "total_reviews": 245657,
       "deal_score": 59,
       "genres": [
         "アクション",
@@ -603,56 +651,6 @@
       "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
-      "appid": 4738100,
-      "name": "10 Million Pixels",
-      "name_en": "10 Million Pixels",
-      "publishers": [
-        "BATTLE LAB"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b3f45c611fc7e96e0714a0a39b83606082577a9c/header.jpg?t=1797039131",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/e1d1340cf8aa84ef3bc387c72b277ffebb3e574f/ss_e1d1340cf8aa84ef3bc387c72b277ffebb3e574f.600x338.jpg?t=1797039131",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/b4679c58305011f134cfb37f09fd657963a7be65/ss_b4679c58305011f134cfb37f09fd657963a7be65.600x338.jpg?t=1797039131",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/21af53430f9261f8b6823eaad3f638c258aee940/ss_21af53430f9261f8b6823eaad3f638c258aee940.600x338.jpg?t=1797039131"
-      ],
-      "discount_percent": 25,
-      "initial_price": 1150,
-      "final_price": 862,
-      "initial_formatted": "¥ 1,150",
-      "final_formatted": "¥ 862",
-      "review_desc": "非常に好評",
-      "positive_rate": 88,
-      "total_reviews": 941,
-      "deal_score": 55,
-      "genres": [
-        "アドベンチャー",
-        "カジュアル",
-        "インディー",
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "カスタム音量調整",
-        "マウスのみのオプション",
-        "#category_playable_at_your_own_pace"
-      ],
-      "release_date": "2026年12月10日",
-      "supported_japanese": true,
-      "ai_overview": "何百万ものピクセルを掘り進み、たった1つのゴールデンピクセルを見つけよう。探索と侵食をテーマにした、思わず夢中になるインクリメンタルゲーム。",
-      "ai_pros": [
-        "アドベンチャー / カジュアル好きなら抑えておきたい注目作",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": false,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/4738100/"
-    },
-    {
       "appid": 381210,
       "name": "デッドバイデイライト",
       "name_en": "Dead by Daylight",
@@ -673,7 +671,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 703982,
+      "total_reviews": 703991,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -722,7 +720,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52597,
+      "total_reviews": 52600,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -772,7 +770,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206173,
+      "total_reviews": 206179,
       "deal_score": 35,
       "genres": [
         "アクション",
