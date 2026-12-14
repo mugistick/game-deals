@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 17:11",
+  "updated_at": "2026-12-14 19:52",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -78,7 +78,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 79,
-      "total_reviews": 120024,
+      "total_reviews": 120027,
       "deal_score": 85,
       "genres": [
         "アドベンチャー",
@@ -106,56 +106,6 @@
       "steam_url": "https://store.steampowered.com/app/361420/"
     },
     {
-      "appid": 251570,
-      "name": "7 Days to Die",
-      "name_en": "7 Days to Die",
-      "publishers": [
-        "The Fun Pimps Entertainment LLC"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/header.jpg?t=1796335623",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/766ed3debfe7b894fbb5650aa89fa213fa254d5d/ss_766ed3debfe7b894fbb5650aa89fa213fa254d5d.600x338.jpg?t=1796335623",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/2d243d95de4989b37df448f29de123f0d662088c/ss_2d243d95de4989b37df448f29de123f0d662088c.600x338.jpg?t=1796335623",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/251570/33edbeefc7f5ff8ccda4bda274b01eff84eb4eb8/ss_33edbeefc7f5ff8ccda4bda274b01eff84eb4eb8.600x338.jpg?t=1796335623"
-      ],
-      "discount_percent": 45,
-      "initial_price": 4900,
-      "final_price": 2695,
-      "initial_formatted": "¥ 4,900",
-      "final_formatted": "¥ 2,695",
-      "review_desc": "非常に好評",
-      "positive_rate": 87,
-      "total_reviews": 282686,
-      "deal_score": 77,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "インディー",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "LAN PvP"
-      ],
-      "release_date": "2024年7月25日",
-      "supported_japanese": true,
-      "ai_overview": "『7 Days to Die』は、FPS、サバイバルホラー、タワーディフェンス、ロールプレイングゲームをユニークに組み合わせたオープンワールド型のゲームです。元祖ゾンビサバイバルなサンドボックスRPGゲームをプレイしましょう。ナベズゲインがあなたを待っています！",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/251570/"
-    },
-    {
       "appid": 1888160,
       "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
       "name_en": "ARMORED CORE VI FIRES OF RUBICON",
@@ -177,7 +127,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67775,
+      "total_reviews": 67777,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -225,7 +175,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 120646,
+      "total_reviews": 120654,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -252,6 +202,55 @@
       "has_controller": true,
       "is_heavy_3d": true,
       "steam_url": "https://store.steampowered.com/app/3764200/"
+    },
+    {
+      "appid": 1151340,
+      "name": "Fallout 76",
+      "name_en": "Fallout 76",
+      "publishers": [
+        "Bethesda Softworks"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.600x338.jpg?t=1796144842",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.600x338.jpg?t=1796144842",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.600x338.jpg?t=1796144842"
+      ],
+      "discount_percent": 80,
+      "initial_price": 4800,
+      "final_price": 960,
+      "initial_formatted": "¥ 4,800",
+      "final_formatted": "¥ 960",
+      "review_desc": "賛否両論",
+      "positive_rate": 67,
+      "total_reviews": 79794,
+      "deal_score": 70,
+      "genres": [
+        "RPG"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "MMO",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2020年4月14日",
+      "supported_japanese": true,
+      "ai_overview": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（GTX 970目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率67%）：ゲームシステムや難易度の事前確認を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 970",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/1151340/"
     },
     {
       "appid": 1984270,
@@ -322,7 +321,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37904,
+      "total_reviews": 37906,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -371,7 +370,7 @@
       "final_formatted": "¥ 1,995",
       "review_desc": "やや好評",
       "positive_rate": 72,
-      "total_reviews": 48319,
+      "total_reviews": 48321,
       "deal_score": 64,
       "genres": [
         "アクション"
@@ -420,7 +419,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25828,
+      "total_reviews": 25835,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -469,7 +468,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112241,
+      "total_reviews": 112246,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -521,7 +520,7 @@
       "final_formatted": "¥ 920",
       "review_desc": "圧倒的に好評",
       "positive_rate": 97,
-      "total_reviews": 6077,
+      "total_reviews": 6105,
       "deal_score": 60,
       "genres": [
         "シミュレーション"
@@ -569,7 +568,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 73,
-      "total_reviews": 245946,
+      "total_reviews": 245990,
       "deal_score": 59,
       "genres": [
         "アクション",
@@ -620,7 +619,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 704104,
+      "total_reviews": 704112,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -719,7 +718,7 @@
       "final_formatted": "¥ 5,560",
       "review_desc": "賛否両論",
       "positive_rate": 48,
-      "total_reviews": 18661,
+      "total_reviews": 18663,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -769,7 +768,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206261,
+      "total_reviews": 206266,
       "deal_score": 35,
       "genres": [
         "アクション",
