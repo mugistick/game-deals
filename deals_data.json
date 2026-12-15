@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 23:21",
+  "updated_at": "2026-12-16 01:53",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 748",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 9283,
+      "total_reviews": 9286,
       "deal_score": 88,
       "genres": [
         "アクション"
@@ -77,9 +77,9 @@
       "initial_formatted": "¥ 3,500",
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
-      "positive_rate": 79,
-      "total_reviews": 120141,
-      "deal_score": 85,
+      "positive_rate": 78,
+      "total_reviews": 120156,
+      "deal_score": 84,
       "genres": [
         "アドベンチャー",
         "インディー"
@@ -127,7 +127,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67853,
+      "total_reviews": 67860,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -155,55 +155,6 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": 3764200,
-      "name": "BIOHAZARD requiem",
-      "name_en": "Resident Evil Requiem",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1779840172",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1779840172",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.600x338.jpg?t=1779840172",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.600x338.jpg?t=1779840172"
-      ],
-      "discount_percent": 43,
-      "initial_price": 8990,
-      "final_price": 5124,
-      "initial_formatted": "¥ 8,990",
-      "final_formatted": "¥ 5,124",
-      "review_desc": "非常に好評",
-      "positive_rate": 87,
-      "total_reviews": 120742,
-      "deal_score": 71,
-      "genres": [
-        "アクション",
-        "アドベンチャー"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "キャプション使用可能"
-      ],
-      "release_date": "2026年2月26日",
-      "supported_japanese": true,
-      "ai_overview": "生者に恐怖を。屍者に鎮魂（レクイエム）を。 「バイオハザード」シリーズ、そしてサバイバルホラーの新たな紀元を切り開く『バイオハザード レクイエム』。”レクイエム”はプレイヤーの精神（こころ）を激しく揺り動かす。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3764200/"
-    },
-    {
       "appid": 1623730,
       "name": "Palworld / パルワールド",
       "name_en": "Palworld",
@@ -224,7 +175,7 @@
       "final_formatted": "¥ 2,380",
       "review_desc": "非常に好評",
       "positive_rate": 89,
-      "total_reviews": 432625,
+      "total_reviews": 432660,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -303,28 +254,28 @@
       "steam_url": "https://store.steampowered.com/app/1984270/"
     },
     {
-      "appid": 3357650,
-      "name": "PRAGMATA",
-      "name_en": "PRAGMATA",
+      "appid": 3764200,
+      "name": "BIOHAZARD requiem",
+      "name_en": "Resident Evil Requiem",
       "publishers": [
         "CAPCOM Co., Ltd."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1779840172",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.600x338.jpg?t=1791454600",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1791454600",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.600x338.jpg?t=1791454600"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1779840172",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.600x338.jpg?t=1779840172",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.600x338.jpg?t=1779840172"
       ],
-      "discount_percent": 34,
-      "initial_price": 7990,
-      "final_price": 5273,
-      "initial_formatted": "¥ 7,990",
-      "final_formatted": "¥ 5,273",
+      "discount_percent": 43,
+      "initial_price": 8990,
+      "final_price": 5124,
+      "initial_formatted": "¥ 8,990",
+      "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
-      "positive_rate": 94,
-      "total_reviews": 37937,
-      "deal_score": 68,
+      "positive_rate": 86,
+      "total_reviews": 120760,
+      "deal_score": 70,
       "genres": [
         "アクション",
         "アドベンチャー"
@@ -336,9 +287,9 @@
         "Steamトレーディングカード",
         "キャプション使用可能"
       ],
-      "release_date": "2026年4月16日",
+      "release_date": "2026年2月26日",
       "supported_japanese": true,
-      "ai_overview": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
+      "ai_overview": "生者に恐怖を。屍者に鎮魂（レクイエム）を。 「バイオハザード」シリーズ、そしてサバイバルホラーの新たな紀元を切り開く『バイオハザード レクイエム』。”レクイエム”はプレイヤーの精神（こころ）を激しく揺り動かす。",
       "ai_pros": [
         "フルコントローラー対応で快適に遊べる設計"
       ],
@@ -349,7 +300,7 @@
       "gpu_hint": "RTX 2060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3357650/"
+      "steam_url": "https://store.steampowered.com/app/3764200/"
     },
     {
       "appid": 1384160,
@@ -421,7 +372,7 @@
       "final_formatted": "¥ 4,504",
       "review_desc": "非常に好評",
       "positive_rate": 82,
-      "total_reviews": 41744,
+      "total_reviews": 41745,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -471,7 +422,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25958,
+      "total_reviews": 25978,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -520,7 +471,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112324,
+      "total_reviews": 112335,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -550,6 +501,57 @@
       "has_controller": true,
       "is_heavy_3d": true,
       "steam_url": "https://store.steampowered.com/app/2399830/"
+    },
+    {
+      "appid": 3240220,
+      "name": "グランド・セフト・オートV エンハンスト",
+      "name_en": "Grand Theft Auto V Enhanced",
+      "publishers": [
+        "Rockstar Games"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.600x338.jpg?t=1781187782"
+      ],
+      "discount_percent": 50,
+      "initial_price": 4380,
+      "final_price": 2190,
+      "initial_formatted": "¥ 4,380",
+      "final_formatted": "¥ 2,190",
+      "review_desc": "やや好評",
+      "positive_rate": 74,
+      "total_reviews": 246315,
+      "deal_score": 60,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "レース"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2025年3月4日",
+      "supported_japanese": true,
+      "ai_overview": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率74%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3240220/"
     },
     {
       "appid": 5124250,
@@ -672,7 +674,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 704247,
+      "total_reviews": 704256,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -721,7 +723,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52630,
+      "total_reviews": 52637,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -771,7 +773,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206377,
+      "total_reviews": 206389,
       "deal_score": 35,
       "genres": [
         "アクション",
