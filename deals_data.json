@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 19:52",
+  "updated_at": "2026-12-15 23:21",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 748",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 9266,
+      "total_reviews": 9283,
       "deal_score": 88,
       "genres": [
         "アクション"
@@ -78,7 +78,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 79,
-      "total_reviews": 120027,
+      "total_reviews": 120141,
       "deal_score": 85,
       "genres": [
         "アドベンチャー",
@@ -127,7 +127,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67777,
+      "total_reviews": 67853,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -175,7 +175,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 87,
-      "total_reviews": 120654,
+      "total_reviews": 120742,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -204,53 +204,55 @@
       "steam_url": "https://store.steampowered.com/app/3764200/"
     },
     {
-      "appid": 1151340,
-      "name": "Fallout 76",
-      "name_en": "Fallout 76",
+      "appid": 1623730,
+      "name": "Palworld / パルワールド",
+      "name_en": "Palworld",
       "publishers": [
-        "Bethesda Softworks"
+        "Pocketpair"
       ],
       "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/3af8a3ccfb301d46baf5a3b6e0c59c4380bf55b9/header.jpg?t=1796144842",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/435f03784cc9a2781de9b47fb9b802bcb7023385/ss_435f03784cc9a2781de9b47fb9b802bcb7023385.600x338.jpg?t=1796144842",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/cc32c8ed15c943d8f13808caa3767713d0c59751/ss_cc32c8ed15c943d8f13808caa3767713d0c59751.600x338.jpg?t=1796144842",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/30f3e08ed0236370fd9a69239ee7be7a08c5488e/ss_30f3e08ed0236370fd9a69239ee7be7a08c5488e.600x338.jpg?t=1796144842"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.600x338.jpg?t=1797307552",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/648ed4266fc18f413292292741304ef648421c55/ss_648ed4266fc18f413292292741304ef648421c55.600x338.jpg?t=1797307552",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_b3cea7c9f04a67d784d4c6a0c157a11d6268b189.600x338.jpg?t=1797307552"
       ],
-      "discount_percent": 80,
-      "initial_price": 4800,
-      "final_price": 960,
-      "initial_formatted": "¥ 4,800",
-      "final_formatted": "¥ 960",
-      "review_desc": "賛否両論",
-      "positive_rate": 67,
-      "total_reviews": 79794,
-      "deal_score": 70,
+      "discount_percent": 30,
+      "initial_price": 3400,
+      "final_price": 2380,
+      "initial_formatted": "¥ 3,400",
+      "final_formatted": "¥ 2,380",
+      "review_desc": "非常に好評",
+      "positive_rate": 89,
+      "total_reviews": 432625,
+      "deal_score": 71,
       "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
         "RPG"
       ],
       "categories": [
+        "シングルプレイヤー",
         "マルチプレイヤー",
-        "MMO",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "クロスプラットフォームマルチプレイヤー"
       ],
-      "release_date": "2020年4月14日",
+      "release_date": "2026年7月9日",
       "supported_japanese": true,
-      "ai_overview": "爆弾が落とされてから25年、あなたと仲間のVault居住者たちは、終末戦争後のアメリカへと足を踏み入れます。何百万人ものプレイヤーと一緒に、探索、建設、クエストを楽しみ、オープンワールドマルチプレイの世界を生き抜こう。",
+      "ai_overview": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
       "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（GTX 970目安）で幅広いPCで快適動作"
+        "オンライン協力プレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率67%）：ゲームシステムや難易度の事前確認を推奨"
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "GTX 970",
+      "gpu_hint": "RTX 3060",
       "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/1151340/"
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/1623730/"
     },
     {
       "appid": 1984270,
@@ -273,7 +275,7 @@
       "final_formatted": "¥ 4,455",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 16303,
+      "total_reviews": 16309,
       "deal_score": 70,
       "genres": [
         "RPG"
@@ -321,7 +323,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 37906,
+      "total_reviews": 37937,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -370,7 +372,7 @@
       "final_formatted": "¥ 1,995",
       "review_desc": "やや好評",
       "positive_rate": 72,
-      "total_reviews": 48321,
+      "total_reviews": 48333,
       "deal_score": 64,
       "genres": [
         "アクション"
@@ -399,6 +401,56 @@
       "steam_url": "https://store.steampowered.com/app/1384160/"
     },
     {
+      "appid": 881020,
+      "name": "GRANBLUE FANTASY: Relink",
+      "name_en": "Granblue Fantasy: Relink",
+      "publishers": [
+        "Cygames, Inc."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg?t=1796263363",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.600x338.jpg?t=1796263363",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.600x338.jpg?t=1796263363",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.600x338.jpg?t=1796263363"
+      ],
+      "discount_percent": 35,
+      "initial_price": 6930,
+      "final_price": 4504,
+      "initial_formatted": "¥ 6,930",
+      "final_formatted": "¥ 4,504",
+      "review_desc": "非常に好評",
+      "positive_rate": 82,
+      "total_reviews": 41744,
+      "deal_score": 63,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "Steam実績"
+      ],
+      "release_date": "2024年1月31日",
+      "supported_japanese": true,
+      "ai_overview": "4人パーティで連携し戦う、本格派アクションRPG！ 独自のアクションスタイルを持つキャラクターが多数登場。キャラクター同士で次々と技を繰り出し、4人で集中攻撃する「リンクアタック」「奥義チェイン」で華麗に敵を打ち倒そう。 奥深いバトル、カスタマイズ性の高い育成システムに加えて、アクションゲーム初心者でもプレイスキルに合わせて楽しめるサポート機能も充実。 皆でパーティを組み、冒険とバトルを楽しもう！",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「ミドルクラスGPU」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/881020/"
+    },
+    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -406,7 +458,7 @@
         "Bandai Namco Entertainment Inc."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
       "screenshots": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1796699261",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1796699261",
@@ -419,7 +471,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25835,
+      "total_reviews": 25958,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -468,7 +520,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112246,
+      "total_reviews": 112324,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -500,103 +552,104 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
-      "appid": 5279840,
-      "name": "SCRAPSCRAP",
-      "name_en": "SCRAPSCRAP",
+      "appid": 5124250,
+      "name": "メダロット クラシックス プラス　カブトVer.",
+      "name_en": "Ver.",
       "publishers": [
-        "Maison Bap"
+        "Imagineer Co., Ltd."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/7886a33cfc29a2bddedd92c45a8057affe54044e/header.jpg?t=1797020757",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/bc7b4d67dd896ecbdd04fb0d30b593775995e76a/header.jpg?t=1797296185",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/5153bee1f1e5d7369b735215b0ac229a7011ca3b/ss_5153bee1f1e5d7369b735215b0ac229a7011ca3b.600x338.jpg?t=1797020757",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/caaed64917079d856db34047cd17824120c5dfeb/ss_caaed64917079d856db34047cd17824120c5dfeb.600x338.jpg?t=1797020757",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407/ss_25c6ffc31fd9f5ee3d57fa117eb3a7f8382ea407.600x338.jpg?t=1797020757"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/bf8093bd40f2ef1b520dbd6b6c65763d34a87323/ss_bf8093bd40f2ef1b520dbd6b6c65763d34a87323.600x338.jpg?t=1797296185",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/70affbeea4faf49ae9f4e97f66fc493b204c4274/ss_70affbeea4faf49ae9f4e97f66fc493b204c4274.600x338.jpg?t=1797296185",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/35cafd09a714a5790d589b613c28761679524581/ss_35cafd09a714a5790d589b613c28761679524581.600x338.jpg?t=1797296185"
       ],
-      "discount_percent": 20,
-      "initial_price": 1150,
-      "final_price": 920,
-      "initial_formatted": "¥ 1,150",
-      "final_formatted": "¥ 920",
-      "review_desc": "圧倒的に好評",
-      "positive_rate": 97,
-      "total_reviews": 6105,
-      "deal_score": 60,
-      "genres": [
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
-      ],
-      "release_date": "2026年12月1日",
-      "supported_japanese": true,
-      "ai_overview": "あなたは人類が残したゴミをすべて片付けるため、ひとり取り残されたロボット。ゴミを一つずつ解体し、ツールやアップグレード、そして頼れるお手伝いボットたちへとリサイクルしよう。ゴミを積み上げて地球をよみがえらせる、物理演算インクリメンタルゲーム。ソロでも、最大2人のフレンドとの協力プレイでも遊べる。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/5279840/"
-    },
-    {
-      "appid": 3240220,
-      "name": "グランド・セフト・オートV エンハンスト",
-      "name_en": "Grand Theft Auto V Enhanced",
-      "publishers": [
-        "Rockstar Games"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.600x338.jpg?t=1781187782"
-      ],
-      "discount_percent": 50,
-      "initial_price": 4380,
-      "final_price": 2190,
-      "initial_formatted": "¥ 4,380",
-      "final_formatted": "¥ 2,190",
-      "review_desc": "やや好評",
-      "positive_rate": 73,
-      "total_reviews": 245990,
-      "deal_score": 59,
+      "discount_percent": 30,
+      "initial_price": 5478,
+      "final_price": 3834,
+      "initial_formatted": "¥ 5,478",
+      "final_formatted": "¥ 3,834",
+      "review_desc": "非常に好評",
+      "positive_rate": 88,
+      "total_reviews": 500,
+      "deal_score": 58,
       "genres": [
         "アクション",
-        "アドベンチャー",
-        "レース"
+        "RPG",
+        "シミュレーション"
       ],
       "categories": [
         "シングルプレイヤー",
         "マルチプレイヤー",
         "PvP",
         "オンラインPvP",
-        "協力プレイ"
+        "Steam実績"
       ],
-      "release_date": "2025年3月4日",
+      "release_date": "2026年12月14日",
       "supported_japanese": true,
-      "ai_overview": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。",
+      "ai_overview": "メダロットシリーズの軌跡がここに。初代『メダロット』から『メダロット5』までのナンバリング5作品と、『ナビ』『G』『弐CORE』の合計８タイトルを１本に収録。",
       "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
+        "マルチプレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率73%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+        "高負荷3Dグラフィック：快適プレイには「GTX 1050」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
+      "gpu_hint": "GTX 1050",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3240220/"
+      "steam_url": "https://store.steampowered.com/app/5124250/"
+    },
+    {
+      "appid": 5124290,
+      "name": "メダロット クラシックス プラス　クワガタVer.",
+      "name_en": "Ver.",
+      "publishers": [
+        "Imagineer Co., Ltd."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/36334a2e94ec2f048baaed85f1817357cd148c2c/header.jpg?t=1797296242",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/03904fba9386e6489a17f80912c788e51fc3cade/ss_03904fba9386e6489a17f80912c788e51fc3cade.600x338.jpg?t=1797296242",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/354d46ff3f6a4c13b2d44540bf7b6deb51b867a2/ss_354d46ff3f6a4c13b2d44540bf7b6deb51b867a2.600x338.jpg?t=1797296242",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/e04484e09b302b752b436774e427728c5fd557e8/ss_e04484e09b302b752b436774e427728c5fd557e8.600x338.jpg?t=1797296242"
+      ],
+      "discount_percent": 30,
+      "initial_price": 5478,
+      "final_price": 3834,
+      "initial_formatted": "¥ 5,478",
+      "final_formatted": "¥ 3,834",
+      "review_desc": "非常に好評",
+      "positive_rate": 88,
+      "total_reviews": 500,
+      "deal_score": 58,
+      "genres": [
+        "アクション",
+        "RPG",
+        "シミュレーション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "Steam実績"
+      ],
+      "release_date": "2026年12月14日",
+      "supported_japanese": true,
+      "ai_overview": "メダロットシリーズの軌跡がここに。初代『メダロット』から『メダロット5』までのナンバリング5作品と、『ナビ』『G』『弐CORE』の合計８タイトルを１本に収録。",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 1050」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1050",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/5124290/"
     },
     {
       "appid": 381210,
@@ -619,7 +672,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 704112,
+      "total_reviews": 704247,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -668,7 +721,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52614,
+      "total_reviews": 52630,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -698,56 +751,6 @@
       "steam_url": "https://store.steampowered.com/app/1364780/"
     },
     {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "name_en": "EA SPORTS FC 27",
-      "publishers": [
-        "Electronic Arts"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1796407205",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.600x338.jpg?t=1796407205",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1796407205",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.600x338.jpg?t=1796407205"
-      ],
-      "discount_percent": 60,
-      "initial_price": 13900,
-      "final_price": 5560,
-      "initial_formatted": "¥ 13,900",
-      "final_formatted": "¥ 5,560",
-      "review_desc": "賛否両論",
-      "positive_rate": 48,
-      "total_reviews": 18663,
-      "deal_score": 52,
-      "genres": [
-        "シミュレーション",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
-      ],
-      "release_date": "2026年9月24日",
-      "supported_japanese": true,
-      "ai_overview": "「EA SPORTS FC™ 27」の世界のゲームへようこそ。 「The Grounds」へ足を踏み入れましょう。ストリートとスタジアムが融合したサッカーのプレイグラウンドを体験しましょう。コミュニティ主導の革新によって、よりリアルなサッカーゲームプレイが実現され、あらゆるモードでより優れた操作性を体感できます。",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "直近レビューで賛否あり（好評率48%）：PC環境との相性や動作の重さに要注意",
-        "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1660",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4080220/"
-    },
-    {
       "appid": 2246340,
       "name": "モンスターハンターワイルズ",
       "name_en": "Monster Hunter Wilds",
@@ -755,11 +758,11 @@
         "CAPCOM Co., Ltd."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_31b5597fecf2d9a2904bc9bbf8011aacb18143db.600x338.jpg?t=1796956307",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_9245c1ede8c3fc2cd65e4890a74a01ef50b726da.600x338.jpg?t=1796956307",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_c722e74607ffda9a1472093ccc934f1bdde10ab8.600x338.jpg?t=1796956307"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_31b5597fecf2d9a2904bc9bbf8011aacb18143db.600x338.jpg?t=1797310963",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_9245c1ede8c3fc2cd65e4890a74a01ef50b726da.600x338.jpg?t=1797310963",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_c722e74607ffda9a1472093ccc934f1bdde10ab8.600x338.jpg?t=1797310963"
       ],
       "discount_percent": 25,
       "initial_price": 4990,
@@ -768,7 +771,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206266,
+      "total_reviews": 206377,
       "deal_score": 35,
       "genres": [
         "アクション",
