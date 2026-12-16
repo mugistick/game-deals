@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 17:47",
+  "updated_at": "2026-12-16 19:14",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -78,7 +78,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 78,
-      "total_reviews": 120216,
+      "total_reviews": 120224,
       "deal_score": 84,
       "genres": [
         "アドベンチャー",
@@ -104,6 +104,58 @@
       "has_controller": true,
       "is_heavy_3d": false,
       "steam_url": "https://store.steampowered.com/app/361420/"
+    },
+    {
+      "appid": 1282100,
+      "name": "REMNANT II®",
+      "name_en": "Remnant II",
+      "publishers": [
+        "Arc Games",
+        "THQ Nordic"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_00d09f2e2cc5eee5e3af45c6f158120deb0fcef3.600x338.jpg?t=1764659459",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_8091da48416dad9dee09ca57a912c62b20f4d171.600x338.jpg?t=1764659459",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_99a1020923f500c3f8668b67a2b5e04fa6eb7558.600x338.jpg?t=1764659459"
+      ],
+      "discount_percent": 90,
+      "initial_price": 5500,
+      "final_price": 550,
+      "initial_formatted": "¥ 5,500",
+      "final_formatted": "¥ 550",
+      "review_desc": "賛否両論",
+      "positive_rate": 69,
+      "total_reviews": 47528,
+      "deal_score": 75,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "Steam実績"
+      ],
+      "release_date": "2023年7月25日",
+      "supported_japanese": true,
+      "ai_overview": "「Remnant II®」は、ベストセラーゲーム「Remnant: From the Ashes」の続編。恐ろしいワールドの数々を舞台に、生き残った人類が新たな獰猛なクリーチャー、神の如きボスと戦いを繰り広げる。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率69%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/1282100/"
     },
     {
       "appid": 1888160,
@@ -175,7 +227,7 @@
       "final_formatted": "¥ 2,380",
       "review_desc": "非常に好評",
       "positive_rate": 89,
-      "total_reviews": 432799,
+      "total_reviews": 432812,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -274,7 +326,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 120820,
+      "total_reviews": 120823,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -301,55 +353,6 @@
       "has_controller": true,
       "is_heavy_3d": true,
       "steam_url": "https://store.steampowered.com/app/3764200/"
-    },
-    {
-      "appid": 3357650,
-      "name": "PRAGMATA",
-      "name_en": "PRAGMATA",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.600x338.jpg?t=1791454600",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1791454600",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.600x338.jpg?t=1791454600"
-      ],
-      "discount_percent": 34,
-      "initial_price": 7990,
-      "final_price": 5273,
-      "initial_formatted": "¥ 7,990",
-      "final_formatted": "¥ 5,273",
-      "review_desc": "非常に好評",
-      "positive_rate": 94,
-      "total_reviews": 37976,
-      "deal_score": 68,
-      "genres": [
-        "アクション",
-        "アドベンチャー"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "キャプション使用可能"
-      ],
-      "release_date": "2026年4月16日",
-      "supported_japanese": true,
-      "ai_overview": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
       "appid": 1384160,
@@ -421,7 +424,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26047,
+      "total_reviews": 26049,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -470,7 +473,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112415,
+      "total_reviews": 112426,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -502,55 +505,54 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
-      "appid": 3240220,
-      "name": "グランド・セフト・オートV エンハンスト",
-      "name_en": "Grand Theft Auto V Enhanced",
+      "appid": 2638890,
+      "name": "鬼武者 Way of the Sword",
+      "name_en": "Onimusha: Way of the Sword",
       "publishers": [
-        "Rockstar Games"
+        "CAPCOM Co., Ltd."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header_japanese.jpg?t=1781187782",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1797296491",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/d61184a98c1cf2db2b08b2999c04b0519e3615bb/ss_d61184a98c1cf2db2b08b2999c04b0519e3615bb.600x338.jpg?t=1781187782",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/8340fd391012e12be7e4c02e65801a2648a6b60e/ss_8340fd391012e12be7e4c02e65801a2648a6b60e.600x338.jpg?t=1781187782",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/f2e70b5823510daa062293ff0b03821e1dee2d37/ss_f2e70b5823510daa062293ff0b03821e1dee2d37.600x338.jpg?t=1781187782"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.600x338.jpg?t=1797296491",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/8be802aef40ce301104a3ff5d3c6462913d57807/ss_8be802aef40ce301104a3ff5d3c6462913d57807.600x338.jpg?t=1797296491",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c/ss_b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c.600x338.jpg?t=1797296491"
       ],
-      "discount_percent": 50,
-      "initial_price": 4380,
-      "final_price": 2190,
-      "initial_formatted": "¥ 4,380",
-      "final_formatted": "¥ 2,190",
-      "review_desc": "やや好評",
-      "positive_rate": 74,
-      "total_reviews": 246451,
+      "discount_percent": 20,
+      "initial_price": 8990,
+      "final_price": 7192,
+      "initial_formatted": "¥ 8,990",
+      "final_formatted": "¥ 7,192",
+      "review_desc": "非常に好評",
+      "positive_rate": 90,
+      "total_reviews": 19081,
       "deal_score": 60,
       "genres": [
         "アクション",
         "アドベンチャー",
-        "レース"
+        "RPG"
       ],
       "categories": [
         "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "Steamクラウド"
       ],
-      "release_date": "2025年3月4日",
+      "release_date": "2026年9月3日",
       "supported_japanese": true,
-      "ai_overview": "大ヒットの『グランド・セフト・オートV』と「GTAオンライン」を体験しよう - 新世代用に美麗なグラフィック、短縮されたロード時間、3Dオーディオなどのアップグレード。さらに、「GTAオンライン」プレイヤー用の限定コンテンツなど。",
+      "ai_overview": "血で血を洗う至高の剣戟アクション。不可思議に変貌した京都で異形・幻魔を斬りまくるのは、「鬼の篭手」をつけた一人の侍。壮絶な剣戟で血に塗れながら戦う理由を問う。己の進む道は、いったいどこに行きつくのか。",
       "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
+        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率74%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
+      "gpu_hint": "RTX 2060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3240220/"
+      "steam_url": "https://store.steampowered.com/app/2638890/"
     },
     {
       "appid": 5124250,
@@ -673,7 +675,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 704325,
+      "total_reviews": 704333,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -772,7 +774,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206425,
+      "total_reviews": 206428,
       "deal_score": 35,
       "genres": [
         "アクション",
