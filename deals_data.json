@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 01:53",
+  "updated_at": "2026-12-16 17:47",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 748",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 9286,
+      "total_reviews": 9291,
       "deal_score": 88,
       "genres": [
         "アクション"
@@ -78,7 +78,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 78,
-      "total_reviews": 120156,
+      "total_reviews": 120216,
       "deal_score": 84,
       "genres": [
         "アドベンチャー",
@@ -127,7 +127,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67860,
+      "total_reviews": 67910,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -175,7 +175,7 @@
       "final_formatted": "¥ 2,380",
       "review_desc": "非常に好評",
       "positive_rate": 89,
-      "total_reviews": 432660,
+      "total_reviews": 432799,
       "deal_score": 71,
       "genres": [
         "アクション",
@@ -226,7 +226,7 @@
       "final_formatted": "¥ 4,455",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 16309,
+      "total_reviews": 16318,
       "deal_score": 70,
       "genres": [
         "RPG"
@@ -274,7 +274,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 120760,
+      "total_reviews": 120820,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -303,6 +303,55 @@
       "steam_url": "https://store.steampowered.com/app/3764200/"
     },
     {
+      "appid": 3357650,
+      "name": "PRAGMATA",
+      "name_en": "PRAGMATA",
+      "publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.600x338.jpg?t=1791454600",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1791454600",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.600x338.jpg?t=1791454600"
+      ],
+      "discount_percent": 34,
+      "initial_price": 7990,
+      "final_price": 5273,
+      "initial_formatted": "¥ 7,990",
+      "final_formatted": "¥ 5,273",
+      "review_desc": "非常に好評",
+      "positive_rate": 94,
+      "total_reviews": 37976,
+      "deal_score": 68,
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "キャプション使用可能"
+      ],
+      "release_date": "2026年4月16日",
+      "supported_japanese": true,
+      "ai_overview": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
       "appid": 1384160,
       "name": "GUILTY GEAR -STRIVE-",
       "name_en": "GUILTY GEAR -STRIVE-",
@@ -323,7 +372,7 @@
       "final_formatted": "¥ 1,995",
       "review_desc": "やや好評",
       "positive_rate": 72,
-      "total_reviews": 48333,
+      "total_reviews": 48345,
       "deal_score": 64,
       "genres": [
         "アクション"
@@ -352,56 +401,6 @@
       "steam_url": "https://store.steampowered.com/app/1384160/"
     },
     {
-      "appid": 881020,
-      "name": "GRANBLUE FANTASY: Relink",
-      "name_en": "Granblue Fantasy: Relink",
-      "publishers": [
-        "Cygames, Inc."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/header.jpg?t=1796263363",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_cdda0cdcd1f5aec78bb9edea1fa7d80feaf46d77.600x338.jpg?t=1796263363",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_26d3bbdddbf5f1b2c21c59bd0a1fe1fdd109cce4.600x338.jpg?t=1796263363",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/881020/ss_0f2acb9ebaaee9380739587ccf5457047d9adfa6.600x338.jpg?t=1796263363"
-      ],
-      "discount_percent": 35,
-      "initial_price": 6930,
-      "final_price": 4504,
-      "initial_formatted": "¥ 6,930",
-      "final_formatted": "¥ 4,504",
-      "review_desc": "非常に好評",
-      "positive_rate": 82,
-      "total_reviews": 41745,
-      "deal_score": 63,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
-      ],
-      "release_date": "2024年1月31日",
-      "supported_japanese": true,
-      "ai_overview": "4人パーティで連携し戦う、本格派アクションRPG！ 独自のアクションスタイルを持つキャラクターが多数登場。キャラクター同士で次々と技を繰り出し、4人で集中攻撃する「リンクアタック」「奥義チェイン」で華麗に敵を打ち倒そう。 奥深いバトル、カスタマイズ性の高い育成システムに加えて、アクションゲーム初心者でもプレイスキルに合わせて楽しめるサポート機能も充実。 皆でパーティを組み、冒険とバトルを楽しもう！",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「ミドルクラスGPU」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/881020/"
-    },
-    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -422,7 +421,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 25978,
+      "total_reviews": 26047,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -471,7 +470,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112335,
+      "total_reviews": 112415,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -523,7 +522,7 @@
       "final_formatted": "¥ 2,190",
       "review_desc": "やや好評",
       "positive_rate": 74,
-      "total_reviews": 246315,
+      "total_reviews": 246451,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -674,7 +673,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 704256,
+      "total_reviews": 704325,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -723,7 +722,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52637,
+      "total_reviews": 52646,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -773,7 +772,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206389,
+      "total_reviews": 206425,
       "deal_score": 35,
       "genres": [
         "アクション",
