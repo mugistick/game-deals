@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 19:14",
+  "updated_at": "2026-12-17 09:33",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 748",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 9291,
+      "total_reviews": 9300,
       "deal_score": 88,
       "genres": [
         "アクション"
@@ -65,11 +65,11 @@
         "System Era Softworks"
       ],
       "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_539bc5211ccdad2bc6cc70e4af40194d74eb0256.600x338.jpg?t=1796940557",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_858b8bece04b753a6b35a009776a4de9dd6e0df7.600x338.jpg?t=1796940557",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_436f3ea0934a6ecd3fdd2f260ef535d80b8c185d.600x338.jpg?t=1796940557"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/baccfbf427680d6386be11c280dde2912d263fed/ss_baccfbf427680d6386be11c280dde2912d263fed.600x338.jpg?t=1797445319",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_0e35ef544d0f7767253e90cad603adb32a026096.600x338.jpg?t=1797445319",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/45325ba9389f60f1a5e18bb1280dfcf768c0f9f8/ss_45325ba9389f60f1a5e18bb1280dfcf768c0f9f8.600x338.jpg?t=1797445319"
       ],
       "discount_percent": 90,
       "initial_price": 3500,
@@ -78,7 +78,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 78,
-      "total_reviews": 120224,
+      "total_reviews": 120310,
       "deal_score": 84,
       "genres": [
         "アドベンチャー",
@@ -127,7 +127,7 @@
       "final_formatted": "¥ 550",
       "review_desc": "賛否両論",
       "positive_rate": 69,
-      "total_reviews": 47528,
+      "total_reviews": 47557,
       "deal_score": 75,
       "genres": [
         "アクション",
@@ -179,7 +179,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67910,
+      "total_reviews": 67933,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -207,57 +207,6 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": 1623730,
-      "name": "Palworld / パルワールド",
-      "name_en": "Palworld",
-      "publishers": [
-        "Pocketpair"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_f81b7c4f20be3b99f76a1415c4cdb9b444c99b97.600x338.jpg?t=1797307552",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/648ed4266fc18f413292292741304ef648421c55/ss_648ed4266fc18f413292292741304ef648421c55.600x338.jpg?t=1797307552",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/ss_b3cea7c9f04a67d784d4c6a0c157a11d6268b189.600x338.jpg?t=1797307552"
-      ],
-      "discount_percent": 30,
-      "initial_price": 3400,
-      "final_price": 2380,
-      "initial_formatted": "¥ 3,400",
-      "final_formatted": "¥ 2,380",
-      "review_desc": "非常に好評",
-      "positive_rate": 89,
-      "total_reviews": 432812,
-      "deal_score": 71,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "インディー",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "クロスプラットフォームマルチプレイヤー"
-      ],
-      "release_date": "2026年7月9日",
-      "supported_japanese": true,
-      "ai_overview": "広大な世界で不思議な生物『パル』を集めて、戦闘・建築・農業を行わせたり、工場で労働させたりする全く新しいマルチ対応のオープンワールドサバイバルクラフトゲームです。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/1623730/"
-    },
-    {
       "appid": 1984270,
       "name": "デジモンストーリー タイムストレンジャー",
       "name_en": "Digimon Story Time Stranger",
@@ -278,7 +227,7 @@
       "final_formatted": "¥ 4,455",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 16318,
+      "total_reviews": 16321,
       "deal_score": 70,
       "genres": [
         "RPG"
@@ -326,7 +275,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 120823,
+      "total_reviews": 120868,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -355,6 +304,55 @@
       "steam_url": "https://store.steampowered.com/app/3764200/"
     },
     {
+      "appid": 3357650,
+      "name": "PRAGMATA",
+      "name_en": "PRAGMATA",
+      "publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.600x338.jpg?t=1791454600",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1791454600",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.600x338.jpg?t=1791454600"
+      ],
+      "discount_percent": 34,
+      "initial_price": 7990,
+      "final_price": 5273,
+      "initial_formatted": "¥ 7,990",
+      "final_formatted": "¥ 5,273",
+      "review_desc": "非常に好評",
+      "positive_rate": 94,
+      "total_reviews": 38001,
+      "deal_score": 68,
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "キャプション使用可能"
+      ],
+      "release_date": "2026年4月16日",
+      "supported_japanese": true,
+      "ai_overview": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3357650/"
+    },
+    {
       "appid": 1384160,
       "name": "GUILTY GEAR -STRIVE-",
       "name_en": "GUILTY GEAR -STRIVE-",
@@ -375,7 +373,7 @@
       "final_formatted": "¥ 1,995",
       "review_desc": "やや好評",
       "positive_rate": 72,
-      "total_reviews": 48345,
+      "total_reviews": 48356,
       "deal_score": 64,
       "genres": [
         "アクション"
@@ -424,7 +422,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26049,
+      "total_reviews": 26108,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -460,11 +458,11 @@
         "Snail Games USA"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1793226168",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1797457053",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.600x338.jpg?t=1793226168",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.600x338.jpg?t=1793226168",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.600x338.jpg?t=1793226168"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.600x338.jpg?t=1797457053",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.600x338.jpg?t=1797457053",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.600x338.jpg?t=1797457053"
       ],
       "discount_percent": 75,
       "initial_price": 6760,
@@ -473,7 +471,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112426,
+      "total_reviews": 112497,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -525,7 +523,7 @@
       "final_formatted": "¥ 7,192",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 19081,
+      "total_reviews": 19095,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -675,7 +673,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 704333,
+      "total_reviews": 704395,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -724,7 +722,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52646,
+      "total_reviews": 52654,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -774,7 +772,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206428,
+      "total_reviews": 206477,
       "deal_score": 35,
       "genres": [
         "アクション",
