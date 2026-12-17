@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 12:21",
+  "updated_at": "2026-12-18 07:25",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -10,6 +10,56 @@
     "bto_pc_link": ""
   },
   "deals": [
+    {
+      "appid": 960170,
+      "name": "DJMAX RESPECT V",
+      "name_en": "DJMAX RESPECT V",
+      "publishers": [
+        "NEOWIZ"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/header.jpg?t=1796274492",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_6c38b06842d14608819111755297a2b6fa146a38.600x338.jpg?t=1796274492",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_e8c3ced27ef60804ad2d925a709b5986ecde359f.600x338.jpg?t=1796274492",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_d112d694db0c6eeb60f2cd4ac65c326c1d5fc081.600x338.jpg?t=1796274492"
+      ],
+      "discount_percent": 90,
+      "initial_price": 4980,
+      "final_price": 498,
+      "initial_formatted": "¥ 4,980",
+      "final_formatted": "¥ 498",
+      "review_desc": "非常に好評",
+      "positive_rate": 91,
+      "total_reviews": 30232,
+      "deal_score": 97,
+      "genres": [
+        "アクション",
+        "カジュアル",
+        "スポーツ"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "Steam実績"
+      ],
+      "release_date": "2020年3月11日",
+      "supported_japanese": true,
+      "ai_overview": "DJMAX RESPECT Vは、韓国をはじめ、全世界で好評をいただいているDJMAXシリーズの最新作です。 過去シリーズ作の有名な楽曲はもちろん、世界的に有名な最新人気アーティストなどの楽曲なども魅力的なミュージックビデオと共に収録。また、オンラインで他のプレイヤーと一緒にプレイが可能です。",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「ミドルクラスGPU」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/960170/"
+    },
     {
       "appid": 1372280,
       "name": "MELTY BLOOD: TYPE LUMINA",
@@ -31,7 +81,7 @@
       "final_formatted": "¥ 748",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 9302,
+      "total_reviews": 9317,
       "deal_score": 88,
       "genres": [
         "アクション"
@@ -78,7 +128,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 78,
-      "total_reviews": 120322,
+      "total_reviews": 120430,
       "deal_score": 84,
       "genres": [
         "アドベンチャー",
@@ -127,7 +177,7 @@
       "final_formatted": "¥ 550",
       "review_desc": "賛否両論",
       "positive_rate": 69,
-      "total_reviews": 47563,
+      "total_reviews": 47588,
       "deal_score": 75,
       "genres": [
         "アクション",
@@ -179,7 +229,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67943,
+      "total_reviews": 67995,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -227,7 +277,7 @@
       "final_formatted": "¥ 4,455",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 16322,
+      "total_reviews": 16329,
       "deal_score": 70,
       "genres": [
         "RPG"
@@ -275,7 +325,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 120886,
+      "total_reviews": 120959,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -324,7 +374,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38007,
+      "total_reviews": 38040,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -353,53 +403,53 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
-      "appid": 1384160,
-      "name": "GUILTY GEAR -STRIVE-",
-      "name_en": "GUILTY GEAR -STRIVE-",
+      "appid": 3681010,
+      "name": "仁王３",
+      "name_en": "Nioh 3",
       "publishers": [
-        "Arc System Works"
+        "KOEI TECMO GAMES CO., LTD."
       ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/23a7b8f8c96b47ab7ef5f22f33b572a63aaf9fab/header.jpg?t=1796974484",
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg?t=1796892629",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_0f29aebacb81b972782382dbf4c0079f0d37b330.600x338.jpg?t=1796974484",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_2561a4ae822856797b5fb231502b820a962336e0.600x338.jpg?t=1796974484",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/ss_104e16788c2ea35e1dac31d96be8d4f1df00f330.600x338.jpg?t=1796974484"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/c65877619b70c51d6be030c20b5c37bcfaf2e248/ss_c65877619b70c51d6be030c20b5c37bcfaf2e248.600x338.jpg?t=1796892629",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/8c9333bf3f28194cb8113af455ecaf1aa45a0050/ss_8c9333bf3f28194cb8113af455ecaf1aa45a0050.600x338.jpg?t=1796892629",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/5d02a1bcff9cc74ef4551c9afce91c78881539a1/ss_5d02a1bcff9cc74ef4551c9afce91c78881539a1.600x338.jpg?t=1796892629"
       ],
-      "discount_percent": 50,
-      "initial_price": 3990,
-      "final_price": 1995,
-      "initial_formatted": "¥ 3,990",
-      "final_formatted": "¥ 1,995",
+      "discount_percent": 59,
+      "initial_price": 9680,
+      "final_price": 3968,
+      "initial_formatted": "¥ 9,680",
+      "final_formatted": "¥ 3,968",
       "review_desc": "やや好評",
-      "positive_rate": 72,
-      "total_reviews": 48357,
-      "deal_score": 64,
+      "positive_rate": 77,
+      "total_reviews": 12608,
+      "deal_score": 65,
       "genres": [
-        "アクション"
+        "アクション",
+        "RPG"
       ],
       "categories": [
         "シングルプレイヤー",
         "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "Steam実績"
       ],
-      "release_date": "2021年6月11日",
+      "release_date": "2026年2月5日",
       "supported_japanese": true,
-      "ai_overview": "手描きアニメにしか見えない超美麗グラフィックは更に進化。細部まで徹底的にこだわり抜いた新世代の映像表現に震撼せよ！",
+      "ai_overview": "ダーク戦国アクションRPG「仁王」シリーズの三作目。自由度がありながらも緊張感も持ち合わせたオープンフィールドを舞台に、「サムライ」「ニンジャ」2つのバトルスタイルを駆使して手強い妖怪達に挑もう。",
       "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（GTX 660目安）で幅広いPCで快適動作"
+        "オンライン協力プレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率72%）：ゲームシステムや難易度の事前確認を推奨"
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "GTX 660",
+      "gpu_hint": "RTX 3060",
       "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/1384160/"
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3681010/"
     },
     {
       "appid": 2288340,
@@ -422,7 +472,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26121,
+      "total_reviews": 26211,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -450,6 +500,57 @@
       "steam_url": "https://store.steampowered.com/app/2288340/"
     },
     {
+      "appid": 252490,
+      "name": "Rust",
+      "name_en": "Rust",
+      "publishers": [
+        "Facepunch Studios"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.600x338.jpg?t=1781536981",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.600x338.jpg?t=1781536981",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.600x338.jpg?t=1781536981"
+      ],
+      "discount_percent": 50,
+      "initial_price": 4600,
+      "final_price": 2300,
+      "initial_formatted": "¥ 4,600",
+      "final_formatted": "¥ 2,300",
+      "review_desc": "やや好評",
+      "positive_rate": 77,
+      "total_reviews": 1190083,
+      "deal_score": 61,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
+        "MM（Massively Multiplayer）"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "MMO",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2018年2月8日",
+      "supported_japanese": true,
+      "ai_overview": "『Rust』における唯一の目的は、生き残ること。島の野生生物、そこに住む他の者たち、自然環境、そして他の生存者たち——あらゆるものがプレイヤーの命を狙う。どんな手を使ってでも、次の夜を生き延びろ。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「Radeon RX 6600」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "Radeon RX 6600",
+      "has_controller": false,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/252490/"
+    },
+    {
       "appid": 2399830,
       "name": "ARK: Survival Ascended",
       "name_en": "ARK: Survival Ascended",
@@ -471,7 +572,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112509,
+      "total_reviews": 112575,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -503,205 +604,6 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
-      "appid": 2638890,
-      "name": "鬼武者 Way of the Sword",
-      "name_en": "Onimusha: Way of the Sword",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1797296491",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.600x338.jpg?t=1797296491",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/8be802aef40ce301104a3ff5d3c6462913d57807/ss_8be802aef40ce301104a3ff5d3c6462913d57807.600x338.jpg?t=1797296491",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c/ss_b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c.600x338.jpg?t=1797296491"
-      ],
-      "discount_percent": 20,
-      "initial_price": 8990,
-      "final_price": 7192,
-      "initial_formatted": "¥ 8,990",
-      "final_formatted": "¥ 7,192",
-      "review_desc": "非常に好評",
-      "positive_rate": 90,
-      "total_reviews": 19096,
-      "deal_score": 60,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "Steamクラウド"
-      ],
-      "release_date": "2026年9月3日",
-      "supported_japanese": true,
-      "ai_overview": "血で血を洗う至高の剣戟アクション。不可思議に変貌した京都で異形・幻魔を斬りまくるのは、「鬼の篭手」をつけた一人の侍。壮絶な剣戟で血に塗れながら戦う理由を問う。己の進む道は、いったいどこに行きつくのか。",
-      "ai_pros": [
-        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2638890/"
-    },
-    {
-      "appid": 5124250,
-      "name": "メダロット クラシックス プラス　カブトVer.",
-      "name_en": "Ver.",
-      "publishers": [
-        "Imagineer Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/bc7b4d67dd896ecbdd04fb0d30b593775995e76a/header.jpg?t=1797296185",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/bf8093bd40f2ef1b520dbd6b6c65763d34a87323/ss_bf8093bd40f2ef1b520dbd6b6c65763d34a87323.600x338.jpg?t=1797296185",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/70affbeea4faf49ae9f4e97f66fc493b204c4274/ss_70affbeea4faf49ae9f4e97f66fc493b204c4274.600x338.jpg?t=1797296185",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124250/35cafd09a714a5790d589b613c28761679524581/ss_35cafd09a714a5790d589b613c28761679524581.600x338.jpg?t=1797296185"
-      ],
-      "discount_percent": 30,
-      "initial_price": 5478,
-      "final_price": 3834,
-      "initial_formatted": "¥ 5,478",
-      "final_formatted": "¥ 3,834",
-      "review_desc": "非常に好評",
-      "positive_rate": 88,
-      "total_reviews": 500,
-      "deal_score": 58,
-      "genres": [
-        "アクション",
-        "RPG",
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "Steam実績"
-      ],
-      "release_date": "2026年12月14日",
-      "supported_japanese": true,
-      "ai_overview": "メダロットシリーズの軌跡がここに。初代『メダロット』から『メダロット5』までのナンバリング5作品と、『ナビ』『G』『弐CORE』の合計８タイトルを１本に収録。",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「GTX 1050」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1050",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/5124250/"
-    },
-    {
-      "appid": 5124290,
-      "name": "メダロット クラシックス プラス　クワガタVer.",
-      "name_en": "Ver.",
-      "publishers": [
-        "Imagineer Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/36334a2e94ec2f048baaed85f1817357cd148c2c/header.jpg?t=1797296242",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/03904fba9386e6489a17f80912c788e51fc3cade/ss_03904fba9386e6489a17f80912c788e51fc3cade.600x338.jpg?t=1797296242",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/354d46ff3f6a4c13b2d44540bf7b6deb51b867a2/ss_354d46ff3f6a4c13b2d44540bf7b6deb51b867a2.600x338.jpg?t=1797296242",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5124290/e04484e09b302b752b436774e427728c5fd557e8/ss_e04484e09b302b752b436774e427728c5fd557e8.600x338.jpg?t=1797296242"
-      ],
-      "discount_percent": 30,
-      "initial_price": 5478,
-      "final_price": 3834,
-      "initial_formatted": "¥ 5,478",
-      "final_formatted": "¥ 3,834",
-      "review_desc": "非常に好評",
-      "positive_rate": 88,
-      "total_reviews": 500,
-      "deal_score": 58,
-      "genres": [
-        "アクション",
-        "RPG",
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "Steam実績"
-      ],
-      "release_date": "2026年12月14日",
-      "supported_japanese": true,
-      "ai_overview": "メダロットシリーズの軌跡がここに。初代『メダロット』から『メダロット5』までのナンバリング5作品と、『ナビ』『G』『弐CORE』の合計８タイトルを１本に収録。",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「GTX 1050」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1050",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/5124290/"
-    },
-    {
-      "appid": 381210,
-      "name": "デッドバイデイライト",
-      "name_en": "Dead by Daylight",
-      "publishers": [
-        "Behaviour Interactive Inc."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1796752952",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/5355ac410e985cac27f04b877280a984be4d28a6/ss_5355ac410e985cac27f04b877280a984be4d28a6.600x338.jpg?t=1796752952",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/76776660827b2b6b73afc4a506c1267462cc70ff/ss_76776660827b2b6b73afc4a506c1267462cc70ff.600x338.jpg?t=1796752952",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/141a099b39afb31b864e8eda9570c344ad0c70f5/ss_141a099b39afb31b864e8eda9570c344ad0c70f5.600x338.jpg?t=1796752952"
-      ],
-      "discount_percent": 60,
-      "initial_price": 2499,
-      "final_price": 999,
-      "initial_formatted": "¥ 2,499",
-      "final_formatted": "¥ 999",
-      "review_desc": "賛否両論",
-      "positive_rate": 55,
-      "total_reviews": 704412,
-      "deal_score": 54,
-      "genres": [
-        "アクション"
-      ],
-      "categories": [
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ",
-        "オンライン協力プレイ"
-      ],
-      "release_date": "2016年6月15日",
-      "supported_japanese": true,
-      "ai_overview": "恐怖に満ちた10年。ジャンプスケアに間一髪の回避、残酷な処刑に手に汗握る脱出劇…それは死と隣り合わせの10年。 不気味な悪が支配する領域に、永遠に閉じ込められた生存者たち…その死にさえ救済のない世界で、粘り強い生存者4人と血に飢えた殺人鬼1人が知恵と度胸の試される残酷なゲームに挑む。最高の非対称マルチプレイホラーゲームで生存者または殺人鬼となり、スリルと恐怖に満ちた世界を堪能しよう。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率55%）：ゲームシステムや難易度の事前確認を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/381210/"
-    },
-    {
       "appid": 1364780,
       "name": "Street Fighter 6",
       "name_en": "Street Fighter 6",
@@ -722,7 +624,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52660,
+      "total_reviews": 52707,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -752,6 +654,108 @@
       "steam_url": "https://store.steampowered.com/app/1364780/"
     },
     {
+      "appid": 1245620,
+      "name": "ELDEN RING",
+      "name_en": "ELDEN RING",
+      "publishers": [
+        "FromSoftware, Inc.",
+        "Bandai Namco Entertainment"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_943bf6fe62352757d9070c1d33e50b92fe8539f1.600x338.jpg?t=1790290043",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_dcdac9e4b26ac0ee5248bfd2967d764fd00cdb42.600x338.jpg?t=1790290043",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_3c41384a24d86dddd58a8f61db77f9dc0bfda8b5.600x338.jpg?t=1790290043"
+      ],
+      "discount_percent": 35,
+      "initial_price": 9240,
+      "final_price": 6006,
+      "initial_formatted": "¥ 9,240",
+      "final_formatted": "¥ 6,006",
+      "review_desc": "やや好評",
+      "positive_rate": 75,
+      "total_reviews": 843653,
+      "deal_score": 53,
+      "genres": [
+        "アクション",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2022年2月24日",
+      "supported_japanese": true,
+      "ai_overview": "本作は、本格的なダークファンタジーの世界を舞台にしたアクションRPGタイトルです。 広大なフィールドとダンジョン探索による未知の発見。立ちはだかる困難と、それを乗り越えた時の達成感。そして、登場人物たちの思惑が交錯する群像劇をお楽しみいただけます。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 1070」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1070",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/1245620/"
+    },
+    {
+      "appid": 3932890,
+      "name": "Escape from Tarkov",
+      "name_en": "Escape from Tarkov",
+      "publishers": [
+        "Battlestate Games"
+      ],
+      "has_key_store": true,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.600x338.jpg?t=1797240263",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/36ab866a12c6717196935cf725abfe374abb7ce9/ss_36ab866a12c6717196935cf725abfe374abb7ce9.600x338.jpg?t=1797240263",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671/ss_1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671.600x338.jpg?t=1797240263"
+      ],
+      "discount_percent": 25,
+      "initial_price": 7500,
+      "final_price": 5625,
+      "initial_formatted": "¥ 7,500",
+      "final_formatted": "¥ 5,625",
+      "review_desc": "賛否両論",
+      "positive_rate": 45,
+      "total_reviews": 63423,
+      "deal_score": 38,
+      "genres": [
+        "アクション",
+        "MM（Massively Multiplayer）",
+        "RPG",
+        "シミュレーション"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "MMO",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2025年11月15日",
+      "supported_japanese": true,
+      "ai_overview": "『Escape from Tarkov』は、レイド毎にリスクを伴う、ハードコアな一人称のエクストラクションシューティングゲームです。プレイヤーやAIと戦い、アイテムを収集し、生還するのです。リアルな戦闘、武器のカスタマイズ、サバイバル、取引、そしてクラフトによってこの過酷なオンライン体験を作り上げています。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "直近レビューで賛否あり（好評率45%）：PC環境との相性や動作の重さに要注意",
+        "高負荷3Dグラフィック：快適プレイには「RTX 4070」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 4070",
+      "has_controller": false,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3932890/"
+    },
+    {
       "appid": 2246340,
       "name": "モンスターハンターワイルズ",
       "name_en": "Monster Hunter Wilds",
@@ -772,7 +776,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206480,
+      "total_reviews": 206529,
       "deal_score": 35,
       "genres": [
         "アクション",
