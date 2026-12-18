@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 11:31",
+  "updated_at": "2026-12-19 07:22",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30233,
+      "total_reviews": 30251,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -61,151 +61,52 @@
       "steam_url": "https://store.steampowered.com/app/960170/"
     },
     {
-      "appid": 1372280,
-      "name": "MELTY BLOOD: TYPE LUMINA",
-      "name_en": "MELTY BLOOD: TYPE LUMINA",
+      "appid": 1091500,
+      "name": "サイバーパンク2077",
+      "name_en": "Cyberpunk 2077",
       "publishers": [
-        "Lasengle Inc."
+        "CD PROJEKT RED"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/header.jpg?t=1795762576",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/ss_c460a2a2d57aab0c10e784780b3b558db597aeea.600x338.jpg?t=1795762576",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/ss_d4006cac99ef24ca079046dee40bb208fb7743bc.600x338.jpg?t=1795762576",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1372280/ss_5bcfa6ccd6cc0c450cd0e515ff082c45a5c52007.600x338.jpg?t=1795762576"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.600x338.jpg?t=1794474878"
       ],
-      "discount_percent": 90,
-      "initial_price": 7480,
-      "final_price": 748,
-      "initial_formatted": "¥ 7,480",
-      "final_formatted": "¥ 748",
+      "discount_percent": 70,
+      "initial_price": 8778,
+      "final_price": 2633,
+      "initial_formatted": "¥ 8,778",
+      "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
-      "positive_rate": 88,
-      "total_reviews": 9318,
-      "deal_score": 88,
+      "positive_rate": 85,
+      "total_reviews": 927487,
+      "deal_score": 82,
       "genres": [
-        "アクション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
-      ],
-      "release_date": "2021年9月29日",
-      "supported_japanese": true,
-      "ai_overview": "TYPE-MOONが手掛ける、長編伝奇ビジュアルノベル『月姫』の世界観で描かれる2D対戦格闘ゲームシリーズ最新作。 『月姫 -A piece of blue glass moon-』のキャラクターが繰り広げる闘いの物語が、今再び幕を開ける――。",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（GTX 680目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 680",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/1372280/"
-    },
-    {
-      "appid": 361420,
-      "name": "ASTRONEER",
-      "name_en": "ASTRONEER",
-      "publishers": [
-        "System Era Softworks"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/baccfbf427680d6386be11c280dde2912d263fed/ss_baccfbf427680d6386be11c280dde2912d263fed.600x338.jpg?t=1797445319",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/ss_0e35ef544d0f7767253e90cad603adb32a026096.600x338.jpg?t=1797445319",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/45325ba9389f60f1a5e18bb1280dfcf768c0f9f8/ss_45325ba9389f60f1a5e18bb1280dfcf768c0f9f8.600x338.jpg?t=1797445319"
-      ],
-      "discount_percent": 90,
-      "initial_price": 3500,
-      "final_price": 350,
-      "initial_formatted": "¥ 3,500",
-      "final_formatted": "¥ 350",
-      "review_desc": "やや好評",
-      "positive_rate": 78,
-      "total_reviews": 120441,
-      "deal_score": 84,
-      "genres": [
-        "アドベンチャー",
-        "インディー"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
-      ],
-      "release_date": "2019年2月5日",
-      "supported_japanese": true,
-      "ai_overview": "まるで本当に触っているようなユニークなやり方で新しい不思議な世界を体験し、粘土を手でこねるかのように環境自体を変化させましょう。基地を建設し、リソース管理をマスターし、生産ラインを自動化し、ソロで、またはフレンドと一緒に宇宙のミステリーを解き明かしましょう。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/361420/"
-    },
-    {
-      "appid": 1282100,
-      "name": "REMNANT II®",
-      "name_en": "Remnant II",
-      "publishers": [
-        "Arc Games",
-        "THQ Nordic"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/header.jpg?t=1764659459",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_00d09f2e2cc5eee5e3af45c6f158120deb0fcef3.600x338.jpg?t=1764659459",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_8091da48416dad9dee09ca57a912c62b20f4d171.600x338.jpg?t=1764659459",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1282100/ss_99a1020923f500c3f8668b67a2b5e04fa6eb7558.600x338.jpg?t=1764659459"
-      ],
-      "discount_percent": 90,
-      "initial_price": 5500,
-      "final_price": 550,
-      "initial_formatted": "¥ 5,500",
-      "final_formatted": "¥ 550",
-      "review_desc": "賛否両論",
-      "positive_rate": 69,
-      "total_reviews": 47592,
-      "deal_score": 75,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
         "RPG"
       ],
       "categories": [
         "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "テキストサイズの調整"
       ],
-      "release_date": "2023年7月25日",
+      "release_date": "2020年12月9日",
       "supported_japanese": true,
-      "ai_overview": "「Remnant II®」は、ベストセラーゲーム「Remnant: From the Ashes」の続編。恐ろしいワールドの数々を舞台に、生き残った人類が新たな獰猛なクリーチャー、神の如きボスと戦いを繰り広げる。",
+      "ai_overview": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
       "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
+        "フルコントローラー対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率69%）：ゲームシステムや難易度の事前確認を推奨",
         "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
       "gpu_hint": "RTX 2060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/1282100/"
+      "steam_url": "https://store.steampowered.com/app/1091500/"
     },
     {
       "appid": 1888160,
@@ -229,7 +130,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68005,
+      "total_reviews": 68044,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -257,104 +158,6 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": 3764200,
-      "name": "BIOHAZARD requiem",
-      "name_en": "Resident Evil Requiem",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1797557257",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1797557257",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.600x338.jpg?t=1797557257",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.600x338.jpg?t=1797557257"
-      ],
-      "discount_percent": 43,
-      "initial_price": 8990,
-      "final_price": 5124,
-      "initial_formatted": "¥ 8,990",
-      "final_formatted": "¥ 5,124",
-      "review_desc": "非常に好評",
-      "positive_rate": 86,
-      "total_reviews": 120969,
-      "deal_score": 70,
-      "genres": [
-        "アクション",
-        "アドベンチャー"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "キャプション使用可能"
-      ],
-      "release_date": "2026年2月26日",
-      "supported_japanese": true,
-      "ai_overview": "生者に恐怖を。屍者に鎮魂（レクイエム）を。 「バイオハザード」シリーズ、そしてサバイバルホラーの新たな紀元を切り開く『バイオハザード レクイエム』。”レクイエム”はプレイヤーの精神（こころ）を激しく揺り動かす。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3764200/"
-    },
-    {
-      "appid": 3357650,
-      "name": "PRAGMATA",
-      "name_en": "PRAGMATA",
-      "publishers": [
-        "CAPCOM Co., Ltd."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.600x338.jpg?t=1791454600",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1791454600",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/26773713a2435c8edc2eac5e7eb234324b3b002f/ss_26773713a2435c8edc2eac5e7eb234324b3b002f.600x338.jpg?t=1791454600"
-      ],
-      "discount_percent": 34,
-      "initial_price": 7990,
-      "final_price": 5273,
-      "initial_formatted": "¥ 7,990",
-      "final_formatted": "¥ 5,273",
-      "review_desc": "非常に好評",
-      "positive_rate": 94,
-      "total_reviews": 38048,
-      "deal_score": 68,
-      "genres": [
-        "アクション",
-        "アドベンチャー"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "キャプション使用可能"
-      ],
-      "release_date": "2026年4月16日",
-      "supported_japanese": true,
-      "ai_overview": "『プラグマタ』はカプコンが贈る完全新作タイトル。 パズルとアクションが融合した、新感覚のSFアクションアドベンチャーです。月で遭難した調査員\"ヒュー\"と、アンドロイドの少女\"ディアナ\"。AIに支配された近未来の月面世界を舞台に、二人は互いの力を頼りに地球への帰還を目指します。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3357650/"
-    },
-    {
       "appid": 3681010,
       "name": "仁王３",
       "name_en": "Nioh 3",
@@ -375,7 +178,7 @@
       "final_formatted": "¥ 3,968",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 12611,
+      "total_reviews": 12621,
       "deal_score": 65,
       "genres": [
         "アクション",
@@ -425,7 +228,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131243,
+      "total_reviews": 131269,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -454,6 +257,57 @@
       "steam_url": "https://store.steampowered.com/app/2622380/"
     },
     {
+      "appid": 3101040,
+      "name": "魔法少女ノ魔女裁判",
+      "name_en": "Magical Girl Witch Trials",
+      "publishers": [
+        "Re,AER",
+        "CIRCLE LINE GAMES"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1796619374",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/6b66a3dc43a2f99d365ce94dc0a28ff23e742b53/ss_6b66a3dc43a2f99d365ce94dc0a28ff23e742b53.600x338.jpg?t=1796619374",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/5e02b3b022f7dc55abe50259ee6cca01b80d7b9b/ss_5e02b3b022f7dc55abe50259ee6cca01b80d7b9b.600x338.jpg?t=1796619374",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/64ce6ae5d1d9c88307373f4a9429843659fe497d/ss_64ce6ae5d1d9c88307373f4a9429843659fe497d.600x338.jpg?t=1796619374"
+      ],
+      "discount_percent": 20,
+      "initial_price": 3500,
+      "final_price": 2800,
+      "initial_formatted": "¥ 3,500",
+      "final_formatted": "¥ 2,800",
+      "review_desc": "圧倒的に好評",
+      "positive_rate": 96,
+      "total_reviews": 31497,
+      "deal_score": 63,
+      "genres": [
+        "アドベンチャー",
+        "インディー",
+        "シミュレーション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "カスタム音量調整",
+        "マウスのみのオプション",
+        "時間制限付き入力なしでプレイ可能",
+        "タッチのみのオプション"
+      ],
+      "release_date": "2025年7月18日",
+      "supported_japanese": true,
+      "ai_overview": "少女たちが目覚めると、そこは見知らぬ牢屋敷――。来るべき「魔女裁判」に向け、牢屋敷を捜査して、少女に混ざりこんだ魔女を炙り出せ。魔女の魔法と嘘を暴き、処刑せよ。「Acacia」が送る魔法議論×ADVミステリー。",
+      "ai_pros": [
+        "アドベンチャー / インディー好きなら抑えておきたい注目作"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": false,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3101040/"
+    },
+    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -474,7 +328,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26233,
+      "total_reviews": 26330,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -522,7 +376,7 @@
       "final_formatted": "¥ 2,300",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1190127,
+      "total_reviews": 1190504,
       "deal_score": 61,
       "genres": [
         "アクション",
@@ -553,57 +407,104 @@
       "steam_url": "https://store.steampowered.com/app/252490/"
     },
     {
-      "appid": 2399830,
-      "name": "ARK: Survival Ascended",
-      "name_en": "ARK: Survival Ascended",
+      "appid": 4225980,
+      "name": "空の軌跡 the 2nd",
+      "name_en": "Trails in the Sky 2nd Chapter",
       "publishers": [
-        "Studio Wildcard",
-        "Snail Games USA"
+        "Nihon Falcom",
+        "GungHo Online Entertainment America, Inc.",
+        "Clouded Leopard Entertainment"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1797457053",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/24bfb741e98b8ca7e85943a37500b64ee47eca9f/header_japanese.jpg?t=1790979567",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.600x338.jpg?t=1797457053",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.600x338.jpg?t=1797457053",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.600x338.jpg?t=1797457053"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/fc46102e8b399d52316625f9be195e9cbe33d39f/ss_fc46102e8b399d52316625f9be195e9cbe33d39f.600x338.jpg?t=1790979567",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/bd147c41f8c4b2b7201eefe69ee022dbfd48c914/ss_bd147c41f8c4b2b7201eefe69ee022dbfd48c914.600x338.jpg?t=1790979567",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/9ce5fbc4fcbab4ece046914f70397e4d38ef0151/ss_9ce5fbc4fcbab4ece046914f70397e4d38ef0151.600x338.jpg?t=1790979567"
       ],
-      "discount_percent": 75,
-      "initial_price": 6760,
-      "final_price": 1690,
-      "initial_formatted": "¥ 6,760",
-      "final_formatted": "¥ 1,690",
-      "review_desc": "賛否両論",
-      "positive_rate": 53,
-      "total_reviews": 112589,
+      "discount_percent": 20,
+      "initial_price": 8800,
+      "final_price": 7040,
+      "initial_formatted": "¥ 8,800",
+      "final_formatted": "¥ 7,040",
+      "review_desc": "圧倒的に好評",
+      "positive_rate": 97,
+      "total_reviews": 3621,
       "deal_score": 60,
       "genres": [
         "アクション",
         "アドベンチャー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "ゲームパッド推奨",
+        "DUALSHOCKコントローラーサポート"
+      ],
+      "release_date": "2026年9月16日",
+      "supported_japanese": true,
+      "ai_overview": "『空の軌跡 the 2nd』は、ストーリーRPG『空の軌跡 the 1st』の正当な続編です。前作のエンディングで突如姿を消した少年ヨシュアを探すため、主人公である少女エステルが新たな旅に出る物語が描かれます。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/4225980/"
+    },
+    {
+      "appid": 2868840,
+      "name": "Slay the Spire 2",
+      "name_en": "Slay the Spire 2",
+      "publishers": [
+        "Mega Crit"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/b0958d387dc366211e0f353443710cfcf9fdb020/header.jpg?t=1797608977",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.600x338.jpg?t=1797608977",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.600x338.jpg?t=1797608977",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/c3db69efd984ef012ae85c5b426663720152f0a4/ss_c3db69efd984ef012ae85c5b426663720152f0a4.600x338.jpg?t=1797608977"
+      ],
+      "discount_percent": 20,
+      "initial_price": 2800,
+      "final_price": 2240,
+      "initial_formatted": "¥ 2,800",
+      "final_formatted": "¥ 2,240",
+      "review_desc": "非常に好評",
+      "positive_rate": 81,
+      "total_reviews": 245691,
+      "deal_score": 58,
+      "genres": [
         "インディー",
-        "MM（Massively Multiplayer）"
+        "ストラテジー",
+        "早期アクセス"
       ],
       "categories": [
         "シングルプレイヤー",
         "マルチプレイヤー",
-        "MMO",
-        "PvP",
-        "オンラインPvP"
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "フルコントローラサポート"
       ],
-      "release_date": "2023年10月25日",
+      "release_date": "2026年3月5日",
       "supported_japanese": true,
-      "ai_overview": "ARKは、Unreal Engine 5を使用したこの次世代のビデオゲームテクノロジーのゼロから再考されます。部族を形成し、何百ものユニークな恐竜と原始の生き物を飼いならし、繁殖させ、食物鎖の頂上までの道を探索、工芸、建設し、戦います。あなたの新しい世界が待っています！",
+      "ai_overview": "あの象徴的なデッキ構築型ローグライクが帰ってきた。Slay the Spire 2をプレイして、ユニークなデッキを構築し、奇怪な生物たちと出会い、圧倒的な力を秘めたレリックを発見しよう！",
       "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
+        "フルコントローラー対応・オンライン協力プレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
       ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率53%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「Radeon RX 6800」以上のPC環境を推奨"
-      ],
+      "ai_cons": [],
       "picked_reviews": [],
-      "gpu_hint": "Radeon RX 6800",
+      "gpu_hint": "ミドルクラスGPU",
       "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2399830/"
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/2868840/"
     },
     {
       "appid": 1364780,
@@ -626,7 +527,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52712,
+      "total_reviews": 52742,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -677,7 +578,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 843681,
+      "total_reviews": 843873,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -706,6 +607,107 @@
       "steam_url": "https://store.steampowered.com/app/1245620/"
     },
     {
+      "appid": 4080220,
+      "name": "EA SPORTS FC™ 27",
+      "name_en": "EA SPORTS FC 27",
+      "publishers": [
+        "Electronic Arts"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.600x338.jpg?t=1797596813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1797596813",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.600x338.jpg?t=1797596813"
+      ],
+      "discount_percent": 60,
+      "initial_price": 9800,
+      "final_price": 3920,
+      "initial_formatted": "¥ 9,800",
+      "final_formatted": "¥ 3,920",
+      "review_desc": "賛否両論",
+      "positive_rate": 48,
+      "total_reviews": 19218,
+      "deal_score": 52,
+      "genres": [
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "共有／分割画面でのPvP"
+      ],
+      "release_date": "2026年9月24日",
+      "supported_japanese": true,
+      "ai_overview": "「EA SPORTS FC™ 27」の世界のゲームへようこそ。 「The Grounds」へ足を踏み入れましょう。ストリートとスタジアムが融合したサッカーのプレイグラウンドを体験しましょう。コミュニティ主導の革新によって、よりリアルなサッカーゲームプレイが実現され、あらゆるモードでより優れた操作性を体感できます。",
+      "ai_pros": [
+        "マルチプレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "直近レビューで賛否あり（好評率48%）：PC環境との相性や動作の重さに要注意",
+        "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1660",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "appid": 2483190,
+      "name": "Forza Horizon 6",
+      "name_en": "Forza Horizon 6",
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.600x338.jpg?t=1797379308",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.600x338.jpg?t=1797379308"
+      ],
+      "discount_percent": 25,
+      "initial_price": 9800,
+      "final_price": 7350,
+      "initial_formatted": "¥ 9,800",
+      "final_formatted": "¥ 7,350",
+      "review_desc": "賛否両論",
+      "positive_rate": 56,
+      "total_reviews": 104292,
+      "deal_score": 39,
+      "genres": [
+        "レース",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2026年5月18日",
+      "supported_japanese": true,
+      "ai_overview": "実際に存在する 550 台以上のマシンに乗って美しい景色を楽しみながら、Forza Horizon 史上最大のオープンワールド ドライビング アドベンチャーでレース界のレジェンドの座に上り詰めよう。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率56%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2483190/"
+    },
+    {
       "appid": 3932890,
       "name": "Escape from Tarkov",
       "name_en": "Escape from Tarkov",
@@ -713,11 +715,11 @@
         "Battlestate Games"
       ],
       "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797240263",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/4e3ee96a0776b20386d03290a7ad524d34d32d0e/header.jpg?t=1797599382",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.600x338.jpg?t=1797240263",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/36ab866a12c6717196935cf725abfe374abb7ce9/ss_36ab866a12c6717196935cf725abfe374abb7ce9.600x338.jpg?t=1797240263",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671/ss_1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671.600x338.jpg?t=1797240263"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.600x338.jpg?t=1797599382",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/36ab866a12c6717196935cf725abfe374abb7ce9/ss_36ab866a12c6717196935cf725abfe374abb7ce9.600x338.jpg?t=1797599382",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671/ss_1d1112ad4eac1a6d37404fcf2f2c1d1eded3c671.600x338.jpg?t=1797599382"
       ],
       "discount_percent": 25,
       "initial_price": 7500,
@@ -726,7 +728,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63436,
+      "total_reviews": 63525,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -778,7 +780,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206536,
+      "total_reviews": 206612,
       "deal_score": 35,
       "genres": [
         "アクション",
