@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18 07:25",
+  "updated_at": "2026-12-18 11:31",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30232,
+      "total_reviews": 30233,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -81,7 +81,7 @@
       "final_formatted": "¥ 748",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 9317,
+      "total_reviews": 9318,
       "deal_score": 88,
       "genres": [
         "アクション"
@@ -128,7 +128,7 @@
       "final_formatted": "¥ 350",
       "review_desc": "やや好評",
       "positive_rate": 78,
-      "total_reviews": 120430,
+      "total_reviews": 120441,
       "deal_score": 84,
       "genres": [
         "アドベンチャー",
@@ -177,7 +177,7 @@
       "final_formatted": "¥ 550",
       "review_desc": "賛否両論",
       "positive_rate": 69,
-      "total_reviews": 47588,
+      "total_reviews": 47592,
       "deal_score": 75,
       "genres": [
         "アクション",
@@ -229,7 +229,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 67995,
+      "total_reviews": 68005,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -257,54 +257,6 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": 1984270,
-      "name": "デジモンストーリー タイムストレンジャー",
-      "name_en": "Digimon Story Time Stranger",
-      "publishers": [
-        "Bandai Namco Entertainment Inc."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/3bd033dd3ea1481cac4f64148a139d9ac8430030/header_japanese.jpg?t=1790325181",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_8ab66d309e4a8b18eb41c4eeb2eb88b668ab01cc.600x338.jpg?t=1790325181",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_c059f9ac96893b96e5c6d49f89c0524d09c67689.600x338.jpg?t=1790325181",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1984270/ss_03fb47c9748f11cbc99216abe88a37f17c390686.600x338.jpg?t=1790325181"
-      ],
-      "discount_percent": 50,
-      "initial_price": 8910,
-      "final_price": 4455,
-      "initial_formatted": "¥ 8,910",
-      "final_formatted": "¥ 4,455",
-      "review_desc": "非常に好評",
-      "positive_rate": 84,
-      "total_reviews": 16329,
-      "deal_score": 70,
-      "genres": [
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "ゲームパッド推奨",
-        "DUALSHOCKコントローラーサポート"
-      ],
-      "release_date": "2025年10月2日",
-      "supported_japanese": true,
-      "ai_overview": "「デジモンストーリー」シリーズ最新作が遂に登場。今作は、世界崩壊の謎を追う中で、人間世界と異世界を跨ぐ冒険、多種多様なデジモンの収集と育成を楽しめるRPGです。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「GTX 980」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 980",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/1984270/"
-    },
-    {
       "appid": 3764200,
       "name": "BIOHAZARD requiem",
       "name_en": "Resident Evil Requiem",
@@ -312,11 +264,11 @@
         "CAPCOM Co., Ltd."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1779840172",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1797557257",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1779840172",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.600x338.jpg?t=1779840172",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.600x338.jpg?t=1779840172"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1797557257",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.600x338.jpg?t=1797557257",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.600x338.jpg?t=1797557257"
       ],
       "discount_percent": 43,
       "initial_price": 8990,
@@ -325,7 +277,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 120959,
+      "total_reviews": 120969,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -374,7 +326,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38040,
+      "total_reviews": 38048,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -423,7 +375,7 @@
       "final_formatted": "¥ 3,968",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 12608,
+      "total_reviews": 12611,
       "deal_score": 65,
       "genres": [
         "アクション",
@@ -452,6 +404,56 @@
       "steam_url": "https://store.steampowered.com/app/3681010/"
     },
     {
+      "appid": 2622380,
+      "name": "ELDEN RING NIGHTREIGN",
+      "name_en": "ELDEN RING NIGHTREIGN",
+      "publishers": [
+        "FromSoftware, Inc.",
+        "Bandai Namco Entertainment"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/header.jpg?t=1791488960",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_0b9594934db8a1457c915e200f9d0d9b447a3df4.600x338.jpg?t=1791488960",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_1deefb0b7ea597f4227777239910b4990aa0cc77.600x338.jpg?t=1791488960",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2622380/ss_802cd66236d951fba204fb9980e2c0c9213a264c.600x338.jpg?t=1791488960"
+      ],
+      "discount_percent": 30,
+      "initial_price": 5720,
+      "final_price": 4004,
+      "initial_formatted": "¥ 5,720",
+      "final_formatted": "¥ 4,004",
+      "review_desc": "非常に好評",
+      "positive_rate": 85,
+      "total_reviews": 131243,
+      "deal_score": 64,
+      "genres": [
+        "アクション",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "協力プレイ",
+        "オンライン協力プレイ",
+        "Steam実績"
+      ],
+      "release_date": "2025年5月29日",
+      "supported_japanese": true,
+      "ai_overview": "本作は、『ELDEN RING』の敵や武器などの要素の一部を引き継ぎながら 全く異なるゲームデザインで再構築したアクションゲームです。 他プレイヤーと共闘し、圧倒的なシチュエーションに挑みます。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 1070」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1070",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2622380/"
+    },
+    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -459,11 +461,11 @@
         "Bandai Namco Entertainment Inc."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1796699261",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1796699261",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1796699261",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1796699261"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1797548492",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1797548492",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1797548492"
       ],
       "discount_percent": 30,
       "initial_price": 9790,
@@ -472,7 +474,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26211,
+      "total_reviews": 26233,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -520,7 +522,7 @@
       "final_formatted": "¥ 2,300",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1190083,
+      "total_reviews": 1190127,
       "deal_score": 61,
       "genres": [
         "アクション",
@@ -572,7 +574,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112575,
+      "total_reviews": 112589,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -624,7 +626,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52707,
+      "total_reviews": 52712,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -675,7 +677,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 843653,
+      "total_reviews": 843681,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -724,7 +726,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63423,
+      "total_reviews": 63436,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -776,7 +778,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206529,
+      "total_reviews": 206536,
       "deal_score": 35,
       "genres": [
         "アクション",
