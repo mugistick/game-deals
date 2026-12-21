@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 06:52",
+  "updated_at": "2026-12-21 11:22",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30300,
+      "total_reviews": 30304,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -81,7 +81,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 928278,
+      "total_reviews": 928334,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -130,7 +130,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68176,
+      "total_reviews": 68185,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -178,7 +178,7 @@
       "final_formatted": "¥ 2,610",
       "review_desc": "非常に好評",
       "positive_rate": 88,
-      "total_reviews": 12087,
+      "total_reviews": 12090,
       "deal_score": 66,
       "genres": [
         "アクション",
@@ -228,7 +228,7 @@
       "final_formatted": "¥ 3,968",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 12652,
+      "total_reviews": 12653,
       "deal_score": 65,
       "genres": [
         "アクション",
@@ -278,7 +278,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131341,
+      "total_reviews": 131345,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -307,6 +307,57 @@
       "steam_url": "https://store.steampowered.com/app/2622380/"
     },
     {
+      "appid": 2909400,
+      "name": "FINAL FANTASY VII REBIRTH",
+      "name_en": "FINAL FANTASY VII REBIRTH",
+      "publishers": [
+        "Square Enix"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_7a83a64967a06edbf0d43821153a0188471d596a.600x338.jpg?t=1793774936",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_7c389d8ed52b6bd2350a3bc9866ac45c919fb2e9.600x338.jpg?t=1793774936",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/ss_5540aef3258019f77559ca77ef29ba893b61010f.600x338.jpg?t=1793774936"
+      ],
+      "discount_percent": 85,
+      "initial_price": 6578,
+      "final_price": 986,
+      "initial_formatted": "¥ 6,578",
+      "final_formatted": "¥ 986",
+      "review_desc": "賛否両論",
+      "positive_rate": 50,
+      "total_reviews": 28336,
+      "deal_score": 63,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "カスタム音量調整"
+      ],
+      "release_date": "2025年1月23日",
+      "supported_japanese": true,
+      "ai_overview": "魔晄都市ミッドガルを脱出したクラウドたちは広大な世界に旅立つ。 新たに語られるストーリー、広大な世界での自由な冒険、仲間との絆が深まるバトル―― 『FINAL FANTASY VII REMAKE』から、さらに進化したゲーム体験が再誕する。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率50%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 2070」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2070",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2909400/"
+    },
+    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -327,7 +378,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26646,
+      "total_reviews": 26668,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -376,7 +427,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112940,
+      "total_reviews": 112956,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -408,57 +459,6 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
-      "appid": 4225980,
-      "name": "空の軌跡 the 2nd",
-      "name_en": "Trails in the Sky 2nd Chapter",
-      "publishers": [
-        "Nihon Falcom",
-        "GungHo Online Entertainment America, Inc.",
-        "Clouded Leopard Entertainment"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/24bfb741e98b8ca7e85943a37500b64ee47eca9f/header_japanese.jpg?t=1790979567",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/fc46102e8b399d52316625f9be195e9cbe33d39f/ss_fc46102e8b399d52316625f9be195e9cbe33d39f.600x338.jpg?t=1790979567",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/bd147c41f8c4b2b7201eefe69ee022dbfd48c914/ss_bd147c41f8c4b2b7201eefe69ee022dbfd48c914.600x338.jpg?t=1790979567",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4225980/9ce5fbc4fcbab4ece046914f70397e4d38ef0151/ss_9ce5fbc4fcbab4ece046914f70397e4d38ef0151.600x338.jpg?t=1790979567"
-      ],
-      "discount_percent": 20,
-      "initial_price": 8800,
-      "final_price": 7040,
-      "initial_formatted": "¥ 8,800",
-      "final_formatted": "¥ 7,040",
-      "review_desc": "圧倒的に好評",
-      "positive_rate": 97,
-      "total_reviews": 3643,
-      "deal_score": 60,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "ゲームパッド推奨",
-        "DUALSHOCKコントローラーサポート"
-      ],
-      "release_date": "2026年9月16日",
-      "supported_japanese": true,
-      "ai_overview": "『空の軌跡 the 2nd』は、ストーリーRPG『空の軌跡 the 1st』の正当な続編です。前作のエンディングで突如姿を消した少年ヨシュアを探すため、主人公である少女エステルが新たな旅に出る物語が描かれます。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/4225980/"
-    },
-    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "name_en": "Slay the Spire 2",
@@ -479,7 +479,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 245972,
+      "total_reviews": 245997,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -528,7 +528,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 63,
-      "total_reviews": 52799,
+      "total_reviews": 52805,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -579,7 +579,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 844259,
+      "total_reviews": 844291,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -628,7 +628,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 48,
-      "total_reviews": 19566,
+      "total_reviews": 19595,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -678,7 +678,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 104490,
+      "total_reviews": 104499,
       "deal_score": 39,
       "genres": [
         "レース",
@@ -729,7 +729,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63687,
+      "total_reviews": 63691,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -781,7 +781,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206784,
+      "total_reviews": 206792,
       "deal_score": 35,
       "genres": [
         "アクション",
