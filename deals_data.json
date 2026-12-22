@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 09:57",
+  "updated_at": "2026-12-22 12:59",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30316,
+      "total_reviews": 30318,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -81,7 +81,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 928660,
+      "total_reviews": 928704,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -131,7 +131,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265151,
+      "total_reviews": 265160,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -181,7 +181,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68250,
+      "total_reviews": 68259,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -229,7 +229,7 @@
       "final_formatted": "¥ 3,968",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 12674,
+      "total_reviews": 12675,
       "deal_score": 65,
       "genres": [
         "アクション",
@@ -279,7 +279,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131385,
+      "total_reviews": 131387,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -328,7 +328,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 50,
-      "total_reviews": 28369,
+      "total_reviews": 28370,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -430,7 +430,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26765,
+      "total_reviews": 26784,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -479,7 +479,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113048,
+      "total_reviews": 113054,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -531,7 +531,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 246114,
+      "total_reviews": 246132,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -580,7 +580,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52830,
+      "total_reviews": 52832,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -631,7 +631,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 844491,
+      "total_reviews": 844505,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -660,54 +660,53 @@
       "steam_url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "name_en": "EA SPORTS FC 27",
+      "appid": 4435490,
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "name_en": "Call of Duty: Modern Warfare 4",
       "publishers": [
-        "Electronic Arts"
+        "Activision"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/47d9fe2f127eda61898acdefbfa8907503ac3c7a/header_japanese.jpg?t=1797360964",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.600x338.jpg?t=1797596813",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1797596813",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.600x338.jpg?t=1797596813"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.600x338.jpg?t=1797360964",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.600x338.jpg?t=1797360964",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.600x338.jpg?t=1797360964"
       ],
-      "discount_percent": 60,
+      "discount_percent": 30,
       "initial_price": 9800,
-      "final_price": 3920,
+      "final_price": 6860,
       "initial_formatted": "¥ 9,800",
-      "final_formatted": "¥ 3,920",
+      "final_formatted": "¥ 6,860",
       "review_desc": "賛否両論",
-      "positive_rate": 48,
-      "total_reviews": 19758,
-      "deal_score": 52,
+      "positive_rate": 66,
+      "total_reviews": 13606,
+      "deal_score": 46,
       "genres": [
-        "シミュレーション",
-        "スポーツ"
+        "アクション"
       ],
       "categories": [
         "シングルプレイヤー",
         "マルチプレイヤー",
         "PvP",
         "オンラインPvP",
-        "共有／分割画面でのPvP"
+        "協力プレイ"
       ],
-      "release_date": "2026年9月24日",
+      "release_date": "2026年10月22日",
       "supported_japanese": true,
-      "ai_overview": "「EA SPORTS FC™ 27」の世界のゲームへようこそ。 「The Grounds」へ足を踏み入れましょう。ストリートとスタジアムが融合したサッカーのプレイグラウンドを体験しましょう。コミュニティ主導の革新によって、よりリアルなサッカーゲームプレイが実現され、あらゆるモードでより優れた操作性を体感できます。",
+      "ai_overview": "「Call of Duty®: Modern Warfare® 4」では、朝鮮半島で戦争が勃発。北朝鮮が大規模侵攻に踏み切り、世界情勢を揺るがす脅威が広がっていく。",
       "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
+        "オンライン協力プレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "直近レビューで賛否あり（好評率48%）：PC環境との相性や動作の重さに要注意",
-        "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
+        "好みが分かれる作品（好評率66%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "GTX 1660",
+      "gpu_hint": "RTX 3060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4080220/"
+      "steam_url": "https://store.steampowered.com/app/4435490/"
     },
     {
       "appid": 3932890,
@@ -730,7 +729,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63769,
+      "total_reviews": 63776,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -782,7 +781,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206855,
+      "total_reviews": 206857,
       "deal_score": 35,
       "genres": [
         "アクション",
