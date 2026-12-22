@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 12:59",
+  "updated_at": "2026-12-23 08:29",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30318,
+      "total_reviews": 30340,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -81,7 +81,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 928704,
+      "total_reviews": 929025,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -131,7 +131,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265160,
+      "total_reviews": 265202,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -181,7 +181,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68259,
+      "total_reviews": 68300,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -209,55 +209,6 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": 3681010,
-      "name": "仁王３",
-      "name_en": "Nioh 3",
-      "publishers": [
-        "KOEI TECMO GAMES CO., LTD."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/a21264e9fd476dcb2901c2432b598107d024c5a8/header.jpg?t=1796892629",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/c65877619b70c51d6be030c20b5c37bcfaf2e248/ss_c65877619b70c51d6be030c20b5c37bcfaf2e248.600x338.jpg?t=1796892629",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/8c9333bf3f28194cb8113af455ecaf1aa45a0050/ss_8c9333bf3f28194cb8113af455ecaf1aa45a0050.600x338.jpg?t=1796892629",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/5d02a1bcff9cc74ef4551c9afce91c78881539a1/ss_5d02a1bcff9cc74ef4551c9afce91c78881539a1.600x338.jpg?t=1796892629"
-      ],
-      "discount_percent": 59,
-      "initial_price": 9680,
-      "final_price": 3968,
-      "initial_formatted": "¥ 9,680",
-      "final_formatted": "¥ 3,968",
-      "review_desc": "やや好評",
-      "positive_rate": 77,
-      "total_reviews": 12675,
-      "deal_score": 65,
-      "genres": [
-        "アクション",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
-      ],
-      "release_date": "2026年2月5日",
-      "supported_japanese": true,
-      "ai_overview": "ダーク戦国アクションRPG「仁王」シリーズの三作目。自由度がありながらも緊張感も持ち合わせたオープンフィールドを舞台に、「サムライ」「ニンジャ」2つのバトルスタイルを駆使して手強い妖怪達に挑もう。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3681010/"
-    },
-    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "name_en": "ELDEN RING NIGHTREIGN",
@@ -279,7 +230,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131387,
+      "total_reviews": 131411,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -328,7 +279,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 50,
-      "total_reviews": 28370,
+      "total_reviews": 28400,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -359,57 +310,6 @@
       "steam_url": "https://store.steampowered.com/app/2909400/"
     },
     {
-      "appid": 3101040,
-      "name": "魔法少女ノ魔女裁判",
-      "name_en": "Magical Girl Witch Trials",
-      "publishers": [
-        "Re,AER",
-        "CIRCLE LINE GAMES"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1797840539",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/6b66a3dc43a2f99d365ce94dc0a28ff23e742b53/ss_6b66a3dc43a2f99d365ce94dc0a28ff23e742b53.600x338.jpg?t=1797840539",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/5e02b3b022f7dc55abe50259ee6cca01b80d7b9b/ss_5e02b3b022f7dc55abe50259ee6cca01b80d7b9b.600x338.jpg?t=1797840539",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/64ce6ae5d1d9c88307373f4a9429843659fe497d/ss_64ce6ae5d1d9c88307373f4a9429843659fe497d.600x338.jpg?t=1797840539"
-      ],
-      "discount_percent": 20,
-      "initial_price": 3500,
-      "final_price": 2800,
-      "initial_formatted": "¥ 3,500",
-      "final_formatted": "¥ 2,800",
-      "review_desc": "圧倒的に好評",
-      "positive_rate": 96,
-      "total_reviews": 31555,
-      "deal_score": 63,
-      "genres": [
-        "アドベンチャー",
-        "インディー",
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "カスタム音量調整",
-        "マウスのみのオプション",
-        "時間制限付き入力なしでプレイ可能",
-        "タッチのみのオプション"
-      ],
-      "release_date": "2025年7月18日",
-      "supported_japanese": true,
-      "ai_overview": "少女たちが目覚めると、そこは見知らぬ牢屋敷――。来るべき「魔女裁判」に向け、牢屋敷を捜査して、少女に混ざりこんだ魔女を炙り出せ。魔女の魔法と嘘を暴き、処刑せよ。「Acacia」が送る魔法議論×ADVミステリー。",
-      "ai_pros": [
-        "アドベンチャー / インディー好きなら抑えておきたい注目作"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": false,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3101040/"
-    },
-    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -417,11 +317,11 @@
         "Bandai Namco Entertainment Inc."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1797845772",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1797845772",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1797845772"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1797977575",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1797977575",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1797977575"
       ],
       "discount_percent": 30,
       "initial_price": 9790,
@@ -430,7 +330,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26784,
+      "total_reviews": 26874,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -479,7 +379,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113054,
+      "total_reviews": 113133,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -511,6 +411,56 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
+      "appid": 3839710,
+      "name": "Winning Post 10 2026",
+      "name_en": "Winning Post 10 2026",
+      "publishers": [
+        "KOEI TECMO GAMES CO., LTD."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/f35e3fc43f40a4a68b7693c2192d018200d1b0c5/header.jpg?t=1797402744",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/6d60d91d6aa679e0c2dc33495f3b2076289c6d56/ss_6d60d91d6aa679e0c2dc33495f3b2076289c6d56.600x338.jpg?t=1797402744",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/fb9d8622b73234b5caab05a3c34c2620ff2f81ed/ss_fb9d8622b73234b5caab05a3c34c2620ff2f81ed.600x338.jpg?t=1797402744",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/a3443c255fc63d3bea910323beeef44d40d3f646/ss_a3443c255fc63d3bea910323beeef44d40d3f646.600x338.jpg?t=1797402744"
+      ],
+      "discount_percent": 40,
+      "initial_price": 10780,
+      "final_price": 6468,
+      "initial_formatted": "¥ 10,780",
+      "final_formatted": "¥ 6,468",
+      "review_desc": "非常に好評",
+      "positive_rate": 83,
+      "total_reviews": 500,
+      "deal_score": 60,
+      "genres": [
+        "レース",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "アプリ内購入"
+      ],
+      "release_date": "2026年3月25日",
+      "supported_japanese": true,
+      "ai_overview": "その蹄跡を、歴史に刻め。競馬シミュレーションゲーム「ウイニングポスト」シリーズの最新作『Winning Post 10 2026』！オーナーブリーダーとなり、競馬世界に生きる馬や人々とのドラマを体験せよ。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 1660",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3839710/"
+    },
+    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "name_en": "Slay the Spire 2",
@@ -531,7 +481,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 246132,
+      "total_reviews": 246243,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -560,6 +510,55 @@
       "steam_url": "https://store.steampowered.com/app/2868840/"
     },
     {
+      "appid": 381210,
+      "name": "デッドバイデイライト",
+      "name_en": "Dead by Daylight",
+      "publishers": [
+        "Behaviour Interactive Inc."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/header.jpg?t=1797955144",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/5355ac410e985cac27f04b877280a984be4d28a6/ss_5355ac410e985cac27f04b877280a984be4d28a6.600x338.jpg?t=1797955144",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/76776660827b2b6b73afc4a506c1267462cc70ff/ss_76776660827b2b6b73afc4a506c1267462cc70ff.600x338.jpg?t=1797955144",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/381210/141a099b39afb31b864e8eda9570c344ad0c70f5/ss_141a099b39afb31b864e8eda9570c344ad0c70f5.600x338.jpg?t=1797955144"
+      ],
+      "discount_percent": 60,
+      "initial_price": 2499,
+      "final_price": 999,
+      "initial_formatted": "¥ 2,499",
+      "final_formatted": "¥ 999",
+      "review_desc": "賛否両論",
+      "positive_rate": 55,
+      "total_reviews": 705096,
+      "deal_score": 54,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ",
+        "オンライン協力プレイ"
+      ],
+      "release_date": "2016年6月14日",
+      "supported_japanese": true,
+      "ai_overview": "恐怖に満ちた10年。ジャンプスケアに間一髪の回避、残酷な処刑に手に汗握る脱出劇…それは死と隣り合わせの10年。 不気味な悪が支配する領域に、永遠に閉じ込められた生存者たち…その死にさえ救済のない世界で、粘り強い生存者4人と血に飢えた殺人鬼1人が知恵と度胸の試される残酷なゲームに挑む。最高の非対称マルチプレイホラーゲームで生存者または殺人鬼となり、スリルと恐怖に満ちた世界を堪能しよう。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率55%）：ゲームシステムや難易度の事前確認を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/381210/"
+    },
+    {
       "appid": 1364780,
       "name": "Street Fighter 6",
       "name_en": "Street Fighter 6",
@@ -580,7 +579,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52832,
+      "total_reviews": 52851,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -631,7 +630,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 844505,
+      "total_reviews": 844643,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -660,53 +659,52 @@
       "steam_url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "appid": 4435490,
-      "name": "Call of Duty®: Modern Warfare® 4",
-      "name_en": "Call of Duty: Modern Warfare 4",
+      "appid": 2111630,
+      "name": "JR東日本トレインシミュレータ",
+      "name_en": "JR EAST Train Simulator",
       "publishers": [
-        "Activision"
+        "EAST JAPAN RAILWAY TRADING CO., LTD."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/47d9fe2f127eda61898acdefbfa8907503ac3c7a/header_japanese.jpg?t=1797360964",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/header.jpg?t=1797231295",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.600x338.jpg?t=1797360964",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.600x338.jpg?t=1797360964",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.600x338.jpg?t=1797360964"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_08a45360f644918dc3067a102fd91f80d8b9cfab.600x338.jpg?t=1797231295",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_cc3a8c344b39b963a56e9e3539d2f37f055f019a.600x338.jpg?t=1797231295",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_2dde78628842155a101fee5a5adce370c54a7f0e.600x338.jpg?t=1797231295"
       ],
-      "discount_percent": 30,
-      "initial_price": 9800,
-      "final_price": 6860,
-      "initial_formatted": "¥ 9,800",
-      "final_formatted": "¥ 6,860",
-      "review_desc": "賛否両論",
-      "positive_rate": 66,
-      "total_reviews": 13606,
-      "deal_score": 46,
+      "discount_percent": 20,
+      "initial_price": 2980,
+      "final_price": 2384,
+      "initial_formatted": "¥ 2,980",
+      "final_formatted": "¥ 2,384",
+      "review_desc": "やや好評",
+      "positive_rate": 77,
+      "total_reviews": 1250,
+      "deal_score": 48,
       "genres": [
-        "アクション"
+        "シミュレーション"
       ],
       "categories": [
         "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
+        "フルコントローラサポート",
+        "DUALSHOCKコントローラーサポート",
+        "DualSenseコントローラーサポート",
+        "Steam入力APIサポート"
       ],
-      "release_date": "2026年10月22日",
+      "release_date": "2022年11月14日",
       "supported_japanese": true,
-      "ai_overview": "「Call of Duty®: Modern Warfare® 4」では、朝鮮半島で戦争が勃発。北朝鮮が大規模侵攻に踏み切り、世界情勢を揺るがす脅威が広がっていく。",
+      "ai_overview": "鉄道会社公式の本格的な運転シミュレータが登場！公式ならではのこだわりがつまった「JR東日本トレインシミュレータ」は、JR東日本の実在の路線を舞台に、実写の映像と臨場感あふれる走行音をご自宅で体験できる鉄道運転シミュレータです。",
       "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
+        "フルコントローラー対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率66%）：ゲームシステムや難易度の事前確認を推奨",
         "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
       "gpu_hint": "RTX 3060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4435490/"
+      "steam_url": "https://store.steampowered.com/app/2111630/"
     },
     {
       "appid": 3932890,
@@ -729,7 +727,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63776,
+      "total_reviews": 63828,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -781,7 +779,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206857,
+      "total_reviews": 206924,
       "deal_score": 35,
       "genres": [
         "アクション",
