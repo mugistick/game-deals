@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21 11:22",
+  "updated_at": "2026-12-22 09:57",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30304,
+      "total_reviews": 30316,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -81,7 +81,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 928334,
+      "total_reviews": 928660,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -109,6 +109,57 @@
       "steam_url": "https://store.steampowered.com/app/1091500/"
     },
     {
+      "appid": 814380,
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "name_en": "Sekiro: Shadows Die Twice - GOTY Edition",
+      "publishers": [
+        "Activision (Excluding Japan and Asia)",
+        "FromSoftware, Inc. (Japan)",
+        "方块游戏 (Asia)"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.600x338.jpg?t=1762888662",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.600x338.jpg?t=1762888662",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.600x338.jpg?t=1762888662"
+      ],
+      "discount_percent": 50,
+      "initial_price": 8360,
+      "final_price": 4180,
+      "initial_formatted": "¥ 8,360",
+      "final_formatted": "¥ 4,180",
+      "review_desc": "非常に好評",
+      "positive_rate": 90,
+      "total_reviews": 265151,
+      "deal_score": 76,
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "Steamクラウド"
+      ],
+      "release_date": "2019年3月21日",
+      "supported_japanese": true,
+      "ai_overview": "隻腕の狼、戦国に忍ぶ。 史上最も血なまぐさい時代・戦国を舞台に、孤独な忍びの戦いを描くアクション・アドベンチャー。",
+      "ai_pros": [
+        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 970」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 970",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/814380/"
+    },
+    {
       "appid": 1888160,
       "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
       "name_en": "ARMORED CORE VI FIRES OF RUBICON",
@@ -130,7 +181,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68185,
+      "total_reviews": 68250,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -158,56 +209,6 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": 4570720,
-      "name": "ドラゴンソード:アウェイクニング",
-      "name_en": "DragonSword : Awakening",
-      "publishers": [
-        "Hound13 Inc."
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/96a897e98f4472e656fbe6681191b3066cab6056/header.jpg?t=1797472374",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/3465ef4d24f71d133cd345f7e6dcf3df89ff051a/ss_3465ef4d24f71d133cd345f7e6dcf3df89ff051a.600x338.jpg?t=1797472374",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/54fe2d824299bf877d9db3b013184b4f6c3b5e80/ss_54fe2d824299bf877d9db3b013184b4f6c3b5e80.600x338.jpg?t=1797472374",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4570720/54e15b9fe0c6c57f1e0c31df0572729ae5108ec8/ss_54e15b9fe0c6c57f1e0c31df0572729ae5108ec8.600x338.jpg?t=1797472374"
-      ],
-      "discount_percent": 25,
-      "initial_price": 3480,
-      "final_price": 2610,
-      "initial_formatted": "¥ 3,480",
-      "final_formatted": "¥ 2,610",
-      "review_desc": "非常に好評",
-      "positive_rate": 88,
-      "total_reviews": 12090,
-      "deal_score": 66,
-      "genres": [
-        "アクション",
-        "アドベンチャー",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "協力プレイ",
-        "オンライン協力プレイ",
-        "Steam実績"
-      ],
-      "release_date": "2026年7月22日",
-      "supported_japanese": true,
-      "ai_overview": "Unreal Engine 5で描かれるアニメスタイルのオープンワールド、「オルビス」大陸を冒険しよう！個性豊かな仲間を迎え入れ、華麗な状態異常タッグアクションを繰り広げ、60年ぶりに復活したドラゴンの脅威から世界を救う壮大な旅が始まります。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4570720/"
-    },
-    {
       "appid": 3681010,
       "name": "仁王３",
       "name_en": "Nioh 3",
@@ -228,7 +229,7 @@
       "final_formatted": "¥ 3,968",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 12653,
+      "total_reviews": 12674,
       "deal_score": 65,
       "genres": [
         "アクション",
@@ -278,7 +279,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131345,
+      "total_reviews": 131385,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -327,7 +328,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 50,
-      "total_reviews": 28336,
+      "total_reviews": 28369,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -358,6 +359,57 @@
       "steam_url": "https://store.steampowered.com/app/2909400/"
     },
     {
+      "appid": 3101040,
+      "name": "魔法少女ノ魔女裁判",
+      "name_en": "Magical Girl Witch Trials",
+      "publishers": [
+        "Re,AER",
+        "CIRCLE LINE GAMES"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/header.jpg?t=1797840539",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/6b66a3dc43a2f99d365ce94dc0a28ff23e742b53/ss_6b66a3dc43a2f99d365ce94dc0a28ff23e742b53.600x338.jpg?t=1797840539",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/5e02b3b022f7dc55abe50259ee6cca01b80d7b9b/ss_5e02b3b022f7dc55abe50259ee6cca01b80d7b9b.600x338.jpg?t=1797840539",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3101040/64ce6ae5d1d9c88307373f4a9429843659fe497d/ss_64ce6ae5d1d9c88307373f4a9429843659fe497d.600x338.jpg?t=1797840539"
+      ],
+      "discount_percent": 20,
+      "initial_price": 3500,
+      "final_price": 2800,
+      "initial_formatted": "¥ 3,500",
+      "final_formatted": "¥ 2,800",
+      "review_desc": "圧倒的に好評",
+      "positive_rate": 96,
+      "total_reviews": 31555,
+      "deal_score": 63,
+      "genres": [
+        "アドベンチャー",
+        "インディー",
+        "シミュレーション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "カスタム音量調整",
+        "マウスのみのオプション",
+        "時間制限付き入力なしでプレイ可能",
+        "タッチのみのオプション"
+      ],
+      "release_date": "2025年7月18日",
+      "supported_japanese": true,
+      "ai_overview": "少女たちが目覚めると、そこは見知らぬ牢屋敷――。来るべき「魔女裁判」に向け、牢屋敷を捜査して、少女に混ざりこんだ魔女を炙り出せ。魔女の魔法と嘘を暴き、処刑せよ。「Acacia」が送る魔法議論×ADVミステリー。",
+      "ai_pros": [
+        "アドベンチャー / インディー好きなら抑えておきたい注目作"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": false,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3101040/"
+    },
+    {
       "appid": 2288340,
       "name": "ACE COMBAT 8: WINGS OF THEVE",
       "name_en": "ACE COMBAT 8: WINGS OF THEVE",
@@ -365,11 +417,11 @@
         "Bandai Namco Entertainment Inc."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797548492",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1797548492",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1797548492",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1797548492"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/4a99c9c55a7d7163370dc68a5a9008517a32e84a/ss_4a99c9c55a7d7163370dc68a5a9008517a32e84a.600x338.jpg?t=1797845772",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/21213f14e460fd45dcc765d1d5ac02333b909d99/ss_21213f14e460fd45dcc765d1d5ac02333b909d99.600x338.jpg?t=1797845772",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/9a10471075c3e34d3dcfa7def65d23a2adca478d/ss_9a10471075c3e34d3dcfa7def65d23a2adca478d.600x338.jpg?t=1797845772"
       ],
       "discount_percent": 30,
       "initial_price": 9790,
@@ -378,7 +430,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26668,
+      "total_reviews": 26765,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -427,7 +479,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 112956,
+      "total_reviews": 113048,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -479,7 +531,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 245997,
+      "total_reviews": 246114,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -527,8 +579,8 @@
       "initial_formatted": "¥ 4,990",
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
-      "positive_rate": 63,
-      "total_reviews": 52805,
+      "positive_rate": 62,
+      "total_reviews": 52830,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -548,7 +600,7 @@
         "マルチプレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "好みが分かれる作品（好評率63%）：ゲームシステムや難易度の事前確認を推奨",
+        "好みが分かれる作品（好評率62%）：ゲームシステムや難易度の事前確認を推奨",
         "高負荷3Dグラフィック：快適プレイには「RTX2070」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
@@ -579,7 +631,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 844291,
+      "total_reviews": 844491,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -628,7 +680,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 48,
-      "total_reviews": 19595,
+      "total_reviews": 19758,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -658,57 +710,6 @@
       "steam_url": "https://store.steampowered.com/app/4080220/"
     },
     {
-      "appid": 2483190,
-      "name": "Forza Horizon 6",
-      "name_en": "Forza Horizon 6",
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.600x338.jpg?t=1797379308",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.600x338.jpg?t=1797379308"
-      ],
-      "discount_percent": 25,
-      "initial_price": 9800,
-      "final_price": 7350,
-      "initial_formatted": "¥ 9,800",
-      "final_formatted": "¥ 7,350",
-      "review_desc": "賛否両論",
-      "positive_rate": 56,
-      "total_reviews": 104499,
-      "deal_score": 39,
-      "genres": [
-        "レース",
-        "シミュレーション",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
-      ],
-      "release_date": "2026年5月18日",
-      "supported_japanese": true,
-      "ai_overview": "実際に存在する 550 台以上のマシンに乗って美しい景色を楽しみながら、Forza Horizon 史上最大のオープンワールド ドライビング アドベンチャーでレース界のレジェンドの座に上り詰めよう。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率56%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2483190/"
-    },
-    {
       "appid": 3932890,
       "name": "Escape from Tarkov",
       "name_en": "Escape from Tarkov",
@@ -729,7 +730,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63691,
+      "total_reviews": 63769,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -781,7 +782,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206792,
+      "total_reviews": 206855,
       "deal_score": 35,
       "genres": [
         "アクション",
