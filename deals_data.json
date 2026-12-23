@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 12:26",
+  "updated_at": "2026-12-24 08:26",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30342,
+      "total_reviews": 30360,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -61,54 +61,6 @@
       "steam_url": "https://store.steampowered.com/app/960170/"
     },
     {
-      "appid": 1091500,
-      "name": "サイバーパンク2077",
-      "name_en": "Cyberpunk 2077",
-      "publishers": [
-        "CD PROJEKT RED"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.600x338.jpg?t=1794474878"
-      ],
-      "discount_percent": 70,
-      "initial_price": 8778,
-      "final_price": 2633,
-      "initial_formatted": "¥ 8,778",
-      "final_formatted": "¥ 2,633",
-      "review_desc": "非常に好評",
-      "positive_rate": 85,
-      "total_reviews": 929087,
-      "deal_score": 82,
-      "genres": [
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "テキストサイズの調整"
-      ],
-      "release_date": "2020年12月9日",
-      "supported_japanese": true,
-      "ai_overview": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/1091500/"
-    },
-    {
       "appid": 814380,
       "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
       "name_en": "Sekiro: Shadows Die Twice - GOTY Edition",
@@ -131,7 +83,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265212,
+      "total_reviews": 265256,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -181,7 +133,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68304,
+      "total_reviews": 68348,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -209,53 +161,53 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
-      "appid": 2362060,
-      "name": "CODE VEIN II",
-      "name_en": "CODE VEIN II",
+      "appid": 3764200,
+      "name": "BIOHAZARD requiem",
+      "name_en": "Resident Evil Requiem",
       "publishers": [
-        "Bandai Namco Entertainment Inc."
+        "CAPCOM Co., Ltd."
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/080d9c431059b2151673d9e8605f238a1730187e/header_japanese.jpg?t=1794794518",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1797984636",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/164032cfc179a005dcc601c2ba11e29faa407cf1/ss_164032cfc179a005dcc601c2ba11e29faa407cf1.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/ec1065b1ff496d896979cac644ff64b290ae7f94/ss_ec1065b1ff496d896979cac644ff64b290ae7f94.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/4d2af6716a9183c97ab6cee278b40f52f88bf414/ss_4d2af6716a9183c97ab6cee278b40f52f88bf414.600x338.jpg?t=1794794518"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1797984636",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.600x338.jpg?t=1797984636",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.600x338.jpg?t=1797984636"
       ],
-      "discount_percent": 58,
-      "initial_price": 8910,
-      "final_price": 3742,
-      "initial_formatted": "¥ 8,910",
-      "final_formatted": "¥ 3,742",
-      "review_desc": "やや好評",
-      "positive_rate": 76,
-      "total_reviews": 5950,
-      "deal_score": 64,
+      "discount_percent": 43,
+      "initial_price": 8990,
+      "final_price": 5124,
+      "initial_formatted": "¥ 8,990",
+      "final_formatted": "¥ 5,124",
+      "review_desc": "非常に好評",
+      "positive_rate": 86,
+      "total_reviews": 121628,
+      "deal_score": 70,
       "genres": [
         "アクション",
-        "RPG"
+        "アドベンチャー"
       ],
       "categories": [
         "シングルプレイヤー",
         "Steam実績",
         "フルコントローラサポート",
         "Steamトレーディングカード",
-        "ゲームパッド推奨"
+        "キャプション使用可能"
       ],
-      "release_date": "2026年1月29日",
+      "release_date": "2026年2月26日",
       "supported_japanese": true,
-      "ai_overview": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」",
+      "ai_overview": "生者に恐怖を。屍者に鎮魂（レクイエム）を。 「バイオハザード」シリーズ、そしてサバイバルホラーの新たな紀元を切り開く『バイオハザード レクイエム』。”レクイエム”はプレイヤーの精神（こころ）を激しく揺り動かす。",
       "ai_pros": [
         "フルコントローラー対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3080」以上のPC環境を推奨"
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "RTX 3080",
+      "gpu_hint": "RTX 2060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2362060/"
+      "steam_url": "https://store.steampowered.com/app/3764200/"
     },
     {
       "appid": 2622380,
@@ -279,7 +231,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131418,
+      "total_reviews": 131449,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -328,7 +280,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 26905,
+      "total_reviews": 27029,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -377,7 +329,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113172,
+      "total_reviews": 113286,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -429,7 +381,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 246266,
+      "total_reviews": 246380,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -478,7 +430,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705114,
+      "total_reviews": 705234,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -490,7 +442,7 @@
         "協力プレイ",
         "オンライン協力プレイ"
       ],
-      "release_date": "2016年6月15日",
+      "release_date": "2016年6月14日",
       "supported_japanese": true,
       "ai_overview": "恐怖に満ちた10年。ジャンプスケアに間一髪の回避、残酷な処刑に手に汗握る脱出劇…それは死と隣り合わせの10年。 不気味な悪が支配する領域に、永遠に閉じ込められた生存者たち…その死にさえ救済のない世界で、粘り強い生存者4人と血に飢えた殺人鬼1人が知恵と度胸の試される残酷なゲームに挑む。最高の非対称マルチプレイホラーゲームで生存者または殺人鬼となり、スリルと恐怖に満ちた世界を堪能しよう。",
       "ai_pros": [
@@ -527,7 +479,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52853,
+      "total_reviews": 52866,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -578,7 +530,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 844674,
+      "total_reviews": 844816,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -627,7 +579,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 19961,
+      "total_reviews": 20098,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -677,7 +629,7 @@
       "final_formatted": "¥ 2,384",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1250,
+      "total_reviews": 1252,
       "deal_score": 48,
       "genres": [
         "シミュレーション"
@@ -705,6 +657,55 @@
       "steam_url": "https://store.steampowered.com/app/2111630/"
     },
     {
+      "appid": 4435490,
+      "name": "Call of Duty®: Modern Warfare® 4",
+      "name_en": "Call of Duty: Modern Warfare 4",
+      "publishers": [
+        "Activision"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/47d9fe2f127eda61898acdefbfa8907503ac3c7a/header_japanese.jpg?t=1797360964",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/ee5f6b6aebe4dc9e86b49c4e309d361b132df308/ss_ee5f6b6aebe4dc9e86b49c4e309d361b132df308.600x338.jpg?t=1797360964",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/6b8f4040a1e923f036e04d9eb21ecb0f866be57e/ss_6b8f4040a1e923f036e04d9eb21ecb0f866be57e.600x338.jpg?t=1797360964",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/10d6a60711209aa8019cedab4667532af49f5d2a/ss_10d6a60711209aa8019cedab4667532af49f5d2a.600x338.jpg?t=1797360964"
+      ],
+      "discount_percent": 30,
+      "initial_price": 9800,
+      "final_price": 6860,
+      "initial_formatted": "¥ 9,800",
+      "final_formatted": "¥ 6,860",
+      "review_desc": "賛否両論",
+      "positive_rate": 66,
+      "total_reviews": 13652,
+      "deal_score": 46,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2026年10月22日",
+      "supported_japanese": true,
+      "ai_overview": "「Call of Duty®: Modern Warfare® 4」では、朝鮮半島で戦争が勃発。北朝鮮が大規模侵攻に踏み切り、世界情勢を揺るがす脅威が広がっていく。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率66%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/4435490/"
+    },
+    {
       "appid": 3932890,
       "name": "Escape from Tarkov",
       "name_en": "Escape from Tarkov",
@@ -725,7 +726,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63839,
+      "total_reviews": 63915,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -777,7 +778,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206934,
+      "total_reviews": 206981,
       "deal_score": 35,
       "genres": [
         "アクション",
