@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24 12:30",
+  "updated_at": "2026-12-25 08:11",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 498",
       "review_desc": "非常に好評",
       "positive_rate": 91,
-      "total_reviews": 30362,
+      "total_reviews": 30373,
       "deal_score": 97,
       "genres": [
         "アクション",
@@ -83,7 +83,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265265,
+      "total_reviews": 265316,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -133,7 +133,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68356,
+      "total_reviews": 68390,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -181,7 +181,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 121651,
+      "total_reviews": 121743,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -231,7 +231,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131455,
+      "total_reviews": 131481,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -280,7 +280,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27041,
+      "total_reviews": 27170,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -308,6 +308,57 @@
       "steam_url": "https://store.steampowered.com/app/2288340/"
     },
     {
+      "appid": 252490,
+      "name": "Rust",
+      "name_en": "Rust",
+      "publishers": [
+        "Facepunch Studios"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/header.jpg?t=1781536981",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_271feae67943bdc141c1249aba116349397e9ba9.600x338.jpg?t=1781536981",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_e825b087b95e51c3534383cfd75ad6e8038147c3.600x338.jpg?t=1781536981",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/ss_0e646f1a70e5cb8eed00efef8adb9579d40d5b2e.600x338.jpg?t=1781536981"
+      ],
+      "discount_percent": 50,
+      "initial_price": 4600,
+      "final_price": 2300,
+      "initial_formatted": "¥ 4,600",
+      "final_formatted": "¥ 2,300",
+      "review_desc": "やや好評",
+      "positive_rate": 77,
+      "total_reviews": 1192467,
+      "deal_score": 61,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "インディー",
+        "MM（Massively Multiplayer）"
+      ],
+      "categories": [
+        "マルチプレイヤー",
+        "MMO",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2018年2月8日",
+      "supported_japanese": true,
+      "ai_overview": "『Rust』における唯一の目的は、生き残ること。島の野生生物、そこに住む他の者たち、自然環境、そして他の生存者たち——あらゆるものがプレイヤーの命を狙う。どんな手を使ってでも、次の夜を生き延びろ。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「Radeon RX 6600」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "Radeon RX 6600",
+      "has_controller": false,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/252490/"
+    },
+    {
       "appid": 2399830,
       "name": "ARK: Survival Ascended",
       "name_en": "ARK: Survival Ascended",
@@ -329,7 +380,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113298,
+      "total_reviews": 113447,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -381,7 +432,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 246402,
+      "total_reviews": 246528,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -430,7 +481,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705253,
+      "total_reviews": 705338,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -479,7 +530,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52870,
+      "total_reviews": 52881,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -530,7 +581,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 844850,
+      "total_reviews": 844990,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -579,7 +630,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 20125,
+      "total_reviews": 20256,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -629,7 +680,7 @@
       "final_formatted": "¥ 2,384",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1253,
+      "total_reviews": 1254,
       "deal_score": 48,
       "genres": [
         "シミュレーション"
@@ -657,57 +708,6 @@
       "steam_url": "https://store.steampowered.com/app/2111630/"
     },
     {
-      "appid": 2483190,
-      "name": "Forza Horizon 6",
-      "name_en": "Forza Horizon 6",
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.600x338.jpg?t=1797379308",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.600x338.jpg?t=1797379308"
-      ],
-      "discount_percent": 25,
-      "initial_price": 9800,
-      "final_price": 7350,
-      "initial_formatted": "¥ 9,800",
-      "final_formatted": "¥ 7,350",
-      "review_desc": "賛否両論",
-      "positive_rate": 56,
-      "total_reviews": 104806,
-      "deal_score": 39,
-      "genres": [
-        "レース",
-        "シミュレーション",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
-      ],
-      "release_date": "2026年5月18日",
-      "supported_japanese": true,
-      "ai_overview": "実際に存在する 550 台以上のマシンに乗って美しい景色を楽しみながら、Forza Horizon 史上最大のオープンワールド ドライビング アドベンチャーでレース界のレジェンドの座に上り詰めよう。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率56%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2483190/"
-    },
-    {
       "appid": 3932890,
       "name": "Escape from Tarkov",
       "name_en": "Escape from Tarkov",
@@ -728,7 +728,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 63926,
+      "total_reviews": 64005,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -780,7 +780,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 206995,
+      "total_reviews": 207049,
       "deal_score": 35,
       "genres": [
         "アクション",
