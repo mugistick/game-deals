@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 12:14",
+  "updated_at": "2026-12-26 08:10",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -10,6 +10,54 @@
     "bto_pc_link": ""
   },
   "deals": [
+    {
+      "appid": 1091500,
+      "name": "サイバーパンク2077",
+      "name_en": "Cyberpunk 2077",
+      "publishers": [
+        "CD PROJEKT RED"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.600x338.jpg?t=1794474878"
+      ],
+      "discount_percent": 70,
+      "initial_price": 8778,
+      "final_price": 2633,
+      "initial_formatted": "¥ 8,778",
+      "final_formatted": "¥ 2,633",
+      "review_desc": "非常に好評",
+      "positive_rate": 85,
+      "total_reviews": 930105,
+      "deal_score": 82,
+      "genres": [
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "テキストサイズの調整"
+      ],
+      "release_date": "2020年12月9日",
+      "supported_japanese": true,
+      "ai_overview": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/1091500/"
+    },
     {
       "appid": 814380,
       "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
@@ -33,7 +81,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265326,
+      "total_reviews": 265377,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -83,7 +131,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68398,
+      "total_reviews": 68440,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -131,7 +179,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 121759,
+      "total_reviews": 121851,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -181,7 +229,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131488,
+      "total_reviews": 131521,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -230,7 +278,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27195,
+      "total_reviews": 27313,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -278,7 +326,7 @@
       "final_formatted": "¥ 2,300",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1192499,
+      "total_reviews": 1192747,
       "deal_score": 61,
       "genres": [
         "アクション",
@@ -330,7 +378,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113457,
+      "total_reviews": 113531,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -382,7 +430,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 246542,
+      "total_reviews": 246667,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -431,7 +479,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705353,
+      "total_reviews": 705470,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -480,7 +528,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52883,
+      "total_reviews": 52906,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -531,7 +579,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 845015,
+      "total_reviews": 845177,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -580,7 +628,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 20281,
+      "total_reviews": 20397,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -610,54 +658,6 @@
       "steam_url": "https://store.steampowered.com/app/4080220/"
     },
     {
-      "appid": 2111630,
-      "name": "JR東日本トレインシミュレータ",
-      "name_en": "JR EAST Train Simulator",
-      "publishers": [
-        "EAST JAPAN RAILWAY TRADING CO., LTD."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/header.jpg?t=1797231295",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_08a45360f644918dc3067a102fd91f80d8b9cfab.600x338.jpg?t=1797231295",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_cc3a8c344b39b963a56e9e3539d2f37f055f019a.600x338.jpg?t=1797231295",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2111630/ss_2dde78628842155a101fee5a5adce370c54a7f0e.600x338.jpg?t=1797231295"
-      ],
-      "discount_percent": 20,
-      "initial_price": 2980,
-      "final_price": 2384,
-      "initial_formatted": "¥ 2,980",
-      "final_formatted": "¥ 2,384",
-      "review_desc": "やや好評",
-      "positive_rate": 77,
-      "total_reviews": 1254,
-      "deal_score": 48,
-      "genres": [
-        "シミュレーション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "フルコントローラサポート",
-        "DUALSHOCKコントローラーサポート",
-        "DualSenseコントローラーサポート",
-        "Steam入力APIサポート"
-      ],
-      "release_date": "2022年11月14日",
-      "supported_japanese": true,
-      "ai_overview": "鉄道会社公式の本格的な運転シミュレータが登場！公式ならではのこだわりがつまった「JR東日本トレインシミュレータ」は、JR東日本の実在の路線を舞台に、実写の映像と臨場感あふれる走行音をご自宅で体験できる鉄道運転シミュレータです。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2111630/"
-    },
-    {
       "appid": 2483190,
       "name": "Forza Horizon 6",
       "name_en": "Forza Horizon 6",
@@ -665,7 +665,7 @@
         "Xbox Game Studios"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
       "screenshots": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.600x338.jpg?t=1797379308",
@@ -678,7 +678,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 104897,
+      "total_reviews": 104973,
       "deal_score": 39,
       "genres": [
         "レース",
@@ -729,7 +729,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64014,
+      "total_reviews": 64100,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -781,7 +781,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207053,
+      "total_reviews": 207113,
       "deal_score": 35,
       "genres": [
         "アクション",
