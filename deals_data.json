@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 08:11",
+  "updated_at": "2026-12-25 12:14",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -10,56 +10,6 @@
     "bto_pc_link": ""
   },
   "deals": [
-    {
-      "appid": 960170,
-      "name": "DJMAX RESPECT V",
-      "name_en": "DJMAX RESPECT V",
-      "publishers": [
-        "NEOWIZ"
-      ],
-      "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/header.jpg?t=1796274492",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_6c38b06842d14608819111755297a2b6fa146a38.600x338.jpg?t=1796274492",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_e8c3ced27ef60804ad2d925a709b5986ecde359f.600x338.jpg?t=1796274492",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960170/ss_d112d694db0c6eeb60f2cd4ac65c326c1d5fc081.600x338.jpg?t=1796274492"
-      ],
-      "discount_percent": 90,
-      "initial_price": 4980,
-      "final_price": 498,
-      "initial_formatted": "¥ 4,980",
-      "final_formatted": "¥ 498",
-      "review_desc": "非常に好評",
-      "positive_rate": 91,
-      "total_reviews": 30373,
-      "deal_score": 97,
-      "genres": [
-        "アクション",
-        "カジュアル",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "Steam実績"
-      ],
-      "release_date": "2020年3月11日",
-      "supported_japanese": true,
-      "ai_overview": "DJMAX RESPECT Vは、韓国をはじめ、全世界で好評をいただいているDJMAXシリーズの最新作です。 過去シリーズ作の有名な楽曲はもちろん、世界的に有名な最新人気アーティストなどの楽曲なども魅力的なミュージックビデオと共に収録。また、オンラインで他のプレイヤーと一緒にプレイが可能です。",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「ミドルクラスGPU」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/960170/"
-    },
     {
       "appid": 814380,
       "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
@@ -83,7 +33,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265316,
+      "total_reviews": 265326,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -133,7 +83,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68390,
+      "total_reviews": 68398,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -181,7 +131,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 121743,
+      "total_reviews": 121759,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -231,7 +181,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131481,
+      "total_reviews": 131488,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -280,7 +230,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27170,
+      "total_reviews": 27195,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -328,7 +278,7 @@
       "final_formatted": "¥ 2,300",
       "review_desc": "やや好評",
       "positive_rate": 77,
-      "total_reviews": 1192467,
+      "total_reviews": 1192499,
       "deal_score": 61,
       "genres": [
         "アクション",
@@ -380,7 +330,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113447,
+      "total_reviews": 113457,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -432,7 +382,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 246528,
+      "total_reviews": 246542,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -481,7 +431,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705338,
+      "total_reviews": 705353,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -530,7 +480,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52881,
+      "total_reviews": 52883,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -581,7 +531,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 844990,
+      "total_reviews": 845015,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -630,7 +580,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 20256,
+      "total_reviews": 20281,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -708,6 +658,57 @@
       "steam_url": "https://store.steampowered.com/app/2111630/"
     },
     {
+      "appid": 2483190,
+      "name": "Forza Horizon 6",
+      "name_en": "Forza Horizon 6",
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.600x338.jpg?t=1797379308",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.600x338.jpg?t=1797379308"
+      ],
+      "discount_percent": 25,
+      "initial_price": 9800,
+      "final_price": 7350,
+      "initial_formatted": "¥ 9,800",
+      "final_formatted": "¥ 7,350",
+      "review_desc": "賛否両論",
+      "positive_rate": 56,
+      "total_reviews": 104897,
+      "deal_score": 39,
+      "genres": [
+        "レース",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2026年5月18日",
+      "supported_japanese": true,
+      "ai_overview": "実際に存在する 550 台以上のマシンに乗って美しい景色を楽しみながら、Forza Horizon 史上最大のオープンワールド ドライビング アドベンチャーでレース界のレジェンドの座に上り詰めよう。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率56%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2483190/"
+    },
+    {
       "appid": 3932890,
       "name": "Escape from Tarkov",
       "name_en": "Escape from Tarkov",
@@ -728,7 +729,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64005,
+      "total_reviews": 64014,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -780,7 +781,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207049,
+      "total_reviews": 207053,
       "deal_score": 35,
       "genres": [
         "アクション",
