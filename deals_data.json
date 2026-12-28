@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 07:36",
+  "updated_at": "2026-12-28 11:58",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 931015,
+      "total_reviews": 931088,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -59,6 +59,57 @@
       "steam_url": "https://store.steampowered.com/app/1091500/"
     },
     {
+      "appid": 814380,
+      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
+      "name_en": "Sekiro: Shadows Die Twice - GOTY Edition",
+      "publishers": [
+        "Activision (Excluding Japan and Asia)",
+        "FromSoftware, Inc. (Japan)",
+        "方块游戏 (Asia)"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.600x338.jpg?t=1762888662",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.600x338.jpg?t=1762888662",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.600x338.jpg?t=1762888662"
+      ],
+      "discount_percent": 50,
+      "initial_price": 8360,
+      "final_price": 4180,
+      "initial_formatted": "¥ 8,360",
+      "final_formatted": "¥ 4,180",
+      "review_desc": "非常に好評",
+      "positive_rate": 90,
+      "total_reviews": 265538,
+      "deal_score": 76,
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "Steamクラウド"
+      ],
+      "release_date": "2019年3月21日",
+      "supported_japanese": true,
+      "ai_overview": "隻腕の狼、戦国に忍ぶ。 史上最も血なまぐさい時代・戦国を舞台に、孤独な忍びの戦いを描くアクション・アドベンチャー。",
+      "ai_pros": [
+        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「GTX 970」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "GTX 970",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/814380/"
+    },
+    {
       "appid": 1888160,
       "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
       "name_en": "ARMORED CORE VI FIRES OF RUBICON",
@@ -80,7 +131,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68574,
+      "total_reviews": 68582,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -128,7 +179,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 122128,
+      "total_reviews": 122160,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -177,7 +228,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38623,
+      "total_reviews": 38635,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -206,55 +257,6 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
-      "appid": 2362060,
-      "name": "CODE VEIN II",
-      "name_en": "CODE VEIN II",
-      "publishers": [
-        "Bandai Namco Entertainment Inc."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/080d9c431059b2151673d9e8605f238a1730187e/header_japanese.jpg?t=1794794518",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/164032cfc179a005dcc601c2ba11e29faa407cf1/ss_164032cfc179a005dcc601c2ba11e29faa407cf1.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/ec1065b1ff496d896979cac644ff64b290ae7f94/ss_ec1065b1ff496d896979cac644ff64b290ae7f94.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/4d2af6716a9183c97ab6cee278b40f52f88bf414/ss_4d2af6716a9183c97ab6cee278b40f52f88bf414.600x338.jpg?t=1794794518"
-      ],
-      "discount_percent": 58,
-      "initial_price": 8910,
-      "final_price": 3742,
-      "initial_formatted": "¥ 8,910",
-      "final_formatted": "¥ 3,742",
-      "review_desc": "やや好評",
-      "positive_rate": 76,
-      "total_reviews": 5983,
-      "deal_score": 64,
-      "genres": [
-        "アクション",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "ゲームパッド推奨"
-      ],
-      "release_date": "2026年1月29日",
-      "supported_japanese": true,
-      "ai_overview": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3080」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3080",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2362060/"
-    },
-    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "name_en": "ELDEN RING NIGHTREIGN",
@@ -276,7 +278,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131601,
+      "total_reviews": 131605,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -325,7 +327,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27616,
+      "total_reviews": 27636,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -374,7 +376,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113721,
+      "total_reviews": 113758,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -426,7 +428,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 246998,
+      "total_reviews": 247025,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -475,7 +477,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705721,
+      "total_reviews": 705737,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -524,7 +526,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52964,
+      "total_reviews": 52971,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -575,7 +577,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 845640,
+      "total_reviews": 845673,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -624,7 +626,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 20852,
+      "total_reviews": 20893,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -674,7 +676,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 105223,
+      "total_reviews": 105247,
       "deal_score": 39,
       "genres": [
         "レース",
@@ -725,7 +727,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64482,
+      "total_reviews": 64502,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -777,7 +779,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207278,
+      "total_reviews": 207287,
       "deal_score": 35,
       "genres": [
         "アクション",
