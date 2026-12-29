@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 11:58",
+  "updated_at": "2026-12-29 11:03",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -10,54 +10,6 @@
     "bto_pc_link": ""
   },
   "deals": [
-    {
-      "appid": 1091500,
-      "name": "サイバーパンク2077",
-      "name_en": "Cyberpunk 2077",
-      "publishers": [
-        "CD PROJEKT RED"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.600x338.jpg?t=1794474878"
-      ],
-      "discount_percent": 70,
-      "initial_price": 8778,
-      "final_price": 2633,
-      "initial_formatted": "¥ 8,778",
-      "final_formatted": "¥ 2,633",
-      "review_desc": "非常に好評",
-      "positive_rate": 85,
-      "total_reviews": 931088,
-      "deal_score": 82,
-      "genres": [
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "テキストサイズの調整"
-      ],
-      "release_date": "2020年12月9日",
-      "supported_japanese": true,
-      "ai_overview": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/1091500/"
-    },
     {
       "appid": 814380,
       "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
@@ -81,7 +33,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265538,
+      "total_reviews": 265599,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -131,7 +83,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68582,
+      "total_reviews": 68644,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -179,7 +131,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 122160,
+      "total_reviews": 122273,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -228,7 +180,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38635,
+      "total_reviews": 38687,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -257,6 +209,55 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 2362060,
+      "name": "CODE VEIN II",
+      "name_en": "CODE VEIN II",
+      "publishers": [
+        "Bandai Namco Entertainment Inc."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/080d9c431059b2151673d9e8605f238a1730187e/header_japanese.jpg?t=1794794518",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/164032cfc179a005dcc601c2ba11e29faa407cf1/ss_164032cfc179a005dcc601c2ba11e29faa407cf1.600x338.jpg?t=1794794518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/ec1065b1ff496d896979cac644ff64b290ae7f94/ss_ec1065b1ff496d896979cac644ff64b290ae7f94.600x338.jpg?t=1794794518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/4d2af6716a9183c97ab6cee278b40f52f88bf414/ss_4d2af6716a9183c97ab6cee278b40f52f88bf414.600x338.jpg?t=1794794518"
+      ],
+      "discount_percent": 58,
+      "initial_price": 8910,
+      "final_price": 3742,
+      "initial_formatted": "¥ 8,910",
+      "final_formatted": "¥ 3,742",
+      "review_desc": "やや好評",
+      "positive_rate": 76,
+      "total_reviews": 5994,
+      "deal_score": 64,
+      "genres": [
+        "アクション",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "ゲームパッド推奨"
+      ],
+      "release_date": "2026年1月29日",
+      "supported_japanese": true,
+      "ai_overview": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 3080」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3080",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2362060/"
+    },
+    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "name_en": "ELDEN RING NIGHTREIGN",
@@ -278,7 +279,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131605,
+      "total_reviews": 131639,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -327,7 +328,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27636,
+      "total_reviews": 27765,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -376,7 +377,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113758,
+      "total_reviews": 113833,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -428,7 +429,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 247025,
+      "total_reviews": 247172,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -477,7 +478,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705737,
+      "total_reviews": 705876,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -526,7 +527,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52971,
+      "total_reviews": 52994,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -577,7 +578,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 845673,
+      "total_reviews": 845848,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -626,7 +627,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 20893,
+      "total_reviews": 21081,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -676,7 +677,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 105247,
+      "total_reviews": 105355,
       "deal_score": 39,
       "genres": [
         "レース",
@@ -714,11 +715,11 @@
         "Battlestate Games"
       ],
       "has_key_store": true,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798297250",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/8295eb3e479f47509dbe3b9ad92ab4bb24f2a845/ss_8295eb3e479f47509dbe3b9ad92ab4bb24f2a845.600x338.jpg?t=1798297250",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/acfacde1c2a9dfd7f892f2cbe6e03814136f639e/ss_acfacde1c2a9dfd7f892f2cbe6e03814136f639e.600x338.jpg?t=1798297250",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.600x338.jpg?t=1798297250"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/8295eb3e479f47509dbe3b9ad92ab4bb24f2a845/ss_8295eb3e479f47509dbe3b9ad92ab4bb24f2a845.600x338.jpg?t=1798454994",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/acfacde1c2a9dfd7f892f2cbe6e03814136f639e/ss_acfacde1c2a9dfd7f892f2cbe6e03814136f639e.600x338.jpg?t=1798454994",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/ce1407465e6207a69dafd22e7e071097c4a56757/ss_ce1407465e6207a69dafd22e7e071097c4a56757.600x338.jpg?t=1798454994"
       ],
       "discount_percent": 25,
       "initial_price": 7500,
@@ -727,7 +728,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64502,
+      "total_reviews": 64625,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -779,7 +780,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207287,
+      "total_reviews": 207367,
       "deal_score": 35,
       "genres": [
         "アクション",
