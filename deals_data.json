@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 11:03",
+  "updated_at": "2026-12-29 13:44",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -33,7 +33,7 @@
       "final_formatted": "¥ 4,180",
       "review_desc": "非常に好評",
       "positive_rate": 90,
-      "total_reviews": 265599,
+      "total_reviews": 265605,
       "deal_score": 76,
       "genres": [
         "アクション",
@@ -83,7 +83,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68644,
+      "total_reviews": 68652,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -131,7 +131,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 122273,
+      "total_reviews": 122285,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -180,7 +180,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38687,
+      "total_reviews": 38693,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -279,7 +279,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131639,
+      "total_reviews": 131642,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -328,7 +328,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27765,
+      "total_reviews": 27787,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -377,7 +377,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113833,
+      "total_reviews": 113844,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -429,7 +429,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 247172,
+      "total_reviews": 247188,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -478,7 +478,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705876,
+      "total_reviews": 705895,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -527,7 +527,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52994,
+      "total_reviews": 52996,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -578,7 +578,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 845848,
+      "total_reviews": 845876,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -607,6 +607,53 @@
       "steam_url": "https://store.steampowered.com/app/1245620/"
     },
     {
+      "appid": 4560870,
+      "name": "ガッチャ！サバイバー",
+      "name_en": "ガッチャ！サバイバー",
+      "publishers": [
+        "Unite"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/a1e34a7495bf0c554ece0462671cabde8679dc98/header_japanese.jpg?t=1798509068",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/6ab44d32746130afb7dc323bc2d36cd29fccc3f4/ss_6ab44d32746130afb7dc323bc2d36cd29fccc3f4.600x338.jpg?t=1798509068",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/9be9c5c5f66abd73497afc32830d02a73a13890b/ss_9be9c5c5f66abd73497afc32830d02a73a13890b.600x338.jpg?t=1798509068",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925/ss_b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925.600x338.jpg?t=1798509068"
+      ],
+      "discount_percent": 20,
+      "initial_price": 1250,
+      "final_price": 1000,
+      "initial_formatted": "¥ 1,250",
+      "final_formatted": "¥ 1,000",
+      "review_desc": "非常に好評",
+      "positive_rate": 88,
+      "total_reviews": 500,
+      "deal_score": 53,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "難易度の調整",
+        "ゲームパッド推奨"
+      ],
+      "release_date": "2026年12月28日",
+      "supported_japanese": true,
+      "ai_overview": "弾を吸収して戦うローグライクアクション。 光と闇を切り替え、弾をエネルギーに変えてバーストで一掃！ スキル×ビルド構築で、迫りくる弾幕を突破せよ。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/4560870/"
+    },
+    {
       "appid": 4080220,
       "name": "EA SPORTS FC™ 27",
       "name_en": "EA SPORTS FC 27",
@@ -627,7 +674,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 21081,
+      "total_reviews": 21097,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -657,57 +704,6 @@
       "steam_url": "https://store.steampowered.com/app/4080220/"
     },
     {
-      "appid": 2483190,
-      "name": "Forza Horizon 6",
-      "name_en": "Forza Horizon 6",
-      "publishers": [
-        "Xbox Game Studios"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.600x338.jpg?t=1797379308",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.600x338.jpg?t=1797379308"
-      ],
-      "discount_percent": 25,
-      "initial_price": 9800,
-      "final_price": 7350,
-      "initial_formatted": "¥ 9,800",
-      "final_formatted": "¥ 7,350",
-      "review_desc": "賛否両論",
-      "positive_rate": 56,
-      "total_reviews": 105355,
-      "deal_score": 39,
-      "genres": [
-        "レース",
-        "シミュレーション",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "協力プレイ"
-      ],
-      "release_date": "2026年5月18日",
-      "supported_japanese": true,
-      "ai_overview": "実際に存在する 550 台以上のマシンに乗って美しい景色を楽しみながら、Forza Horizon 史上最大のオープンワールド ドライビング アドベンチャーでレース界のレジェンドの座に上り詰めよう。",
-      "ai_pros": [
-        "オンライン協力プレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "好みが分かれる作品（好評率56%）：ゲームシステムや難易度の事前確認を推奨",
-        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3060",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2483190/"
-    },
-    {
       "appid": 3932890,
       "name": "Escape from Tarkov",
       "name_en": "Escape from Tarkov",
@@ -728,7 +724,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64625,
+      "total_reviews": 64640,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -780,7 +776,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207367,
+      "total_reviews": 207375,
       "deal_score": 35,
       "genres": [
         "アクション",
