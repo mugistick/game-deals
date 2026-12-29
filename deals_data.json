@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29 13:44",
+  "updated_at": "2026-12-30 08:54",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -11,55 +11,52 @@
   },
   "deals": [
     {
-      "appid": 814380,
-      "name": "Sekiro™: Shadows Die Twice - GOTY Edition",
-      "name_en": "Sekiro: Shadows Die Twice - GOTY Edition",
+      "appid": 1091500,
+      "name": "サイバーパンク2077",
+      "name_en": "Cyberpunk 2077",
       "publishers": [
-        "Activision (Excluding Japan and Asia)",
-        "FromSoftware, Inc. (Japan)",
-        "方块游戏 (Asia)"
+        "CD PROJEKT RED"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_0f7b0f8ed9ffc49aba26f9328caa9a1d59ad60f0.600x338.jpg?t=1762888662",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_2685dd844a2a523b6c7ec207d46a538db6a908cd.600x338.jpg?t=1762888662",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/ss_15f0e9982621aed44900215ad283811af0779b1d.600x338.jpg?t=1762888662"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/ss_2f649b68d579bf87011487d29bc4ccbfdd97d34f.600x338.jpg?t=1794474878",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/900f9bda156599fcd235f08ffb64667f9baa1afe/ss_900f9bda156599fcd235f08ffb64667f9baa1afe.600x338.jpg?t=1794474878",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc/ss_f678ed77c2fe7060ac9c64e32e1472e3ec3ab7dc.600x338.jpg?t=1794474878"
       ],
-      "discount_percent": 50,
-      "initial_price": 8360,
-      "final_price": 4180,
-      "initial_formatted": "¥ 8,360",
-      "final_formatted": "¥ 4,180",
+      "discount_percent": 70,
+      "initial_price": 8778,
+      "final_price": 2633,
+      "initial_formatted": "¥ 8,778",
+      "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
-      "positive_rate": 90,
-      "total_reviews": 265605,
-      "deal_score": 76,
+      "positive_rate": 85,
+      "total_reviews": 931818,
+      "deal_score": 82,
       "genres": [
-        "アクション",
-        "アドベンチャー"
+        "RPG"
       ],
       "categories": [
         "シングルプレイヤー",
         "Steam実績",
         "フルコントローラサポート",
         "Steamトレーディングカード",
-        "Steamクラウド"
+        "テキストサイズの調整"
       ],
-      "release_date": "2019年3月21日",
+      "release_date": "2020年12月9日",
       "supported_japanese": true,
-      "ai_overview": "隻腕の狼、戦国に忍ぶ。 史上最も血なまぐさい時代・戦国を舞台に、孤独な忍びの戦いを描くアクション・アドベンチャー。",
+      "ai_overview": "『サイバーパンク2077』――未来の巨大都市ナイトシティを舞台にしたオープンワールド・アクションアドベンチャーRPG",
       "ai_pros": [
-        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
+        "フルコントローラー対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「GTX 970」以上のPC環境を推奨"
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "GTX 970",
+      "gpu_hint": "RTX 2060",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/814380/"
+      "steam_url": "https://store.steampowered.com/app/1091500/"
     },
     {
       "appid": 1888160,
@@ -83,7 +80,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68652,
+      "total_reviews": 68703,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -131,7 +128,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 122285,
+      "total_reviews": 122391,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -180,7 +177,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38693,
+      "total_reviews": 38736,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -209,55 +206,6 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
-      "appid": 2362060,
-      "name": "CODE VEIN II",
-      "name_en": "CODE VEIN II",
-      "publishers": [
-        "Bandai Namco Entertainment Inc."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/080d9c431059b2151673d9e8605f238a1730187e/header_japanese.jpg?t=1794794518",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/164032cfc179a005dcc601c2ba11e29faa407cf1/ss_164032cfc179a005dcc601c2ba11e29faa407cf1.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/ec1065b1ff496d896979cac644ff64b290ae7f94/ss_ec1065b1ff496d896979cac644ff64b290ae7f94.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/4d2af6716a9183c97ab6cee278b40f52f88bf414/ss_4d2af6716a9183c97ab6cee278b40f52f88bf414.600x338.jpg?t=1794794518"
-      ],
-      "discount_percent": 58,
-      "initial_price": 8910,
-      "final_price": 3742,
-      "initial_formatted": "¥ 8,910",
-      "final_formatted": "¥ 3,742",
-      "review_desc": "やや好評",
-      "positive_rate": 76,
-      "total_reviews": 5994,
-      "deal_score": 64,
-      "genres": [
-        "アクション",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "ゲームパッド推奨"
-      ],
-      "release_date": "2026年1月29日",
-      "supported_japanese": true,
-      "ai_overview": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3080」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3080",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2362060/"
-    },
-    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "name_en": "ELDEN RING NIGHTREIGN",
@@ -279,7 +227,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131642,
+      "total_reviews": 131678,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -328,7 +276,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27787,
+      "total_reviews": 27891,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -377,7 +325,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113844,
+      "total_reviews": 113933,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -429,7 +377,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 247188,
+      "total_reviews": 247313,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -458,6 +406,53 @@
       "steam_url": "https://store.steampowered.com/app/2868840/"
     },
     {
+      "appid": 4560870,
+      "name": "ガッチャ！サバイバー",
+      "name_en": "ガッチャ！サバイバー",
+      "publishers": [
+        "Unite"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/a1e34a7495bf0c554ece0462671cabde8679dc98/header_japanese.jpg?t=1798509068",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/6ab44d32746130afb7dc323bc2d36cd29fccc3f4/ss_6ab44d32746130afb7dc323bc2d36cd29fccc3f4.600x338.jpg?t=1798509068",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/9be9c5c5f66abd73497afc32830d02a73a13890b/ss_9be9c5c5f66abd73497afc32830d02a73a13890b.600x338.jpg?t=1798509068",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925/ss_b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925.600x338.jpg?t=1798509068"
+      ],
+      "discount_percent": 20,
+      "initial_price": 1250,
+      "final_price": 1000,
+      "initial_formatted": "¥ 1,250",
+      "final_formatted": "¥ 1,000",
+      "review_desc": "好評",
+      "positive_rate": 93,
+      "total_reviews": 500,
+      "deal_score": 56,
+      "genres": [
+        "アクション"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "難易度の調整",
+        "ゲームパッド推奨"
+      ],
+      "release_date": "2026年12月29日",
+      "supported_japanese": true,
+      "ai_overview": "弾を吸収して戦うローグライクアクション。 光と闇を切り替え、弾をエネルギーに変えてバーストで一掃！ スキル×ビルド構築で、迫りくる弾幕を突破せよ。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計",
+        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
+      ],
+      "ai_cons": [],
+      "picked_reviews": [],
+      "gpu_hint": "ミドルクラスGPU",
+      "has_controller": true,
+      "is_heavy_3d": false,
+      "steam_url": "https://store.steampowered.com/app/4560870/"
+    },
+    {
       "appid": 381210,
       "name": "デッドバイデイライト",
       "name_en": "Dead by Daylight",
@@ -478,7 +473,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 705895,
+      "total_reviews": 706004,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -527,7 +522,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 52996,
+      "total_reviews": 53013,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -578,7 +573,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 845876,
+      "total_reviews": 846037,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -607,53 +602,6 @@
       "steam_url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "appid": 4560870,
-      "name": "ガッチャ！サバイバー",
-      "name_en": "ガッチャ！サバイバー",
-      "publishers": [
-        "Unite"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/a1e34a7495bf0c554ece0462671cabde8679dc98/header_japanese.jpg?t=1798509068",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/6ab44d32746130afb7dc323bc2d36cd29fccc3f4/ss_6ab44d32746130afb7dc323bc2d36cd29fccc3f4.600x338.jpg?t=1798509068",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/9be9c5c5f66abd73497afc32830d02a73a13890b/ss_9be9c5c5f66abd73497afc32830d02a73a13890b.600x338.jpg?t=1798509068",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925/ss_b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925.600x338.jpg?t=1798509068"
-      ],
-      "discount_percent": 20,
-      "initial_price": 1250,
-      "final_price": 1000,
-      "initial_formatted": "¥ 1,250",
-      "final_formatted": "¥ 1,000",
-      "review_desc": "非常に好評",
-      "positive_rate": 88,
-      "total_reviews": 500,
-      "deal_score": 53,
-      "genres": [
-        "アクション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "難易度の調整",
-        "ゲームパッド推奨"
-      ],
-      "release_date": "2026年12月28日",
-      "supported_japanese": true,
-      "ai_overview": "弾を吸収して戦うローグライクアクション。 光と闇を切り替え、弾をエネルギーに変えてバーストで一掃！ スキル×ビルド構築で、迫りくる弾幕を突破せよ。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/4560870/"
-    },
-    {
       "appid": 4080220,
       "name": "EA SPORTS FC™ 27",
       "name_en": "EA SPORTS FC 27",
@@ -674,7 +622,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 21097,
+      "total_reviews": 21269,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -704,6 +652,57 @@
       "steam_url": "https://store.steampowered.com/app/4080220/"
     },
     {
+      "appid": 2483190,
+      "name": "Forza Horizon 6",
+      "name_en": "Forza Horizon 6",
+      "publishers": [
+        "Xbox Game Studios"
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/383ace7815eaa8f8f5128a58fd8ca7df911d3e14/ss_383ace7815eaa8f8f5128a58fd8ca7df911d3e14.600x338.jpg?t=1797379308",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/d4b81f0cafcfba410371e53bd696fb5cc9b434c0/ss_d4b81f0cafcfba410371e53bd696fb5cc9b434c0.600x338.jpg?t=1797379308"
+      ],
+      "discount_percent": 25,
+      "initial_price": 9800,
+      "final_price": 7350,
+      "initial_formatted": "¥ 9,800",
+      "final_formatted": "¥ 7,350",
+      "review_desc": "賛否両論",
+      "positive_rate": 56,
+      "total_reviews": 105469,
+      "deal_score": 39,
+      "genres": [
+        "レース",
+        "シミュレーション",
+        "スポーツ"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "マルチプレイヤー",
+        "PvP",
+        "オンラインPvP",
+        "協力プレイ"
+      ],
+      "release_date": "2026年5月18日",
+      "supported_japanese": true,
+      "ai_overview": "実際に存在する 550 台以上のマシンに乗って美しい景色を楽しみながら、Forza Horizon 史上最大のオープンワールド ドライビング アドベンチャーでレース界のレジェンドの座に上り詰めよう。",
+      "ai_pros": [
+        "オンライン協力プレイ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "好みが分かれる作品（好評率56%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「RTX 3060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2483190/"
+    },
+    {
       "appid": 3932890,
       "name": "Escape from Tarkov",
       "name_en": "Escape from Tarkov",
@@ -724,7 +723,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64640,
+      "total_reviews": 64750,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -776,7 +775,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207375,
+      "total_reviews": 207437,
       "deal_score": 35,
       "genres": [
         "アクション",
