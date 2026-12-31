@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 12:35",
+  "updated_at": "2026-12-31 09:02",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 931884,
+      "total_reviews": 932204,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -80,7 +80,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68718,
+      "total_reviews": 68773,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -108,6 +108,55 @@
       "steam_url": "https://store.steampowered.com/app/1888160/"
     },
     {
+      "appid": 3764200,
+      "name": "BIOHAZARD requiem",
+      "name_en": "Resident Evil Requiem",
+      "publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/46a28870620bab1c2bc4de903bdcbcf4e423c58b/header_japanese.jpg?t=1798076642",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1798076642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/4921eb5fb45f6b7a3b62195e47c6d7b4175935a8/ss_4921eb5fb45f6b7a3b62195e47c6d7b4175935a8.600x338.jpg?t=1798076642",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/e7b791b703759aebe774b813eb29a364008552b8/ss_e7b791b703759aebe774b813eb29a364008552b8.600x338.jpg?t=1798076642"
+      ],
+      "discount_percent": 43,
+      "initial_price": 8990,
+      "final_price": 5124,
+      "initial_formatted": "¥ 8,990",
+      "final_formatted": "¥ 5,124",
+      "review_desc": "非常に好評",
+      "positive_rate": 86,
+      "total_reviews": 122525,
+      "deal_score": 70,
+      "genres": [
+        "アクション",
+        "アドベンチャー"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "キャプション使用可能"
+      ],
+      "release_date": "2026年2月26日",
+      "supported_japanese": true,
+      "ai_overview": "生者に恐怖を。屍者に鎮魂（レクイエム）を。 「バイオハザード」シリーズ、そしてサバイバルホラーの新たな紀元を切り開く『バイオハザード レクイエム』。”レクイエム”はプレイヤーの精神（こころ）を激しく揺り動かす。",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/3764200/"
+    },
+    {
       "appid": 3357650,
       "name": "PRAGMATA",
       "name_en": "PRAGMATA",
@@ -128,7 +177,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38738,
+      "total_reviews": 38788,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -157,6 +206,55 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 2362060,
+      "name": "CODE VEIN II",
+      "name_en": "CODE VEIN II",
+      "publishers": [
+        "Bandai Namco Entertainment Inc."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/080d9c431059b2151673d9e8605f238a1730187e/header_japanese.jpg?t=1794794518",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/164032cfc179a005dcc601c2ba11e29faa407cf1/ss_164032cfc179a005dcc601c2ba11e29faa407cf1.600x338.jpg?t=1794794518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/ec1065b1ff496d896979cac644ff64b290ae7f94/ss_ec1065b1ff496d896979cac644ff64b290ae7f94.600x338.jpg?t=1794794518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/4d2af6716a9183c97ab6cee278b40f52f88bf414/ss_4d2af6716a9183c97ab6cee278b40f52f88bf414.600x338.jpg?t=1794794518"
+      ],
+      "discount_percent": 58,
+      "initial_price": 8910,
+      "final_price": 3742,
+      "initial_formatted": "¥ 8,910",
+      "final_formatted": "¥ 3,742",
+      "review_desc": "やや好評",
+      "positive_rate": 76,
+      "total_reviews": 6008,
+      "deal_score": 64,
+      "genres": [
+        "アクション",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "ゲームパッド推奨"
+      ],
+      "release_date": "2026年1月29日",
+      "supported_japanese": true,
+      "ai_overview": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 3080」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3080",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2362060/"
+    },
+    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "name_en": "ELDEN RING NIGHTREIGN",
@@ -178,7 +276,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131686,
+      "total_reviews": 131716,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -227,7 +325,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 27906,
+      "total_reviews": 28013,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -276,7 +374,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 113949,
+      "total_reviews": 114025,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -308,56 +406,6 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
-      "appid": 3839710,
-      "name": "Winning Post 10 2026",
-      "name_en": "Winning Post 10 2026",
-      "publishers": [
-        "KOEI TECMO GAMES CO., LTD."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/f35e3fc43f40a4a68b7693c2192d018200d1b0c5/header.jpg?t=1797402744",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/6d60d91d6aa679e0c2dc33495f3b2076289c6d56/ss_6d60d91d6aa679e0c2dc33495f3b2076289c6d56.600x338.jpg?t=1797402744",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/fb9d8622b73234b5caab05a3c34c2620ff2f81ed/ss_fb9d8622b73234b5caab05a3c34c2620ff2f81ed.600x338.jpg?t=1797402744",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3839710/a3443c255fc63d3bea910323beeef44d40d3f646/ss_a3443c255fc63d3bea910323beeef44d40d3f646.600x338.jpg?t=1797402744"
-      ],
-      "discount_percent": 40,
-      "initial_price": 10780,
-      "final_price": 6468,
-      "initial_formatted": "¥ 10,780",
-      "final_formatted": "¥ 6,468",
-      "review_desc": "非常に好評",
-      "positive_rate": 82,
-      "total_reviews": 500,
-      "deal_score": 59,
-      "genres": [
-        "レース",
-        "シミュレーション",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "アプリ内購入"
-      ],
-      "release_date": "2026年3月25日",
-      "supported_japanese": true,
-      "ai_overview": "その蹄跡を、歴史に刻め。競馬シミュレーションゲーム「ウイニングポスト」シリーズの最新作『Winning Post 10 2026』！オーナーブリーダーとなり、競馬世界に生きる馬や人々とのドラマを体験せよ。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1660",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/3839710/"
-    },
-    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "name_en": "Slay the Spire 2",
@@ -378,7 +426,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 247336,
+      "total_reviews": 247474,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -407,53 +455,6 @@
       "steam_url": "https://store.steampowered.com/app/2868840/"
     },
     {
-      "appid": 4560870,
-      "name": "ガッチャ！サバイバー",
-      "name_en": "ガッチャ！サバイバー",
-      "publishers": [
-        "Unite"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/a1e34a7495bf0c554ece0462671cabde8679dc98/header_japanese.jpg?t=1798509068",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/6ab44d32746130afb7dc323bc2d36cd29fccc3f4/ss_6ab44d32746130afb7dc323bc2d36cd29fccc3f4.600x338.jpg?t=1798509068",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/9be9c5c5f66abd73497afc32830d02a73a13890b/ss_9be9c5c5f66abd73497afc32830d02a73a13890b.600x338.jpg?t=1798509068",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4560870/b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925/ss_b1cc0e278051c7dcbf0e6ec33dc4fe1ba7966925.600x338.jpg?t=1798509068"
-      ],
-      "discount_percent": 20,
-      "initial_price": 1250,
-      "final_price": 1000,
-      "initial_formatted": "¥ 1,250",
-      "final_formatted": "¥ 1,000",
-      "review_desc": "好評",
-      "positive_rate": 94,
-      "total_reviews": 500,
-      "deal_score": 56,
-      "genres": [
-        "アクション"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "難易度の調整",
-        "ゲームパッド推奨"
-      ],
-      "release_date": "2026年12月28日",
-      "supported_japanese": true,
-      "ai_overview": "弾を吸収して戦うローグライクアクション。 光と闇を切り替え、弾をエネルギーに変えてバーストで一掃！ スキル×ビルド構築で、迫りくる弾幕を突破せよ。",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計",
-        "要求スペックは軽め（ミドルクラスGPU目安）で幅広いPCで快適動作"
-      ],
-      "ai_cons": [],
-      "picked_reviews": [],
-      "gpu_hint": "ミドルクラスGPU",
-      "has_controller": true,
-      "is_heavy_3d": false,
-      "steam_url": "https://store.steampowered.com/app/4560870/"
-    },
-    {
       "appid": 381210,
       "name": "デッドバイデイライト",
       "name_en": "Dead by Daylight",
@@ -474,7 +475,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 706020,
+      "total_reviews": 706130,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -523,7 +524,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 53016,
+      "total_reviews": 53034,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -574,7 +575,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 846079,
+      "total_reviews": 846255,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -623,7 +624,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 21301,
+      "total_reviews": 21452,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -673,7 +674,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 105483,
+      "total_reviews": 105576,
       "deal_score": 39,
       "genres": [
         "レース",
@@ -724,7 +725,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64771,
+      "total_reviews": 64871,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -776,7 +777,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207454,
+      "total_reviews": 207520,
       "deal_score": 35,
       "genres": [
         "アクション",
