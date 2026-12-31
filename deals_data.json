@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31 12:45",
+  "updated_at": "2027-01-01 08:51",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 932278,
+      "total_reviews": 932569,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -80,7 +80,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68783,
+      "total_reviews": 68826,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -128,7 +128,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38794,
+      "total_reviews": 38838,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -157,55 +157,6 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
-      "appid": 2362060,
-      "name": "CODE VEIN II",
-      "name_en": "CODE VEIN II",
-      "publishers": [
-        "Bandai Namco Entertainment Inc."
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/080d9c431059b2151673d9e8605f238a1730187e/header_japanese.jpg?t=1794794518",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/164032cfc179a005dcc601c2ba11e29faa407cf1/ss_164032cfc179a005dcc601c2ba11e29faa407cf1.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/ec1065b1ff496d896979cac644ff64b290ae7f94/ss_ec1065b1ff496d896979cac644ff64b290ae7f94.600x338.jpg?t=1794794518",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/4d2af6716a9183c97ab6cee278b40f52f88bf414/ss_4d2af6716a9183c97ab6cee278b40f52f88bf414.600x338.jpg?t=1794794518"
-      ],
-      "discount_percent": 58,
-      "initial_price": 8910,
-      "final_price": 3742,
-      "initial_formatted": "¥ 8,910",
-      "final_formatted": "¥ 3,742",
-      "review_desc": "やや好評",
-      "positive_rate": 76,
-      "total_reviews": 6008,
-      "deal_score": 64,
-      "genres": [
-        "アクション",
-        "RPG"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "ゲームパッド推奨"
-      ],
-      "release_date": "2026年1月29日",
-      "supported_japanese": true,
-      "ai_overview": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」",
-      "ai_pros": [
-        "フルコントローラー対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 3080」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "RTX 3080",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2362060/"
-    },
-    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "name_en": "ELDEN RING NIGHTREIGN",
@@ -227,7 +178,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131720,
+      "total_reviews": 131751,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -276,7 +227,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 50,
-      "total_reviews": 28712,
+      "total_reviews": 28750,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -327,7 +278,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 28029,
+      "total_reviews": 28118,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -376,7 +327,7 @@
       "final_formatted": "¥ 1,690",
       "review_desc": "賛否両論",
       "positive_rate": 53,
-      "total_reviews": 114036,
+      "total_reviews": 114113,
       "deal_score": 60,
       "genres": [
         "アクション",
@@ -408,6 +359,56 @@
       "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
+      "appid": 2638890,
+      "name": "鬼武者 Way of the Sword",
+      "name_en": "Onimusha: Way of the Sword",
+      "publishers": [
+        "CAPCOM Co., Ltd."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1797296491",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.600x338.jpg?t=1797296491",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/8be802aef40ce301104a3ff5d3c6462913d57807/ss_8be802aef40ce301104a3ff5d3c6462913d57807.600x338.jpg?t=1797296491",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c/ss_b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c.600x338.jpg?t=1797296491"
+      ],
+      "discount_percent": 20,
+      "initial_price": 8990,
+      "final_price": 7192,
+      "initial_formatted": "¥ 8,990",
+      "final_formatted": "¥ 7,192",
+      "review_desc": "非常に好評",
+      "positive_rate": 90,
+      "total_reviews": 19477,
+      "deal_score": 60,
+      "genres": [
+        "アクション",
+        "アドベンチャー",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "Steamクラウド"
+      ],
+      "release_date": "2026年9月3日",
+      "supported_japanese": true,
+      "ai_overview": "血で血を洗う至高の剣戟アクション。不可思議に変貌した京都で異形・幻魔を斬りまくるのは、「鬼の篭手」をつけた一人の侍。壮絶な剣戟で血に塗れながら戦う理由を問う。己の進む道は、いったいどこに行きつくのか。",
+      "ai_pros": [
+        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 2060",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2638890/"
+    },
+    {
       "appid": 2868840,
       "name": "Slay the Spire 2",
       "name_en": "Slay the Spire 2",
@@ -428,7 +429,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 247500,
+      "total_reviews": 247628,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -477,7 +478,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 706153,
+      "total_reviews": 706252,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -526,7 +527,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 53037,
+      "total_reviews": 53053,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -577,7 +578,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 846286,
+      "total_reviews": 846477,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -626,7 +627,7 @@
       "final_formatted": "¥ 3,920",
       "review_desc": "賛否両論",
       "positive_rate": 47,
-      "total_reviews": 21472,
+      "total_reviews": 21633,
       "deal_score": 52,
       "genres": [
         "シミュレーション",
@@ -676,7 +677,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 105585,
+      "total_reviews": 105673,
       "deal_score": 39,
       "genres": [
         "レース",
@@ -727,7 +728,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 64894,
+      "total_reviews": 65011,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -779,7 +780,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207532,
+      "total_reviews": 207588,
       "deal_score": 35,
       "genres": [
         "アクション",
