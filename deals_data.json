@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 12:51",
+  "updated_at": "2027-01-02 09:01",
   "total_count": 16,
   "affiliate": {
     "amazon_tag": "mugistick-22",
@@ -31,7 +31,7 @@
       "final_formatted": "¥ 2,633",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 932633,
+      "total_reviews": 932955,
       "deal_score": 82,
       "genres": [
         "RPG"
@@ -80,7 +80,7 @@
       "final_formatted": "¥ 4,345",
       "review_desc": "非常に好評",
       "positive_rate": 83,
-      "total_reviews": 68838,
+      "total_reviews": 68879,
       "deal_score": 72,
       "genres": [
         "アクション"
@@ -128,7 +128,7 @@
       "final_formatted": "¥ 5,124",
       "review_desc": "非常に好評",
       "positive_rate": 86,
-      "total_reviews": 122636,
+      "total_reviews": 122755,
       "deal_score": 70,
       "genres": [
         "アクション",
@@ -177,7 +177,7 @@
       "final_formatted": "¥ 5,273",
       "review_desc": "非常に好評",
       "positive_rate": 94,
-      "total_reviews": 38851,
+      "total_reviews": 38895,
       "deal_score": 68,
       "genres": [
         "アクション",
@@ -206,6 +206,55 @@
       "steam_url": "https://store.steampowered.com/app/3357650/"
     },
     {
+      "appid": 2362060,
+      "name": "CODE VEIN II",
+      "name_en": "CODE VEIN II",
+      "publishers": [
+        "Bandai Namco Entertainment Inc."
+      ],
+      "has_key_store": false,
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/080d9c431059b2151673d9e8605f238a1730187e/header_japanese.jpg?t=1794794518",
+      "screenshots": [
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/164032cfc179a005dcc601c2ba11e29faa407cf1/ss_164032cfc179a005dcc601c2ba11e29faa407cf1.600x338.jpg?t=1794794518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/ec1065b1ff496d896979cac644ff64b290ae7f94/ss_ec1065b1ff496d896979cac644ff64b290ae7f94.600x338.jpg?t=1794794518",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2362060/4d2af6716a9183c97ab6cee278b40f52f88bf414/ss_4d2af6716a9183c97ab6cee278b40f52f88bf414.600x338.jpg?t=1794794518"
+      ],
+      "discount_percent": 58,
+      "initial_price": 8910,
+      "final_price": 3742,
+      "initial_formatted": "¥ 8,910",
+      "final_formatted": "¥ 3,742",
+      "review_desc": "やや好評",
+      "positive_rate": 76,
+      "total_reviews": 6029,
+      "deal_score": 64,
+      "genres": [
+        "アクション",
+        "RPG"
+      ],
+      "categories": [
+        "シングルプレイヤー",
+        "Steam実績",
+        "フルコントローラサポート",
+        "Steamトレーディングカード",
+        "ゲームパッド推奨"
+      ],
+      "release_date": "2026年1月29日",
+      "supported_japanese": true,
+      "ai_overview": "バディと共に世界を探索し、強大な吸血鬼との死闘と時間を越えた壮大な物語が待ち受ける「ドラマティック探索アクションRPG」",
+      "ai_pros": [
+        "フルコントローラー対応で快適に遊べる設計"
+      ],
+      "ai_cons": [
+        "高負荷3Dグラフィック：快適プレイには「RTX 3080」以上のPC環境を推奨"
+      ],
+      "picked_reviews": [],
+      "gpu_hint": "RTX 3080",
+      "has_controller": true,
+      "is_heavy_3d": true,
+      "steam_url": "https://store.steampowered.com/app/2362060/"
+    },
+    {
       "appid": 2622380,
       "name": "ELDEN RING NIGHTREIGN",
       "name_en": "ELDEN RING NIGHTREIGN",
@@ -227,7 +276,7 @@
       "final_formatted": "¥ 4,004",
       "review_desc": "非常に好評",
       "positive_rate": 85,
-      "total_reviews": 131755,
+      "total_reviews": 131780,
       "deal_score": 64,
       "genres": [
         "アクション",
@@ -276,7 +325,7 @@
       "final_formatted": "¥ 986",
       "review_desc": "賛否両論",
       "positive_rate": 50,
-      "total_reviews": 28763,
+      "total_reviews": 28806,
       "deal_score": 63,
       "genres": [
         "アクション",
@@ -327,7 +376,7 @@
       "final_formatted": "¥ 6,853",
       "review_desc": "非常に好評",
       "positive_rate": 84,
-      "total_reviews": 28137,
+      "total_reviews": 28242,
       "deal_score": 62,
       "genres": [
         "アクション"
@@ -355,54 +404,57 @@
       "steam_url": "https://store.steampowered.com/app/2288340/"
     },
     {
-      "appid": 2638890,
-      "name": "鬼武者 Way of the Sword",
-      "name_en": "Onimusha: Way of the Sword",
+      "appid": 2399830,
+      "name": "ARK: Survival Ascended",
+      "name_en": "ARK: Survival Ascended",
       "publishers": [
-        "CAPCOM Co., Ltd."
+        "Studio Wildcard",
+        "Snail Games USA"
       ],
       "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/ce31174fea86d0bafa21b26e853dcd0b7326e36f/header.jpg?t=1797296491",
+      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/d934813ca531af0fce69fe36bc972f1c90d1aa19/header.jpg?t=1797457053",
       "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/40e49fbd098140a69e897dcce736cba5eae8662f/ss_40e49fbd098140a69e897dcce736cba5eae8662f.600x338.jpg?t=1797296491",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/8be802aef40ce301104a3ff5d3c6462913d57807/ss_8be802aef40ce301104a3ff5d3c6462913d57807.600x338.jpg?t=1797296491",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2638890/b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c/ss_b8d1f33e7777aa1d1a0a2b9af5e84fb52e1f2e1c.600x338.jpg?t=1797296491"
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_44f74e86ebd6620a4f0a1f3f8ea97f73dc215e69.600x338.jpg?t=1797457053",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_65c0de5ced28281764990a299eb3926629b2863e.600x338.jpg?t=1797457053",
+        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/ss_0ce49e629369dbf9e8fba324667167568c05c66f.600x338.jpg?t=1797457053"
       ],
-      "discount_percent": 20,
-      "initial_price": 8990,
-      "final_price": 7192,
-      "initial_formatted": "¥ 8,990",
-      "final_formatted": "¥ 7,192",
-      "review_desc": "非常に好評",
-      "positive_rate": 90,
-      "total_reviews": 19479,
+      "discount_percent": 75,
+      "initial_price": 6760,
+      "final_price": 1690,
+      "initial_formatted": "¥ 6,760",
+      "final_formatted": "¥ 1,690",
+      "review_desc": "賛否両論",
+      "positive_rate": 53,
+      "total_reviews": 114192,
       "deal_score": 60,
       "genres": [
         "アクション",
         "アドベンチャー",
-        "RPG"
+        "インディー",
+        "MM（Massively Multiplayer）"
       ],
       "categories": [
         "シングルプレイヤー",
-        "Steam実績",
-        "フルコントローラサポート",
-        "Steamトレーディングカード",
-        "Steamクラウド"
+        "マルチプレイヤー",
+        "MMO",
+        "PvP",
+        "オンラインPvP"
       ],
-      "release_date": "2026年9月3日",
+      "release_date": "2023年10月25日",
       "supported_japanese": true,
-      "ai_overview": "血で血を洗う至高の剣戟アクション。不可思議に変貌した京都で異形・幻魔を斬りまくるのは、「鬼の篭手」をつけた一人の侍。壮絶な剣戟で血に塗れながら戦う理由を問う。己の進む道は、いったいどこに行きつくのか。",
+      "ai_overview": "ARKは、Unreal Engine 5を使用したこの次世代のビデオゲームテクノロジーのゼロから再考されます。部族を形成し、何百ものユニークな恐竜と原始の生き物を飼いならし、繁殖させ、食物鎖の頂上までの道を探索、工芸、建設し、戦います。あなたの新しい世界が待っています！",
       "ai_pros": [
-        "フルコントローラー対応・クラウドセーブ対応で快適に遊べる設計"
+        "マルチプレイ対応で快適に遊べる設計"
       ],
       "ai_cons": [
-        "高負荷3Dグラフィック：快適プレイには「RTX 2060」以上のPC環境を推奨"
+        "好みが分かれる作品（好評率53%）：ゲームシステムや難易度の事前確認を推奨",
+        "高負荷3Dグラフィック：快適プレイには「Radeon RX 6800」以上のPC環境を推奨"
       ],
       "picked_reviews": [],
-      "gpu_hint": "RTX 2060",
+      "gpu_hint": "Radeon RX 6800",
       "has_controller": true,
       "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/2638890/"
+      "steam_url": "https://store.steampowered.com/app/2399830/"
     },
     {
       "appid": 2868840,
@@ -425,7 +477,7 @@
       "final_formatted": "¥ 2,240",
       "review_desc": "非常に好評",
       "positive_rate": 81,
-      "total_reviews": 247655,
+      "total_reviews": 247795,
       "deal_score": 58,
       "genres": [
         "インディー",
@@ -474,7 +526,7 @@
       "final_formatted": "¥ 999",
       "review_desc": "賛否両論",
       "positive_rate": 55,
-      "total_reviews": 706263,
+      "total_reviews": 706377,
       "deal_score": 54,
       "genres": [
         "アクション"
@@ -505,7 +557,7 @@
     {
       "appid": 1364780,
       "name": "Street Fighter 6",
-      "name_en": "Street Fighter 6",
+      "name_en": "Street Fighter™ 6",
       "publishers": [
         "CAPCOM Co., Ltd."
       ],
@@ -523,7 +575,7 @@
       "final_formatted": "¥ 2,495",
       "review_desc": "賛否両論",
       "positive_rate": 62,
-      "total_reviews": 53053,
+      "total_reviews": 53081,
       "deal_score": 54,
       "genres": [
         "アクション",
@@ -574,7 +626,7 @@
       "final_formatted": "¥ 6,006",
       "review_desc": "やや好評",
       "positive_rate": 75,
-      "total_reviews": 846504,
+      "total_reviews": 846694,
       "deal_score": 53,
       "genres": [
         "アクション",
@@ -603,56 +655,6 @@
       "steam_url": "https://store.steampowered.com/app/1245620/"
     },
     {
-      "appid": 4080220,
-      "name": "EA SPORTS FC™ 27",
-      "name_en": "EA SPORTS FC 27",
-      "publishers": [
-        "Electronic Arts"
-      ],
-      "has_key_store": false,
-      "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
-      "screenshots": [
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/5adfa6a72f1ba6f269580d106ef6d6a760aa5119/ss_5adfa6a72f1ba6f269580d106ef6d6a760aa5119.600x338.jpg?t=1797596813",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1797596813",
-        "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/1a9117db4e8d864dbcee4c377aa12d832f6660c8/ss_1a9117db4e8d864dbcee4c377aa12d832f6660c8.600x338.jpg?t=1797596813"
-      ],
-      "discount_percent": 60,
-      "initial_price": 9800,
-      "final_price": 3920,
-      "initial_formatted": "¥ 9,800",
-      "final_formatted": "¥ 3,920",
-      "review_desc": "賛否両論",
-      "positive_rate": 47,
-      "total_reviews": 21653,
-      "deal_score": 52,
-      "genres": [
-        "シミュレーション",
-        "スポーツ"
-      ],
-      "categories": [
-        "シングルプレイヤー",
-        "マルチプレイヤー",
-        "PvP",
-        "オンラインPvP",
-        "共有／分割画面でのPvP"
-      ],
-      "release_date": "2026年9月24日",
-      "supported_japanese": true,
-      "ai_overview": "「EA SPORTS FC™ 27」の世界のゲームへようこそ。 「The Grounds」へ足を踏み入れましょう。ストリートとスタジアムが融合したサッカーのプレイグラウンドを体験しましょう。コミュニティ主導の革新によって、よりリアルなサッカーゲームプレイが実現され、あらゆるモードでより優れた操作性を体感できます。",
-      "ai_pros": [
-        "マルチプレイ対応で快適に遊べる設計"
-      ],
-      "ai_cons": [
-        "直近レビューで賛否あり（好評率47%）：PC環境との相性や動作の重さに要注意",
-        "高負荷3Dグラフィック：快適プレイには「GTX 1660」以上のPC環境を推奨"
-      ],
-      "picked_reviews": [],
-      "gpu_hint": "GTX 1660",
-      "has_controller": true,
-      "is_heavy_3d": true,
-      "steam_url": "https://store.steampowered.com/app/4080220/"
-    },
-    {
       "appid": 2483190,
       "name": "Forza Horizon 6",
       "name_en": "Forza Horizon 6",
@@ -673,7 +675,7 @@
       "final_formatted": "¥ 7,350",
       "review_desc": "賛否両論",
       "positive_rate": 56,
-      "total_reviews": 105689,
+      "total_reviews": 105790,
       "deal_score": 39,
       "genres": [
         "レース",
@@ -710,7 +712,7 @@
       "publishers": [
         "Battlestate Games"
       ],
-      "has_key_store": true,
+      "has_key_store": false,
       "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/388b9e19a2d0f6acda6a5c7b5b417682fab1abdf/header.jpg?t=1798454994",
       "screenshots": [
         "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3932890/8295eb3e479f47509dbe3b9ad92ab4bb24f2a845/ss_8295eb3e479f47509dbe3b9ad92ab4bb24f2a845.600x338.jpg?t=1798454994",
@@ -724,7 +726,7 @@
       "final_formatted": "¥ 5,625",
       "review_desc": "賛否両論",
       "positive_rate": 45,
-      "total_reviews": 65021,
+      "total_reviews": 65187,
       "deal_score": 38,
       "genres": [
         "アクション",
@@ -776,7 +778,7 @@
       "final_formatted": "¥ 3,742",
       "review_desc": "やや不評",
       "positive_rate": 31,
-      "total_reviews": 207596,
+      "total_reviews": 207678,
       "deal_score": 35,
       "genres": [
         "アクション",
